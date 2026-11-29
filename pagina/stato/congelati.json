@@ -471,26 +471,26 @@
    "d": "2026-11-29",
    "h": "NYK",
    "hp": 110.4,
-   "ik": 1.1,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": -1.06,
    "m": 4.8,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": 203,
     "mlh": -246,
     "ph": 0.683,
-    "sp": -7.5,
-    "src": "Draft Kings via ESPN",
-    "tot": 218.5
+    "sp": -6.5,
+    "src": "DraftKings via ESPN",
+    "tot": 216.5
    },
    "mv": "d624f95c",
    "outA": "CJ McCollum -0.9; Jock Landale -0.4",
    "outH": "Josh Hart (in dubbio) -0.8; OG Anunoby (in dubbio) -0.8; Miles McBride (in dubbio) -0.4; Andre Drummond -0.4",
-   "p": 0.643,
+   "p": 0.644,
    "sd": 13.2,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_BOS_SAS": {
@@ -500,142 +500,142 @@
    "d": "2026-11-29",
    "h": "SAS",
    "hp": 108.5,
-   "ik": 1.1,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": -0.09,
-   "m": 3.6,
+   "m": 3.5,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": 166,
     "mlh": -199,
     "ph": 0.639,
     "sp": -4.5,
-    "src": "Draft Kings via ESPN",
+    "src": "DraftKings via ESPN",
     "tot": 213.5
    },
    "mv": "d624f95c",
    "outA": "Mitchell Robinson (in dubbio) -0.5",
-   "outH": "Keldon Johnson (in dubbio) -0.5",
-   "p": 0.607,
+   "outH": "Keldon Johnson (in dubbio) -0.4",
+   "p": 0.606,
    "sd": 13.1,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T21:00:00Z"
   },
   "2026-11-29_DEN_TOR": {
    "a": "DEN",
-   "ap": 116.4,
+   "ap": 116.3,
    "b2b": "",
    "d": "2026-11-29",
    "h": "TOR",
-   "hp": 111.1,
-   "ik": 1.1,
+   "hp": 111.3,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": -1.88,
-   "m": -5.2,
+   "m": -5,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": -169,
     "mlh": 142,
     "ph": 0.397,
     "sp": 3.5,
-    "src": "Draft Kings via ESPN",
+    "src": "DraftKings via ESPN",
     "tot": 223.5
    },
    "mv": "d624f95c",
    "outA": "",
-   "outH": "Kawhi Leonard -3.2; RJ Barrett -1.3; Immanuel Quickley (in dubbio) -1; Ja'Kobe Walter (in dubbio) -0.4",
-   "p": 0.345,
+   "outH": "Kawhi Leonard -3.1; RJ Barrett -1.3; Immanuel Quickley (in dubbio) -1; Ja'Kobe Walter (in dubbio) -0.4",
+   "p": 0.352,
    "sd": 13.2,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_LAL_MEM": {
    "a": "LAL",
-   "ap": 116.6,
+   "ap": 116.5,
    "b2b": "",
    "d": "2026-11-29",
    "h": "MEM",
-   "hp": 113.4,
-   "ik": 1.1,
+   "hp": 113.5,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": -2.13,
-   "m": -3.2,
+   "m": -3,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": -174,
     "mlh": 146,
     "ph": 0.39,
     "sp": 3.5,
-    "src": "Draft Kings via ESPN",
+    "src": "DraftKings via ESPN",
     "tot": 229.5
    },
    "mv": "d624f95c",
    "outA": "",
-   "outH": "Cameron Boozer -1.9; Jerami Grant -0.9; Zach Edey (in dubbio) -0.4; Isaiah Stewart (in dubbio) -0.3",
-   "p": 0.405,
+   "outH": "Cameron Boozer -1.8; Jerami Grant -0.9; Zach Edey (in dubbio) -0.3; Isaiah Stewart (in dubbio) -0.3",
+   "p": 0.411,
    "sd": 13.1,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T21:00:00Z"
   },
   "2026-11-29_MIA_CLE": {
    "a": "MIA",
-   "ap": 118.1,
+   "ap": 118.2,
    "b2b": "",
    "d": "2026-11-29",
    "h": "CLE",
-   "hp": 119.8,
-   "ik": 1.1,
+   "hp": 119.7,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": 0.02,
-   "m": 1.7,
+   "m": 1.6,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": 101,
     "mlh": -119,
     "ph": 0.522,
     "sp": -1.5,
-    "src": "Draft Kings via ESPN",
+    "src": "DraftKings via ESPN",
     "tot": 238.5
    },
    "mv": "d624f95c",
    "outA": "",
-   "outH": "Evan Mobley (in dubbio) -1.3",
-   "p": 0.551,
+   "outH": "Evan Mobley (in dubbio) -1.2",
+   "p": 0.548,
    "sd": 13.1,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T20:30:00Z"
   },
   "2026-11-29_NOP_POR": {
    "a": "NOP",
-   "ap": 111,
+   "ap": 110.9,
    "b2b": "",
    "d": "2026-11-29",
    "h": "POR",
    "hp": 119.9,
-   "ik": 1.1,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": -2.09,
-   "m": 8.9,
+   "m": 9,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": 331,
     "mlh": -423,
     "ph": 0.777,
     "sp": -9.5,
-    "src": "Draft Kings via ESPN",
+    "src": "DraftKings via ESPN",
     "tot": 228.5
    },
    "mv": "d624f95c",
    "outA": "Dejounte Murray (in dubbio) -0.4",
    "outH": "Damian Lillard -2.1; Ja Morant (in dubbio) -0.5",
-   "p": 0.75,
+   "p": 0.754,
    "sd": 13.1,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_ORL_DET": {
@@ -645,55 +645,55 @@
    "d": "2026-11-29",
    "h": "DET",
    "hp": 111.3,
-   "ik": 1.1,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": -4.68,
-   "m": 4.7,
+   "m": 4.6,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": 163,
     "mlh": -195,
     "ph": 0.635,
     "sp": -5.5,
-    "src": "Draft Kings via ESPN",
+    "src": "DraftKings via ESPN",
     "tot": 208.5
    },
    "mv": "d624f95c",
    "outA": "Paolo Banchero (in dubbio) -1; Anthony Black (in dubbio) -0.5",
-   "outH": "Cade Cunningham -3.8; Jalen Duren -1.8; Duncan Robinson (in dubbio) -0.9",
-   "p": 0.64,
+   "outH": "Cade Cunningham -3.7; Jalen Duren -1.8; Duncan Robinson (in dubbio) -0.8",
+   "p": 0.639,
    "sd": 13.1,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_PHX_UTA": {
    "a": "PHX",
-   "ap": 114.8,
+   "ap": 114.7,
    "b2b": "",
    "d": "2026-11-29",
    "h": "UTA",
    "hp": 109.9,
-   "ik": 1.1,
+   "ik": 1.073,
    "injAsOf": "file (112 righe, 27 squadre)",
    "ix": -1.15,
-   "m": -4.9,
+   "m": -4.8,
    "mk": {
-    "at": "2026-11-29T03:04:36Z",
+    "at": "2026-11-29T03:22:05Z",
     "mla": -205,
     "mlh": 171,
     "ph": 0.354,
     "sp": 4.5,
-    "src": "Draft Kings via ESPN",
+    "src": "DraftKings via ESPN",
     "tot": 223.5
    },
    "mv": "d624f95c",
    "outA": "",
-   "outH": "Lauri Markkanen -1.9; Jaren Jackson Jr. -0.7; Mo Bamba (in dubbio) -0.6",
-   "p": 0.354,
+   "outH": "Lauri Markkanen -1.9; Jaren Jackson Jr. -0.7; Mo Bamba (in dubbio) -0.5",
+   "p": 0.358,
    "sd": 13.1,
    "src": "auto",
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T22:00:00Z"
   }
  },
@@ -3410,7 +3410,7 @@
      "tp": 2.7
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_BOS_SAS": {
@@ -3570,7 +3570,7 @@
      "tp": 0.7
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T21:00:00Z"
   },
   "2026-11-29_DEN_TOR": {
@@ -3598,7 +3598,7 @@
      "ast": 8.1,
      "mp": 34.7,
      "n": "Nikola Jokić",
-     "pts": 22.2,
+     "pts": 22.1,
      "reb": 9.8,
      "s": [
       24.6,
@@ -3733,7 +3733,7 @@
      "tp": 0.7
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_LAL_MEM": {
@@ -3821,7 +3821,7 @@
      "ast": 5.8,
      "mp": 32.9,
      "n": "Ty Jerome",
-     "pts": 27,
+     "pts": 27.1,
      "reb": 4.7,
      "s": [
       24.5,
@@ -3893,7 +3893,7 @@
      "tp": 1.5
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T21:00:00Z"
   },
   "2026-11-29_MIA_CLE": {
@@ -4054,7 +4054,7 @@
      "tp": 0.2
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T20:30:00Z"
   },
   "2026-11-29_NOP_POR": {
@@ -4216,7 +4216,7 @@
      "tp": 1.7
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_ORL_DET": {
@@ -4379,7 +4379,7 @@
      "tp": 0.3
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T23:00:00Z"
   },
   "2026-11-29_PHX_UTA": {
@@ -4540,7 +4540,7 @@
      "tp": 0.6
     }
    ],
-   "t": "2026-11-29T03:04:36Z",
+   "t": "2026-11-29T03:22:05Z",
    "tip": "2026-11-29T22:00:00Z"
   }
  }
