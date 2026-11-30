@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-11-29T22:48:50Z",
-  "modello": "d4e9388-b424f5",
+  "aggiornato": "2026-11-30T01:49:10Z",
+  "modello": "ef56f72-b424f5",
   "data": "2026-11-29",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -371,39 +371,39 @@
    "a": "MIN",
    "h": "SAC",
    "tip": "2026-11-30T02:00Z",
-   "t": "2026-11-29T22:48:50Z",
+   "t": "2026-11-30T01:49:10Z",
    "src": "dal vivo",
-   "mv": "d4e9388-b424f5",
-   "ap": 117.4,
-   "hp": 106.0,
-   "m": -11.4,
-   "p": 0.185,
+   "mv": "ef56f72-b424f5",
+   "ap": 116.8,
+   "hp": 105.2,
+   "m": -11.6,
+   "p": 0.181,
    "sd": 13.1,
-   "tot": 223.4,
-   "outA": "LaMelo Ball (out) -1,9; Rudy Gobert (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Jaylen Clark, Anthony Edwards",
+   "tot": 221.9,
+   "outA": "LaMelo Ball (out) -1,9; fuori da tempo, già nei minuti recenti: Jaylen Clark, Anthony Edwards",
    "outH": "Zach LaVine (out) -0,2; fuori da tempo, già nei minuti recenti: Jonathan Mogbo",
    "why": [
     "Qualità dei giocatori disponibili: +14,4 per MIN",
-    "Assenze MIN (LaMelo Ball, Rudy Gobert): +1,9 per SAC",
+    "Assenze MIN (LaMelo Ball): +1,9 per SAC",
     "Fattore campo: +1,8 per SAC"
    ],
    "mk": {
     "sp": 9.5,
-    "tot": 220.5,
-    "ph": 0.24,
+    "tot": 217.5,
+    "ph": 0.233,
     "src": "DraftKings via ESPN",
-    "at": "2026-11-29T22:48:50Z"
+    "at": "2026-11-30T01:49:10Z"
    },
-   "dmk": -1.9,
+   "dmk": -2.1,
    "motivo": null,
-   "injAsOf": "2026-11-29T17:45:00-05:00",
+   "injAsOf": "2026-11-29T20:15:00-05:00",
    "fattori": {
     "campo": 1.79,
     "roster": -14.4,
     "ass_h": -0.19,
-    "ass_a": 1.9,
+    "ass_a": 1.89,
     "contesto": 0.01,
-    "altri": -0.53
+    "altri": -0.68
    }
   }
  }
