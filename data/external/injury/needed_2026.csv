@@ -295,10 +295,10 @@ game_id,date,home,away,tip,url,report_ts
 2401910058,2026-11-29,POR,NOP,2026-11-29T18:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_05_15PM.pdf,2026-11-29T17:15:00-05:00
 2401910059,2026-11-29,GSW,LAC,2026-11-29T20:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_07_45PM.pdf,2026-11-29T19:45:00-05:00
 2401910060,2026-11-29,SAC,MIN,2026-11-29T21:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_08_15PM.pdf,2026-11-29T20:15:00-05:00
-2401910061,2026-11-30,CHA,WAS,2026-11-30T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45PM.pdf,2026-11-29T22:45:00-05:00
-2401910062,2026-11-30,DET,DEN,2026-11-30T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45PM.pdf,2026-11-29T22:45:00-05:00
-2401910063,2026-11-30,BKN,OKC,2026-11-30T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45PM.pdf,2026-11-29T22:45:00-05:00
-2401910064,2026-11-30,HOU,LAL,2026-11-30T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45PM.pdf,2026-11-29T22:45:00-05:00
-2401910065,2026-11-30,DAL,BOS,2026-11-30T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45PM.pdf,2026-11-29T22:45:00-05:00
-2401910066,2026-11-30,MIL,SAS,2026-11-30T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45PM.pdf,2026-11-29T22:45:00-05:00
-2401910067,2026-11-30,SAC,NOP,2026-11-30T22:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_10_45PM.pdf,2026-11-29T22:45:00-05:00
+2401910061,2026-11-30,CHA,WAS,2026-11-30T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15AM.pdf,2026-11-30T05:15:00-05:00
+2401910062,2026-11-30,DET,DEN,2026-11-30T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15AM.pdf,2026-11-30T05:15:00-05:00
+2401910063,2026-11-30,BKN,OKC,2026-11-30T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15AM.pdf,2026-11-30T05:15:00-05:00
+2401910064,2026-11-30,HOU,LAL,2026-11-30T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15AM.pdf,2026-11-30T05:15:00-05:00
+2401910065,2026-11-30,DAL,BOS,2026-11-30T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15AM.pdf,2026-11-30T05:15:00-05:00
+2401910066,2026-11-30,MIL,SAS,2026-11-30T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15AM.pdf,2026-11-30T05:15:00-05:00
+2401910067,2026-11-30,SAC,NOP,2026-11-30T22:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15AM.pdf,2026-11-30T05:15:00-05:00
