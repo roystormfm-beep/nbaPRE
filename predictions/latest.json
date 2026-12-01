@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-01T14:10:43Z",
-  "modello": "58022da-b424f5",
+  "aggiornato": "2026-12-01T17:47:39Z",
+  "modello": "c437580-b424f5",
   "data": "2026-12-01",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,9 +11,9 @@
    "a": "IND",
    "h": "CLE",
    "tip": "2026-12-02T00:00Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 115.8,
    "hp": 121.7,
    "m": 5.9,
@@ -29,14 +29,14 @@
    ],
    "mk": {
     "sp": -3.5,
-    "tot": 237.5,
-    "ph": 0.583,
+    "tot": 238.5,
+    "ph": 0.584,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
    "dmk": 2.4,
    "motivo": null,
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": 5.45,
@@ -51,9 +51,9 @@
    "a": "MEM",
    "h": "PHI",
    "tip": "2026-12-02T00:00Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 116.2,
    "hp": 115.8,
    "m": -0.4,
@@ -68,15 +68,15 @@
     "Risultati recenti (altri modelli dell'ensemble): +0,6 per PHI"
    ],
    "mk": {
-    "sp": -5.5,
-    "tot": 226.5,
-    "ph": 0.657,
+    "sp": -3.5,
+    "tot": 225.5,
+    "ph": 0.616,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
-   "dmk": -5.9,
-   "motivo": "Modello -5,9 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "dmk": -3.9,
+   "motivo": "Modello -3,9 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": -2.94,
@@ -91,9 +91,9 @@
    "a": "ATL",
    "h": "MIA",
    "tip": "2026-12-02T00:30Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 118.9,
    "hp": 118.7,
    "m": -0.2,
@@ -109,14 +109,14 @@
    ],
    "mk": {
     "sp": -1.5,
-    "tot": 235.5,
-    "ph": 0.532,
+    "tot": 233.5,
+    "ph": 0.521,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
    "dmk": -1.7,
    "motivo": null,
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": -0.34,
@@ -131,15 +131,15 @@
    "a": "NYK",
    "h": "CHI",
    "tip": "2026-12-02T01:00Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 116.9,
-   "hp": 109.5,
-   "m": -7.4,
+   "hp": 109.4,
+   "m": -7.5,
    "p": 0.283,
    "sd": 13.5,
-   "tot": 226.4,
+   "tot": 226.3,
    "outA": "Jordan Clarkson (in dubbio) -0,1; Josh Hart (in dubbio) +0,1; Andre Drummond (out) +0,4",
    "outH": "Norman Powell (out) -0,2; Jaylin Sellers (out) -0,0; fuori da tempo, già nei minuti recenti: Leonard Miller, Caleb Wilson, Tobe Awaka",
    "why": [
@@ -148,22 +148,22 @@
     "Risultati recenti (altri modelli dell'ensemble): +0,6 per NYK"
    ],
    "mk": {
-    "sp": 7.5,
-    "tot": 222.5,
+    "sp": 8.5,
+    "tot": 221.5,
     "ph": 0.266,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
-   "dmk": 0.1,
+   "dmk": 1.0,
    "motivo": null,
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": -7.9,
-    "ass_h": -0.26,
+    "ass_h": -0.35,
     "ass_a": -0.39,
     "contesto": -0.02,
-    "altri": -0.64
+    "altri": -0.56
    }
   },
   "2026-12-01_TOR_HOU": {
@@ -171,9 +171,9 @@
    "a": "TOR",
    "h": "HOU",
    "tip": "2026-12-02T01:30Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 107.7,
    "hp": 114.4,
    "m": 6.7,
@@ -189,14 +189,14 @@
    ],
    "mk": {
     "sp": -5.5,
-    "tot": 216.5,
-    "ph": 0.662,
+    "tot": 214.5,
+    "ph": 0.657,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
    "dmk": 1.2,
    "motivo": null,
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": 6.17,
@@ -211,9 +211,9 @@
    "a": "LAC",
    "h": "PHX",
    "tip": "2026-12-02T02:00Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 110.3,
    "hp": 117.1,
    "m": 6.8,
@@ -230,13 +230,13 @@
    "mk": {
     "sp": -6.5,
     "tot": 222.5,
-    "ph": 0.682,
+    "ph": 0.686,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
    "dmk": 0.3,
    "motivo": null,
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": 4.94,
@@ -251,9 +251,9 @@
    "a": "MIN",
    "h": "POR",
    "tip": "2026-12-02T04:00Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 111.3,
    "hp": 111.2,
    "m": -0.1,
@@ -270,13 +270,13 @@
    "mk": {
     "sp": -2.5,
     "tot": 215.5,
-    "ph": 0.562,
+    "ph": 0.551,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
    "dmk": -2.6,
    "motivo": null,
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": -1.89,
@@ -291,9 +291,9 @@
    "a": "UTA",
    "h": "GSW",
    "tip": "2026-12-02T03:00Z",
-   "t": "2026-12-01T14:10:43Z",
+   "t": "2026-12-01T17:47:39Z",
    "src": "dal vivo",
-   "mv": "58022da-b424f5",
+   "mv": "c437580-b424f5",
    "ap": 108.7,
    "hp": 110.2,
    "m": 1.5,
@@ -309,14 +309,14 @@
    ],
    "mk": {
     "sp": -4.5,
-    "tot": 216.5,
+    "tot": 215.5,
     "ph": 0.623,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-01T14:10:43Z"
+    "at": "2026-12-01T17:47:39Z"
    },
    "dmk": -3.0,
    "motivo": "Modello -3,0 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più",
-   "injAsOf": "2026-12-01T09:00:00-05:00",
+   "injAsOf": "2026-12-01T12:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": 0.94,
