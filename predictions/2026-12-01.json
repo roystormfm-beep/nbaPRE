@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-01T22:49:53Z",
-  "modello": "6af2ce8-b424f5",
+  "aggiornato": "2026-12-02T01:49:23Z",
+  "modello": "3cabf41-b424f5",
   "data": "2026-12-01",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -211,9 +211,9 @@
    "a": "LAC",
    "h": "PHX",
    "tip": "2026-12-02T02:00Z",
-   "t": "2026-12-01T22:49:53Z",
+   "t": "2026-12-02T01:49:23Z",
    "src": "dal vivo",
-   "mv": "6af2ce8-b424f5",
+   "mv": "3cabf41-b424f5",
    "ap": 110.5,
    "hp": 117.1,
    "m": 6.7,
@@ -231,16 +231,16 @@
     "sp": -6.5,
     "tot": 222.5,
     "ph": 0.685,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-01T22:49:53Z"
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-02T01:49:23Z"
    },
    "dmk": 0.2,
    "motivo": null,
-   "injAsOf": "2026-12-01T17:45:00-05:00",
+   "injAsOf": "2026-12-01T20:15:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": 4.94,
-    "ass_h": 0.0,
+    "ass_h": -0.0,
     "ass_a": -0.26,
     "contesto": -0.16,
     "altri": 0.36
@@ -251,9 +251,9 @@
    "a": "MIN",
    "h": "POR",
    "tip": "2026-12-02T04:00Z",
-   "t": "2026-12-01T22:49:53Z",
+   "t": "2026-12-02T01:49:23Z",
    "src": "dal vivo",
-   "mv": "6af2ce8-b424f5",
+   "mv": "3cabf41-b424f5",
    "ap": 111.3,
    "hp": 110.8,
    "m": -0.5,
@@ -269,14 +269,14 @@
    ],
    "mk": {
     "sp": -2.5,
-    "tot": 216.5,
-    "ph": 0.551,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-01T22:49:53Z"
+    "tot": 217.5,
+    "ph": 0.563,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-02T01:49:23Z"
    },
    "dmk": -3.0,
    "motivo": "Modello -3,0 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più",
-   "injAsOf": "2026-12-01T17:45:00-05:00",
+   "injAsOf": "2026-12-01T20:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": -1.89,
@@ -291,39 +291,39 @@
    "a": "UTA",
    "h": "GSW",
    "tip": "2026-12-02T03:00Z",
-   "t": "2026-12-01T22:49:53Z",
+   "t": "2026-12-02T01:49:23Z",
    "src": "dal vivo",
-   "mv": "6af2ce8-b424f5",
-   "ap": 108.7,
-   "hp": 110.2,
-   "m": 1.5,
-   "p": 0.545,
-   "sd": 13.7,
-   "tot": 218.9,
+   "mv": "3cabf41-b424f5",
+   "ap": 108.0,
+   "hp": 110.7,
+   "m": 2.8,
+   "p": 0.583,
+   "sd": 13.6,
+   "tot": 218.7,
    "outA": "Svi Mykhailiuk (out) -0,4; fuori da tempo, già nei minuti recenti: Jaren Jackson Jr., Lauri Markkanen",
-   "outH": "Brandin Podziemski (in dubbio) -0,6; Gui Santos (in dubbio) -0,3; De'Anthony Melton (in dubbio) -0,1; fuori da tempo, già nei minuti recenti: Stephen Curry",
+   "outH": "fuori da tempo, già nei minuti recenti: Stephen Curry",
    "why": [
     "Fattore campo: +1,8 per GSW",
-    "Assenze GSW (Brandin Podziemski, Gui Santos, De'Anthony Melton): +1,2 per UTA",
-    "Qualità dei giocatori disponibili: +0,9 per GSW"
+    "Qualità dei giocatori disponibili: +0,9 per GSW",
+    "Riposo e calendario: +0,5 per UTA"
    ],
    "mk": {
     "sp": -4.5,
     "tot": 216.5,
-    "ph": 0.623,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-01T22:49:53Z"
+    "ph": 0.631,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-02T01:49:23Z"
    },
-   "dmk": -3.0,
-   "motivo": "Modello -3,0 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più",
-   "injAsOf": "2026-12-01T17:45:00-05:00",
+   "dmk": -1.7,
+   "motivo": null,
+   "injAsOf": "2026-12-01T20:45:00-05:00",
    "fattori": {
     "campo": 1.77,
     "roster": 0.94,
-    "ass_h": -1.15,
+    "ass_h": 0.0,
     "ass_a": 0.35,
     "contesto": -0.5,
-    "altri": 0.08
+    "altri": 0.19
    }
   }
  }
