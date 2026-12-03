@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-02T23:01:02Z",
-  "modello": "4c2c1a1-b424f5",
+  "aggiornato": "2026-12-03T01:49:37Z",
+  "modello": "0a6f608-b424f5",
   "data": "2026-12-02",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -291,39 +291,39 @@
    "a": "SAC",
    "h": "PHX",
    "tip": "2026-12-03T02:00Z",
-   "t": "2026-12-02T23:01:02Z",
+   "t": "2026-12-03T01:49:37Z",
    "src": "dal vivo",
-   "mv": "4c2c1a1-b424f5",
-   "ap": 108.0,
-   "hp": 118.3,
-   "m": 10.3,
-   "p": 0.79,
-   "sd": 13.3,
-   "tot": 226.3,
+   "mv": "0a6f608-b424f5",
+   "ap": 107.7,
+   "hp": 118.7,
+   "m": 11.0,
+   "p": 0.805,
+   "sd": 13.2,
+   "tot": 226.4,
    "outA": "Zach LaVine (out) -0,2; Alex Karaban (out) +0,1; fuori da tempo, già nei minuti recenti: Jonathan Mogbo",
-   "outH": "Jalen Green (in dubbio) +0,7",
+   "outH": "Jalen Green (out) +1,6",
    "why": [
     "Qualità dei giocatori disponibili: +9,3 per PHX",
     "Riposo e calendario (PHX in back-to-back; SAC alla terza partita in 4 notti): +1,9 per SAC",
     "Fattore campo: +1,7 per PHX"
    ],
    "mk": {
-    "sp": -9.5,
+    "sp": -8.5,
     "tot": 221.5,
-    "ph": 0.748,
+    "ph": 0.746,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-02T23:01:02Z"
+    "at": "2026-12-03T01:49:37Z"
    },
-   "dmk": 0.8,
+   "dmk": 2.5,
    "motivo": null,
-   "injAsOf": "2026-12-02T18:00:00-05:00",
+   "injAsOf": "2026-12-02T20:15:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": 9.32,
-    "ass_h": 0.71,
+    "ass_h": 1.62,
     "ass_a": 0.06,
     "contesto": -1.92,
-    "altri": 0.43
+    "altri": 0.2
    }
   },
   "2026-12-02_MIN_LAC": {
@@ -331,9 +331,9 @@
    "a": "MIN",
    "h": "LAC",
    "tip": "2026-12-03T03:30Z",
-   "t": "2026-12-02T23:01:02Z",
+   "t": "2026-12-03T01:49:37Z",
    "src": "dal vivo",
-   "mv": "4c2c1a1-b424f5",
+   "mv": "0a6f608-b424f5",
    "ap": 114.3,
    "hp": 107.8,
    "m": -6.5,
@@ -350,13 +350,13 @@
    "mk": {
     "sp": 4.5,
     "tot": 216.5,
-    "ph": 0.377,
+    "ph": 0.369,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-02T23:01:02Z"
+    "at": "2026-12-03T01:49:37Z"
    },
    "dmk": -2.0,
    "motivo": null,
-   "injAsOf": "2026-12-02T18:00:00-05:00",
+   "injAsOf": "2026-12-02T20:45:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": -8.61,
