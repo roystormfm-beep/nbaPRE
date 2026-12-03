@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-03T16:45:38Z",
+  "modello": "ad3c6a2-b424f5",
+  "data": "2026-12-03",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2026-12-03_WAS_MIA": {
+   "d": "2026-12-03",
+   "a": "WAS",
+   "h": "MIA",
+   "tip": "2026-12-04T00:30Z",
+   "t": "2026-12-03T16:45:38Z",
+   "src": "dal vivo",
+   "mv": "ad3c6a2-b424f5",
+   "ap": 111.2,
+   "hp": 122.9,
+   "m": 11.6,
+   "p": 0.815,
+   "sd": 13.4,
+   "tot": 234.1,
+   "outA": "fuori da tempo, già nei minuti recenti: Justin Champagnie",
+   "outH": "",
+   "why": [
+    "Qualità dei giocatori disponibili: +10,0 per MIA",
+    "Fattore campo: +1,7 per MIA",
+    "Riposo e calendario: +0,3 per WAS"
+   ],
+   "mk": {
+    "sp": -10.5,
+    "tot": 231.5,
+    "ph": 0.791,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-03T16:45:38Z"
+   },
+   "dmk": 1.1,
+   "motivo": null,
+   "injAsOf": "2026-12-03T11:45:00-05:00",
+   "fattori": {
+    "campo": 1.73,
+    "roster": 9.97,
+    "ass_h": -0.0,
+    "ass_a": -0.0,
+    "contesto": -0.29,
+    "altri": 0.22
+   }
+  },
+  "2026-12-03_CLE_CHI": {
+   "d": "2026-12-03",
+   "a": "CLE",
+   "h": "CHI",
+   "tip": "2026-12-04T01:00Z",
+   "t": "2026-12-03T16:45:38Z",
+   "src": "dal vivo",
+   "mv": "ad3c6a2-b424f5",
+   "ap": 123.1,
+   "hp": 120.2,
+   "m": -2.9,
+   "p": 0.416,
+   "sd": 14.3,
+   "tot": 243.3,
+   "outA": "James Harden (in dubbio) -0,2; Norchad Omier (out) +0,1; fuori da tempo, già nei minuti recenti: Evan Mobley",
+   "outH": "Jaylin Sellers (out) +0,0; fuori da tempo, già nei minuti recenti: Caleb Wilson, Tobe Awaka, Norman Powell",
+   "why": [
+    "Qualità dei giocatori disponibili: +5,1 per CLE",
+    "Fattore campo: +1,7 per CHI",
+    "Risultati recenti (altri modelli dell'ensemble): +0,8 per CHI"
+   ],
+   "mk": {
+    "sp": 3.5,
+    "tot": 236.5,
+    "ph": 0.407,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-03T16:45:38Z"
+   },
+   "dmk": 0.6,
+   "motivo": null,
+   "injAsOf": "2026-12-03T11:45:00-05:00",
+   "fattori": {
+    "campo": 1.73,
+    "roster": -5.06,
+    "ass_h": -0.23,
+    "ass_a": 0.08,
+    "contesto": -0.16,
+    "altri": 0.75
+   }
+  },
+  "2026-12-03_UTA_POR": {
+   "d": "2026-12-03",
+   "a": "UTA",
+   "h": "POR",
+   "tip": "2026-12-04T03:00Z",
+   "t": "2026-12-03T16:45:38Z",
+   "src": "dal vivo",
+   "mv": "ad3c6a2-b424f5",
+   "ap": 109.1,
+   "hp": 119.3,
+   "m": 10.1,
+   "p": 0.783,
+   "sd": 13.4,
+   "tot": 228.4,
+   "outA": "Josh Green (out) -0,8; Svi Mykhailiuk (out) -0,3; fuori da tempo, già nei minuti recenti: Jaren Jackson Jr., Lauri Markkanen",
+   "outH": "Damian Lillard (out) -0,6; Robert Williams III (in dubbio) -0,0; fuori da tempo, già nei minuti recenti: Chris Youngblood, Vit Krejci",
+   "why": [
+    "Qualità dei giocatori disponibili: +7,8 per POR",
+    "Fattore campo: +1,7 per POR",
+    "Assenze UTA (Josh Green, Svi Mykhailiuk): +1,1 per POR"
+   ],
+   "mk": {
+    "sp": -10.5,
+    "tot": 225.5,
+    "ph": 0.777,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-03T16:45:38Z"
+   },
+   "dmk": -0.4,
+   "motivo": null,
+   "injAsOf": "2026-12-03T11:45:00-05:00",
+   "fattori": {
+    "campo": 1.73,
+    "roster": 7.84,
+    "ass_h": -0.87,
+    "ass_a": 1.13,
+    "contesto": -0.16,
+    "altri": 0.44
+   }
+  }
+ }
+}
