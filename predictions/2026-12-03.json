@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-03T21:35:33Z",
-  "modello": "b17c8d0-b424f5",
+  "aggiornato": "2026-12-03T21:54:11Z",
+  "modello": "aef64c7-b424f5",
   "data": "2026-12-03",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,9 +11,9 @@
    "a": "WAS",
    "h": "MIA",
    "tip": "2026-12-04T00:30Z",
-   "t": "2026-12-03T21:35:33Z",
+   "t": "2026-12-03T21:54:11Z",
    "src": "dal vivo",
-   "mv": "b17c8d0-b424f5",
+   "mv": "aef64c7-b424f5",
    "ap": 111.2,
    "hp": 122.9,
    "m": 11.6,
@@ -32,11 +32,11 @@
     "tot": 231.5,
     "ph": 0.786,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-03T21:35:33Z"
+    "at": "2026-12-03T21:54:11Z"
    },
    "dmk": 1.1,
    "motivo": null,
-   "injAsOf": "2026-12-03T16:30:00-05:00",
+   "injAsOf": "2026-12-03T16:45:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": 9.97,
@@ -51,9 +51,9 @@
    "a": "CLE",
    "h": "CHI",
    "tip": "2026-12-04T01:00Z",
-   "t": "2026-12-03T21:35:33Z",
+   "t": "2026-12-03T21:54:11Z",
    "src": "dal vivo",
-   "mv": "b17c8d0-b424f5",
+   "mv": "aef64c7-b424f5",
    "ap": 123.0,
    "hp": 120.3,
    "m": -2.7,
@@ -72,11 +72,11 @@
     "tot": 235.5,
     "ph": 0.384,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-03T21:35:33Z"
+    "at": "2026-12-03T21:54:11Z"
    },
    "dmk": 1.8,
    "motivo": null,
-   "injAsOf": "2026-12-03T16:30:00-05:00",
+   "injAsOf": "2026-12-03T16:45:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": -5.06,
@@ -91,9 +91,9 @@
    "a": "UTA",
    "h": "POR",
    "tip": "2026-12-04T03:00Z",
-   "t": "2026-12-03T21:35:33Z",
+   "t": "2026-12-03T21:54:11Z",
    "src": "dal vivo",
-   "mv": "b17c8d0-b424f5",
+   "mv": "aef64c7-b424f5",
    "ap": 109.1,
    "hp": 119.0,
    "m": 10.0,
@@ -112,11 +112,11 @@
     "tot": 225.5,
     "ph": 0.777,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-03T21:35:33Z"
+    "at": "2026-12-03T21:54:11Z"
    },
    "dmk": -0.5,
    "motivo": null,
-   "injAsOf": "2026-12-03T16:30:00-05:00",
+   "injAsOf": "2026-12-03T16:45:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": 7.84,
