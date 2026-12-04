@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-03T21:54:11Z",
-  "modello": "aef64c7-b424f5",
+  "aggiornato": "2026-12-04T02:17:59Z",
+  "modello": "771093f-b424f5",
   "data": "2026-12-03",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -91,9 +91,9 @@
    "a": "UTA",
    "h": "POR",
    "tip": "2026-12-04T03:00Z",
-   "t": "2026-12-03T21:54:11Z",
+   "t": "2026-12-04T02:17:59Z",
    "src": "dal vivo",
-   "mv": "aef64c7-b424f5",
+   "mv": "771093f-b424f5",
    "ap": 109.1,
    "hp": 119.0,
    "m": 10.0,
@@ -109,14 +109,14 @@
    ],
    "mk": {
     "sp": -10.5,
-    "tot": 225.5,
+    "tot": 226.5,
     "ph": 0.777,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-03T21:54:11Z"
+    "at": "2026-12-04T02:17:59Z"
    },
    "dmk": -0.5,
    "motivo": null,
-   "injAsOf": "2026-12-03T16:45:00-05:00",
+   "injAsOf": "2026-12-03T21:15:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": 7.84,

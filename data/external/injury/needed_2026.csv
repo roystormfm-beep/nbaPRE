@@ -321,8 +321,8 @@ game_id,date,home,away,tip,url,report_ts
 2401910084,2026-12-02,LAC,MIN,2026-12-02T22:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_09_45PM.pdf,2026-12-02T21:45:00-05:00
 2401910085,2026-12-02,ATL,IND,2026-12-02T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_15PM.pdf,2026-12-02T19:15:00-05:00
 2401910088,2026-12-02,SAS,TOR,2026-12-02T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_15PM.pdf,2026-12-02T19:15:00-05:00
-2401910086,2026-12-03,MIA,WAS,2026-12-03T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_45PM.pdf,2026-12-03T16:45:00-05:00
-2401910087,2026-12-03,CHI,CLE,2026-12-03T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_45PM.pdf,2026-12-03T16:45:00-05:00
-2401910089,2026-12-03,POR,UTA,2026-12-03T22:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_45PM.pdf,2026-12-03T16:45:00-05:00
-2401909450,2026-12-04,ATL,PHI,2026-12-04T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_45PM.pdf,2026-12-03T16:45:00-05:00
-2401909451,2026-12-04,DAL,SAS,2026-12-04T21:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_45PM.pdf,2026-12-03T16:45:00-05:00
+2401910086,2026-12-03,MIA,WAS,2026-12-03T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_45PM.pdf,2026-12-03T18:45:00-05:00
+2401910087,2026-12-03,CHI,CLE,2026-12-03T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_07_15PM.pdf,2026-12-03T19:15:00-05:00
+2401910089,2026-12-03,POR,UTA,2026-12-03T22:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_09_15PM.pdf,2026-12-03T21:15:00-05:00
+2401909450,2026-12-04,ATL,PHI,2026-12-04T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_09_15PM.pdf,2026-12-03T21:15:00-05:00
+2401909451,2026-12-04,DAL,SAS,2026-12-04T21:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_09_15PM.pdf,2026-12-03T21:15:00-05:00
