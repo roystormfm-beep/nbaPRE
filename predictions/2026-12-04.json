@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-04T11:05:41Z",
+  "modello": "a9dde26-b424f5",
+  "data": "2026-12-04",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2026-12-04_PHI_ATL": {
+   "d": "2026-12-04",
+   "a": "PHI",
+   "h": "ATL",
+   "tip": "2026-12-05T00:00Z",
+   "t": "2026-12-04T11:05:41Z",
+   "src": "dal vivo",
+   "mv": "a9dde26-b424f5",
+   "ap": 112.2,
+   "hp": 115.3,
+   "m": 3.1,
+   "p": 0.592,
+   "sd": 13.8,
+   "tot": 227.5,
+   "outA": "Jaylen Brown (out) -0,1; Dean Wade (out) -0,0",
+   "outH": "fuori da tempo, già nei minuti recenti: Asa Newell, CJ McCollum",
+   "why": [
+    "Qualità dei giocatori disponibili: +2,2 per ATL",
+    "Fattore campo: +1,7 per ATL",
+    "Risultati recenti (altri modelli dell'ensemble): +0,7 per PHI"
+   ],
+   "mk": {
+    "sp": 1.5,
+    "tot": 226.5,
+    "ph": 0.482,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-04T11:05:41Z"
+   },
+   "dmk": 4.6,
+   "motivo": "Modello +4,6 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-04T06:00:00-05:00",
+   "fattori": {
+    "campo": 1.72,
+    "roster": 2.17,
+    "ass_h": -0.0,
+    "ass_a": 0.12,
+    "contesto": -0.16,
+    "altri": -0.74
+   }
+  },
+  "2026-12-04_SAS_DAL": {
+   "d": "2026-12-04",
+   "a": "SAS",
+   "h": "DAL",
+   "tip": "2026-12-05T02:30Z",
+   "t": "2026-12-04T11:05:41Z",
+   "src": "dal vivo",
+   "mv": "a9dde26-b424f5",
+   "ap": 116.5,
+   "hp": 108.2,
+   "m": -8.3,
+   "p": 0.261,
+   "sd": 13.4,
+   "tot": 224.7,
+   "outA": "",
+   "outH": "Marcus Sasser (molto in dubbio) +0,0; Caleb Martin (molto in dubbio) +0,4; fuori da tempo, già nei minuti recenti: Sergio de Larrea",
+   "why": [
+    "Qualità dei giocatori disponibili: +9,6 per SAS",
+    "Fattore campo: +1,7 per DAL",
+    "Risultati recenti (altri modelli dell'ensemble): +0,9 per SAS"
+   ],
+   "mk": {
+    "sp": 8.5,
+    "tot": 224.5,
+    "ph": 0.255,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-04T11:05:41Z"
+   },
+   "dmk": 0.2,
+   "motivo": null,
+   "injAsOf": "2026-12-04T06:00:00-05:00",
+   "fattori": {
+    "campo": 1.72,
+    "roster": -9.59,
+    "ass_h": 0.35,
+    "ass_a": -0.0,
+    "contesto": 0.18,
+    "altri": -0.94
+   }
+  }
+ }
+}
