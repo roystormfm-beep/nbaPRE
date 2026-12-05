@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-05T09:29:28Z",
-  "modello": "8d96946-b424f5",
+  "aggiornato": "2026-12-05T21:58:54Z",
+  "modello": "e9d845e-b424f5",
   "data": "2026-12-05",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,13 +11,13 @@
    "a": "BOS",
    "h": "DET",
    "tip": "2026-12-06T00:30Z",
-   "t": "2026-12-05T09:29:28Z",
+   "t": "2026-12-05T21:58:54Z",
    "src": "dal vivo",
-   "mv": "8d96946-b424f5",
+   "mv": "e9d845e-b424f5",
    "ap": 105.9,
-   "hp": 103.4,
-   "m": -2.6,
-   "p": 0.421,
+   "hp": 103.5,
+   "m": -2.4,
+   "p": 0.426,
    "sd": 13.4,
    "tot": 209.3,
    "outA": "",
@@ -25,25 +25,25 @@
    "why": [
     "Qualità dei giocatori disponibili: +3,9 per BOS",
     "Fattore campo: +1,7 per DET",
-    "Assenze DET: +0,2 per BOS"
+    "Riposo e calendario: +0,2 per BOS"
    ],
    "mk": {
-    "sp": 4.5,
+    "sp": 5.5,
     "tot": 206.5,
-    "ph": 0.377,
+    "ph": 0.354,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-05T09:29:28Z"
+    "at": "2026-12-05T21:58:54Z"
    },
-   "dmk": 1.9,
-   "motivo": null,
-   "injAsOf": "2026-12-05T04:15:00-05:00",
+   "dmk": 3.1,
+   "motivo": "Modello +3,1 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-05T16:45:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": -3.94,
-    "ass_h": -0.19,
+    "ass_h": 0.0,
     "ass_a": -0.0,
     "contesto": -0.16,
-    "altri": 0.01
+    "altri": -0.04
    }
   },
   "2026-12-05_MEM_POR": {
@@ -51,39 +51,39 @@
    "a": "MEM",
    "h": "POR",
    "tip": "2026-12-06T03:00Z",
-   "t": "2026-12-05T09:29:28Z",
+   "t": "2026-12-05T21:58:54Z",
    "src": "dal vivo",
-   "mv": "8d96946-b424f5",
-   "ap": 113.3,
-   "hp": 114.7,
-   "m": 1.4,
-   "p": 0.541,
+   "mv": "e9d845e-b424f5",
+   "ap": 113.4,
+   "hp": 113.7,
+   "m": 0.3,
+   "p": 0.51,
    "sd": 14.0,
-   "tot": 228.0,
+   "tot": 227.1,
    "outA": "fuori da tempo, già nei minuti recenti: Scotty Pippen Jr., GG Jackson, Jerami Grant",
-   "outH": "Jrue Holiday (in dubbio) -0,6; Damian Lillard (out) -0,3; Robert Williams III (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Vit Krejci",
+   "outH": "Jrue Holiday (out) -1,4; Damian Lillard (out) -0,3; fuori da tempo, già nei minuti recenti: Vit Krejci",
    "why": [
+    "Assenze POR (Jrue Holiday, Damian Lillard): +1,8 per MEM",
     "Fattore campo: +1,7 per POR",
-    "Assenze POR (Jrue Holiday, Damian Lillard, Robert Williams III): +0,8 per MEM",
-    "Risultati recenti (altri modelli dell'ensemble): +0,4 per POR"
+    "Risultati recenti (altri modelli dell'ensemble): +0,3 per POR"
    ],
    "mk": {
     "sp": -3.5,
-    "tot": 224.5,
-    "ph": 0.593,
+    "tot": 223.5,
+    "ph": 0.604,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-05T09:29:28Z"
+    "at": "2026-12-05T21:58:54Z"
    },
-   "dmk": -2.1,
-   "motivo": null,
-   "injAsOf": "2026-12-05T04:15:00-05:00",
+   "dmk": -3.2,
+   "motivo": "Modello -3,2 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-05T16:45:00-05:00",
    "fattori": {
     "campo": 1.73,
     "roster": 0.09,
-    "ass_h": -0.83,
+    "ass_h": -1.8,
     "ass_a": -0.03,
     "contesto": 0.05,
-    "altri": 0.36
+    "altri": 0.29
    }
   }
  }
