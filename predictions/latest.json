@@ -1,89 +1,89 @@
 {
  "meta": {
-  "aggiornato": "2026-12-05T03:55:20Z",
-  "modello": "3a11de8-b424f5",
-  "data": "2026-12-04",
+  "aggiornato": "2026-12-05T09:29:28Z",
+  "modello": "8d96946-b424f5",
+  "data": "2026-12-05",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
  "g": {
-  "2026-12-04_PHI_ATL": {
-   "d": "2026-12-04",
-   "a": "PHI",
-   "h": "ATL",
-   "tip": "2026-12-05T00:00Z",
-   "t": "2026-12-04T22:06:26Z",
+  "2026-12-05_BOS_DET": {
+   "d": "2026-12-05",
+   "a": "BOS",
+   "h": "DET",
+   "tip": "2026-12-06T00:30Z",
+   "t": "2026-12-05T09:29:28Z",
    "src": "dal vivo",
-   "mv": "03d92a7-b424f5",
-   "ap": 112.2,
-   "hp": 115.3,
-   "m": 3.1,
-   "p": 0.592,
-   "sd": 13.8,
-   "tot": 227.5,
-   "outA": "Jaylen Brown (out) -0,1; Dean Wade (out) -0,0",
-   "outH": "fuori da tempo, già nei minuti recenti: Asa Newell, CJ McCollum",
+   "mv": "8d96946-b424f5",
+   "ap": 105.9,
+   "hp": 103.4,
+   "m": -2.6,
+   "p": 0.421,
+   "sd": 13.4,
+   "tot": 209.3,
+   "outA": "",
+   "outH": "fuori da tempo, già nei minuti recenti: Jalen Duren, Cade Cunningham",
    "why": [
-    "Qualità dei giocatori disponibili: +2,2 per ATL",
-    "Fattore campo: +1,7 per ATL",
-    "Risultati recenti (altri modelli dell'ensemble): +0,7 per PHI"
+    "Qualità dei giocatori disponibili: +3,9 per BOS",
+    "Fattore campo: +1,7 per DET",
+    "Assenze DET: +0,2 per BOS"
    ],
    "mk": {
-    "sp": 1.5,
-    "tot": 226.5,
-    "ph": 0.498,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-04T22:06:26Z"
+    "sp": 4.5,
+    "tot": 206.5,
+    "ph": 0.377,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-05T09:29:28Z"
    },
-   "dmk": 4.6,
-   "motivo": "Modello +4,6 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
-   "injAsOf": "2026-12-04T17:00:00-05:00",
+   "dmk": 1.9,
+   "motivo": null,
+   "injAsOf": "2026-12-05T04:15:00-05:00",
    "fattori": {
-    "campo": 1.72,
-    "roster": 2.17,
-    "ass_h": -0.0,
-    "ass_a": 0.12,
+    "campo": 1.73,
+    "roster": -3.94,
+    "ass_h": -0.19,
+    "ass_a": -0.0,
     "contesto": -0.16,
-    "altri": -0.74
+    "altri": 0.01
    }
   },
-  "2026-12-04_SAS_DAL": {
-   "d": "2026-12-04",
-   "a": "SAS",
-   "h": "DAL",
-   "tip": "2026-12-05T02:30Z",
-   "t": "2026-12-04T22:06:26Z",
+  "2026-12-05_MEM_POR": {
+   "d": "2026-12-05",
+   "a": "MEM",
+   "h": "POR",
+   "tip": "2026-12-06T03:00Z",
+   "t": "2026-12-05T09:29:28Z",
    "src": "dal vivo",
-   "mv": "03d92a7-b424f5",
-   "ap": 116.5,
-   "hp": 108.2,
-   "m": -8.3,
-   "p": 0.261,
-   "sd": 13.4,
-   "tot": 224.7,
-   "outA": "",
-   "outH": "Marcus Sasser (molto in dubbio) +0,0; Caleb Martin (molto in dubbio) +0,4; fuori da tempo, già nei minuti recenti: Sergio de Larrea",
+   "mv": "8d96946-b424f5",
+   "ap": 113.3,
+   "hp": 114.7,
+   "m": 1.4,
+   "p": 0.541,
+   "sd": 14.0,
+   "tot": 228.0,
+   "outA": "fuori da tempo, già nei minuti recenti: Scotty Pippen Jr., GG Jackson, Jerami Grant",
+   "outH": "Jrue Holiday (in dubbio) -0,6; Damian Lillard (out) -0,3; Robert Williams III (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Vit Krejci",
    "why": [
-    "Qualità dei giocatori disponibili: +9,6 per SAS",
-    "Fattore campo: +1,7 per DAL",
-    "Risultati recenti (altri modelli dell'ensemble): +0,9 per SAS"
+    "Fattore campo: +1,7 per POR",
+    "Assenze POR (Jrue Holiday, Damian Lillard, Robert Williams III): +0,8 per MEM",
+    "Risultati recenti (altri modelli dell'ensemble): +0,4 per POR"
    ],
    "mk": {
-    "sp": 8.5,
+    "sp": -3.5,
     "tot": 224.5,
-    "ph": 0.265,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-04T22:06:26Z"
+    "ph": 0.593,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-05T09:29:28Z"
    },
-   "dmk": 0.2,
+   "dmk": -2.1,
    "motivo": null,
-   "injAsOf": "2026-12-04T17:00:00-05:00",
+   "injAsOf": "2026-12-05T04:15:00-05:00",
    "fattori": {
-    "campo": 1.72,
-    "roster": -9.59,
-    "ass_h": 0.35,
-    "ass_a": -0.0,
-    "contesto": 0.18,
-    "altri": -0.94
+    "campo": 1.73,
+    "roster": 0.09,
+    "ass_h": -0.83,
+    "ass_a": -0.03,
+    "contesto": 0.05,
+    "altri": 0.36
    }
   }
  }
