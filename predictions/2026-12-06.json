@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-06T09:10:23Z",
-  "modello": "3a9b317-b424f5",
+  "aggiornato": "2026-12-06T22:00:19Z",
+  "modello": "a44d8e8-b424f5",
   "data": "2026-12-06",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -91,39 +91,39 @@
    "a": "ORL",
    "h": "CLE",
    "tip": "2026-12-06T23:00Z",
-   "t": "2026-12-06T09:10:23Z",
+   "t": "2026-12-06T22:00:19Z",
    "src": "dal vivo",
-   "mv": "3a9b317-b424f5",
+   "mv": "a44d8e8-b424f5",
    "ap": 114.7,
-   "hp": 115.4,
-   "m": 0.7,
-   "p": 0.521,
+   "hp": 115.5,
+   "m": 0.8,
+   "p": 0.523,
    "sd": 14.1,
-   "tot": 230.1,
+   "tot": 230.2,
    "outA": "Alex Morales (out) +0,3; fuori da tempo, già nei minuti recenti: Paolo Banchero",
-   "outH": "Jarrett Allen (in dubbio) -0,4; Norchad Omier (out) +0,0; fuori da tempo, già nei minuti recenti: Evan Mobley",
+   "outH": "Jarrett Allen (in dubbio) -0,4; Norchad Omier (out) +0,0; Meleek Thomas (in dubbio) +0,3; fuori da tempo, già nei minuti recenti: Evan Mobley",
    "why": [
     "Fattore campo: +1,7 per CLE",
-    "Riposo e calendario: +0,5 per ORL",
-    "Qualità dei giocatori disponibili: +0,5 per CLE"
+    "Risultati recenti (altri modelli dell'ensemble): +0,6 per ORL",
+    "Riposo e calendario: +0,5 per ORL"
    ],
    "mk": {
-    "sp": -2.5,
-    "tot": 222.5,
-    "ph": 0.549,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-06T09:10:23Z"
+    "sp": -1.5,
+    "tot": 221.5,
+    "ph": 0.5,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-06T22:00:19Z"
    },
-   "dmk": -1.8,
+   "dmk": -0.7,
    "motivo": null,
-   "injAsOf": "2026-12-06T04:00:00-05:00",
+   "injAsOf": "2026-12-06T16:45:00-05:00",
    "fattori": {
     "campo": 1.71,
     "roster": 0.53,
-    "ass_h": -0.31,
+    "ass_h": -0.05,
     "ass_a": -0.31,
     "contesto": -0.53,
-    "altri": -0.37
+    "altri": -0.59
    }
   },
   "2026-12-06_WAS_NYK": {
@@ -131,39 +131,39 @@
    "a": "WAS",
    "h": "NYK",
    "tip": "2026-12-06T23:00Z",
-   "t": "2026-12-06T09:10:23Z",
+   "t": "2026-12-06T22:00:19Z",
    "src": "dal vivo",
-   "mv": "3a9b317-b424f5",
-   "ap": 104.5,
-   "hp": 115.8,
-   "m": 11.4,
-   "p": 0.815,
+   "mv": "a44d8e8-b424f5",
+   "ap": 104.7,
+   "hp": 115.5,
+   "m": 10.8,
+   "p": 0.804,
    "sd": 13.1,
-   "tot": 220.3,
-   "outA": "Deandre Ayton (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Justin Champagnie",
-   "outH": "OG Anunoby (in dubbio) -0,0; Jordan Clarkson (out) +0,0",
+   "tot": 220.1,
+   "outA": "Deandre Ayton (out) +0,3; fuori da tempo, già nei minuti recenti: Justin Champagnie",
+   "outH": "OG Anunoby (out) -0,2; Jordan Clarkson (out) +0,0",
    "why": [
     "Qualità dei giocatori disponibili: +9,9 per NYK",
     "Fattore campo: +1,7 per NYK",
     "Riposo e calendario: +0,5 per WAS"
    ],
    "mk": {
-    "sp": -10.5,
-    "tot": 218.5,
-    "ph": 0.799,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-06T09:10:23Z"
+    "sp": -9.5,
+    "tot": 216.5,
+    "ph": 0.762,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-06T22:00:19Z"
    },
-   "dmk": 0.9,
+   "dmk": 1.3,
    "motivo": null,
-   "injAsOf": "2026-12-06T04:00:00-05:00",
+   "injAsOf": "2026-12-06T16:45:00-05:00",
    "fattori": {
     "campo": 1.71,
     "roster": 9.92,
-    "ass_h": 0.02,
-    "ass_a": -0.14,
+    "ass_h": -0.18,
+    "ass_a": -0.3,
     "contesto": -0.46,
-    "altri": 0.32
+    "altri": 0.15
    }
   },
   "2026-12-06_LAC_MIN": {
@@ -171,39 +171,39 @@
    "a": "LAC",
    "h": "MIN",
    "tip": "2026-12-07T00:00Z",
-   "t": "2026-12-06T09:10:23Z",
+   "t": "2026-12-06T22:00:19Z",
    "src": "dal vivo",
-   "mv": "3a9b317-b424f5",
-   "ap": 106.7,
+   "mv": "a44d8e8-b424f5",
+   "ap": 107.2,
    "hp": 115.7,
-   "m": 9.1,
-   "p": 0.76,
+   "m": 8.4,
+   "p": 0.744,
    "sd": 13.3,
-   "tot": 222.4,
+   "tot": 222.9,
    "outA": "Yanic Konan Niederhauser (out) +0,1",
-   "outH": "LaMelo Ball (out) -0,5; fuori da tempo, già nei minuti recenti: Jaylen Clark, Anthony Edwards",
+   "outH": "LaMelo Ball (out) -0,5; Jaden McDaniels (in dubbio) -0,3; fuori da tempo, già nei minuti recenti: Jaylen Clark, Anthony Edwards",
    "why": [
     "Qualità dei giocatori disponibili: +7,9 per MIN",
     "Fattore campo: +1,7 per MIN",
-    "Assenze MIN (LaMelo Ball): +0,5 per LAC"
+    "Assenze MIN (LaMelo Ball, Jaden McDaniels): +0,9 per LAC"
    ],
    "mk": {
     "sp": -7.5,
-    "tot": 218.5,
-    "ph": 0.718,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-06T09:10:23Z"
+    "tot": 216.5,
+    "ph": 0.725,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-06T22:00:19Z"
    },
-   "dmk": 1.6,
+   "dmk": 0.9,
    "motivo": null,
-   "injAsOf": "2026-12-06T04:00:00-05:00",
+   "injAsOf": "2026-12-06T16:45:00-05:00",
    "fattori": {
     "campo": 1.71,
     "roster": 7.87,
-    "ass_h": -0.48,
+    "ass_h": -0.86,
     "ass_a": -0.15,
     "contesto": -0.16,
-    "altri": 0.27
+    "altri": 0.02
    }
   },
   "2026-12-06_LAL_OKC": {
@@ -211,39 +211,39 @@
    "a": "LAL",
    "h": "OKC",
    "tip": "2026-12-07T00:00Z",
-   "t": "2026-12-06T09:10:23Z",
+   "t": "2026-12-06T22:00:19Z",
    "src": "dal vivo",
-   "mv": "3a9b317-b424f5",
+   "mv": "a44d8e8-b424f5",
    "ap": 115.3,
    "hp": 113.4,
    "m": -1.9,
-   "p": 0.444,
+   "p": 0.442,
    "sd": 14.0,
    "tot": 228.7,
    "outA": "",
-   "outH": "fuori da tempo, già nei minuti recenti: Jaylin Williams, Jalen Williams, Cason Wallace",
+   "outH": "fuori da tempo, già nei minuti recenti: Nikola Topic, Jaylin Williams, Jalen Williams",
    "why": [
     "Qualità dei giocatori disponibili: +2,7 per LAL",
     "Fattore campo: +1,7 per OKC",
-    "Risultati recenti (altri modelli dell'ensemble): +0,7 per LAL"
+    "Risultati recenti (altri modelli dell'ensemble): +0,6 per LAL"
    ],
    "mk": {
-    "sp": 2.5,
+    "sp": -1.5,
     "tot": 224.5,
-    "ph": 0.457,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-06T09:10:23Z"
+    "ph": 0.526,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-06T22:00:19Z"
    },
-   "dmk": 0.6,
-   "motivo": null,
-   "injAsOf": "2026-12-06T04:00:00-05:00",
+   "dmk": -3.4,
+   "motivo": "Modello -3,4 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-06T16:45:00-05:00",
    "fattori": {
     "campo": 1.71,
     "roster": -2.72,
-    "ass_h": -0.28,
+    "ass_h": -0.39,
     "ass_a": -0.11,
     "contesto": 0.18,
-    "altri": -0.65
+    "altri": -0.63
    }
   },
   "2026-12-06_SAC_DEN": {
@@ -251,9 +251,9 @@
    "a": "SAC",
    "h": "DEN",
    "tip": "2026-12-07T02:00Z",
-   "t": "2026-12-06T09:10:23Z",
+   "t": "2026-12-06T22:00:19Z",
    "src": "dal vivo",
-   "mv": "3a9b317-b424f5",
+   "mv": "a44d8e8-b424f5",
    "ap": 107.3,
    "hp": 123.6,
    "m": 16.3,
@@ -269,14 +269,14 @@
    ],
    "mk": {
     "sp": -14.5,
-    "tot": 229.5,
-    "ph": 0.872,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-06T09:10:23Z"
+    "tot": 230.5,
+    "ph": 0.867,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-06T22:00:19Z"
    },
    "dmk": 1.8,
    "motivo": null,
-   "injAsOf": "2026-12-06T04:00:00-05:00",
+   "injAsOf": "2026-12-06T16:45:00-05:00",
    "fattori": {
     "campo": 1.71,
     "roster": 13.14,
