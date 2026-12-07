@@ -1318,6 +1318,12 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
     const c = f >= 0.75 ? ['c-hi', 'Favorita netta'] : f >= 0.6 ? ['c-mid', 'Favorita'] : ['c-lo', 'Equilibrata'];
     return '<span class="fchip ' + c[0] + '">' + c[1] + '</span>';
   }
+  // punteggio previsto senza pareggi (nel basket non esistono): la favorita ha sempre almeno un punto in più
+  function scorePair(ap, hp, homeFav) {
+    let a = Math.round(ap), h = Math.round(hp);
+    if (homeFav && h <= a) h = a + 1; else if (!homeFav && a <= h) a = h + 1;
+    return [a, h];
+  }
   function gameCard(g, bt) {
     const pr = M.predict(ctx, g);
     const fz = frozenFor(g);
@@ -1336,7 +1342,9 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
       combLine = '<p class="line comb"><b>Pronostico combinato</b>: modello ' + pct(side(pm)) + ' · bookmaker ' + pct(side(fz.mk.ph)) + ' → <b>' + esc(ts(fv)) + ' ' + pct(side(pH)) + '</b> <span class="muted">(peso del modello ' + pct(w) + (B.fitW != null ? ', imparato su ' + B.n + ' partite' : '') + ')</span></p>';
     }
     const pA = 1 - pH;
-    const fav = mg >= 0 ? g.h : g.a;
+    const fav = pH > 0.5 || (pH === 0.5 && mg >= 0) ? g.h : g.a;
+    const sc = scorePair(apS, hpS, fav === g.h);
+    const close = Math.abs(mg) < 0.5 || (mg >= 0) !== (fav === g.h);
     const preLbl = !r0 ? '' : (fz ? ' · <span class="muted">' + (fz.src === 'ricostruito' ? 'pronostico ricostruito con i dati di prima della partita' : 'pronostico salvato ' + esc(fmtTime(fz.t))) + '</span>' : ' · <span class="muted">pronostico pre-partita, solo rating</span>');
     let saved = '';
     if (fz && fz.mk) saved += '<p class="line mkt">Bookmaker: ' + mkText(fz) + '</p>';
@@ -1352,10 +1360,10 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
     const lh = M.playerLines(ctx, g.h, g.di, pr.hp), la = M.playerLines(ctx, g.a, g.di, pr.ap);
     return '<article class="game">' +
       '<header class="gh"><div class="side away">' + teamTag(g.a) + '<span class="tname">' + esc(tn(g.a)) + '</span>' + (pr.b2bA ? '<span class="b2b" title="Seconda partita in due giorni">B2B</span>' : '') + '</div>' +
-      '<div class="score" aria-label="Punteggio previsto"><span class="' + (fav === g.a ? 'win' : '') + '">' + f0(apS) + '</span><span class="dash">–</span><span class="' + (fav === g.h ? 'win' : '') + '">' + f0(hpS) + '</span></div>' +
+      '<div class="score" aria-label="Punteggio previsto"><span class="' + (fav === g.a ? 'win' : '') + '">' + sc[0] + '</span><span class="dash">–</span><span class="' + (fav === g.h ? 'win' : '') + '">' + sc[1] + '</span></div>' +
       '<div class="side home">' + teamTag(g.h) + '<span class="tname">' + esc(tn(g.h)) + '</span>' + (pr.b2bH ? '<span class="b2b" title="Seconda partita in due giorni">B2B</span>' : '') + '</div></header>' +
       '<div class="probs"><span class="pa">' + pct(pA) + '</span>' + probBar(pA, pH, g.a, g.h) + '<span class="ph">' + pct(pH) + '</span></div>' +
-      '<p class="line">' + confChip(pH) + ' <b>' + esc(ts(fav)) + '</b> di ' + f1(Math.abs(mg)) + ' punti · totale previsto ' + f0(hpS + apS) + ' · in casa ' + esc(ts(g.h)) + preLbl + '</p>' +
+      '<p class="line">' + confChip(pH) + (close ? ' partita in equilibrio, leggero vantaggio <b>' + esc(ts(fav)) + '</b>' : ' <b>' + esc(ts(fav)) + '</b> di ' + f1(Math.abs(mg)) + ' punti') + ' · totale previsto ' + f0(hpS + apS) + ' · in casa ' + esc(ts(g.h)) + preLbl + '</p>' +
       combLine + saved + result + newBlock(g) +
       (g.played ? '' : '<div class="absences"><div><span class="lbl">' + g.a + '</span>' + absenceList(pr.adjA) + '</div><div><span class="lbl">' + g.h + '</span>' + absenceList(pr.adjH) + '</div></div>') +
       (g.played ? '' : '<details class="players"><summary>Proiezioni giocatori</summary>' +
@@ -1369,7 +1377,7 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
     const n = newFor(g); if (!n) return '';
     const when = n.src === 'ricostruito' ? 'ricostruito con i dati di prima della partita' : 'calcolato ' + esc(fmtTime(n.t));
     let head = '<p class="line"><span class="nbadge">Nuovo modello</span> ' + newPick(n, g) +
-      (typeof n.ap === 'number' && typeof n.hp === 'number' ? ' · ' + f0(n.ap) + '–' + f0(n.hp) : '') +
+      (typeof n.ap === 'number' && typeof n.hp === 'number' ? ' · ' + scorePair(n.ap, n.hp, n.p >= 0.5).join('–') : '') +
       (typeof n.tot === 'number' ? ' · totale ' + f0(n.tot) : '');
     if (g.played) {
       const winner = g.hs > g.as ? g.h : g.a, fv = n.p >= 0.5 ? g.h : g.a;
