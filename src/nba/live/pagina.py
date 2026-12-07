@@ -36,7 +36,9 @@ S = 2026
 RES_FROM = "2026-11-18"          # la pagina incorpora già i risultati fino al 17/11
 INJ_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={e}"
-RESEND_H = 26                    # un documento cambiato viene rispedito per 26 ore (se un giro di copia salta)
+KEEP_D = 14                      # giorni: la copia avviene solo quando lo chiede l'utente (tasto della pagina),
+                                 # quindi pronostici, statistiche e documenti cambiati si rispediscono per 14 giorni
+RESEND_H = KEEP_D * 24
 ET = "America/New_York"
 
 TEAM_NAMES = {
@@ -280,9 +282,11 @@ def pstats_docs(g: pd.DataFrame, today: str, log: list[str]) -> dict:
                 continue
             st[d] = {"rows": rows, "t": _now().strftime("%Y-%m-%dT%H:%M:%SZ")}
             log.append(f"statistiche del {d}: {len(rows)} giocatori")
-        out[f"nba/pstats-{d}"] = {"d": d, "asOf": st[d]["t"], "rows": st[d]["rows"]}
-    # tengo solo gli ultimi 10 giorni nello stato
-    keep = (dt.date.fromisoformat(today) - dt.timedelta(days=10)).isoformat()
+    for d in sorted(st):
+        if d >= (dt.date.fromisoformat(today) - dt.timedelta(days=KEEP_D)).isoformat():
+            out[f"nba/pstats-{d}"] = {"d": d, "asOf": st[d]["t"], "rows": st[d]["rows"]}
+    # tengo solo gli ultimi KEEP_D giorni nello stato
+    keep = (dt.date.fromisoformat(today) - dt.timedelta(days=KEEP_D)).isoformat()
     _save("pstats.json", {k: v for k, v in st.items() if k >= keep})
     return out
 
@@ -405,17 +409,17 @@ def run() -> str:
             seen[k] = {"h": h, "t": ts}
         if now - pd.Timestamp(seen[k]["t"]) <= pd.Timedelta(hours=RESEND_H):
             ops.append({"op": "set", "path": k, "data": docs[k]})
-    keep = (dt.date.fromisoformat(today) - dt.timedelta(days=12)).isoformat()
+    keep = (dt.date.fromisoformat(today) - dt.timedelta(days=KEEP_D + 2)).isoformat()
     seen = {k: v for k, v in seen.items() if not k.startswith("nba/pstats-") or k[-10:] >= keep}
     _save("inviati.json", seen)
 
-    # pronostici congelati: li tengo per 2 giorni e li rispedisco a ogni giro, così un giro di GitHub senza copia
-    # successiva (per esempio un orario automatico di riserva) non perde nulla. Una partita già iniziata non viene
+    # pronostici congelati: li tengo per KEEP_D giorni e li rispedisco a ogni giro, così i giri di GitHub fra una
+    # copia e l'altra (la copia parte solo dal tasto della pagina) non perdono nulla. Una partita già iniziata non viene
     # più ricongelata, quindi la riga conservata è l'ultimo pronostico prima della palla a due.
     cong = _load("congelati.json", {})
     for k, v in (fr.get("merge") or {}).items():
         cong.setdefault(k, {}).update(v.get("g") or {})
-    lo = (dt.date.fromisoformat(today) - dt.timedelta(days=1)).isoformat()
+    lo = (dt.date.fromisoformat(today) - dt.timedelta(days=KEEP_D)).isoformat()
     cong = {k: {g: r for g, r in v.items() if g[:10] >= lo} for k, v in cong.items()}
     cong = {k: v for k, v in cong.items() if v}
     _save("congelati.json", cong)
