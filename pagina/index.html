@@ -985,16 +985,16 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
   'use strict';
   const M = window.NBAModel;
   const EMB = window.NBA_EMBEDDED;
-  const UPDATE_TIMES = '12:47, 23:47 e 2:47';
+  const UPDATE_TIMES = '15:30, 23:20, 23:50 e 2:30';
   let ctx = null, sim = null, rawNow = null, liveState = { status: 'loading', meta: null, asOf: Object.assign({}, EMB.asOf) };
   // registro dei pronostici salvati prima della palla a due (documenti nba/predlog-AAAA-MM)
   let predlog = {}, predlogState = 'loading';
   let proplog = {}, pstats = {}, proplogState = 'loading';
   // pronostici del nuovo modello (repository GitHub nbaPRE), copiati nel database: documenti nba/newlog-AAAA-MM
   let newlog = {}, newlogState = 'loading';
-  const NEW_TIMES = '12:47, 23:47 e 2:47';
+  const NEW_TIMES = '15:30, 23:20, 23:50 e 2:30';
   function newFor(g) { return newlog[g.d + '_' + g.a + '_' + g.h] || null; }
-  const FREEZE_TIMES = '12:47, 23:47 e 2:47';
+  const FREEZE_TIMES = '15:30, 23:20, 23:50 e 2:30';
   function frozenFor(g) { return predlog[g.d + '_' + g.a + '_' + g.h] || null; }
   function predlogMonths() {
     const out = [], end = todayET().slice(0, 7); let y = 2026, m = 10;
@@ -1125,8 +1125,9 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
   }
 
   /* ---------- tasto «Aggiorna dati»: avvia l'attività programmata che aggiorna il database ---------- */
-  const TRIGGER_ID = 'trig_01Xa4MUNLLwtfh4fJa1wUefp', SERVER = 'Claude Code Remote';
-  const MANUAL_NOTE = 'Manual run requested from the page\'s "Aggiorna dati" button: run all steps now.';
+  const TRIGGER_ID = 'trig_01L5pjqnuKS4fY92DgigbzT5', SERVER = 'Claude Code Remote';
+  const MANUAL_NOTE = 'Requested from the page\'s "Aggiorna dati" button.';
+  const ghTime = m => m && m.generato ? ' · dati preparati da GitHub ' + esc(fmtTime(m.generato)) : '';
   const upd = {
     mcp: null, state: 'idle', firedAt: 0, tick: null,
     el() { return { box: document.getElementById('upd'), btn: document.getElementById('btn-upd'), msg: document.getElementById('upd-msg') }; },
@@ -1140,7 +1141,7 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
       try { if (typeof claude !== 'undefined' && claude && typeof claude.use === 'function') this.mcp = await claude.use('mcp'); } catch (e) { this.mcp = null; }
       if (!this.mcp) return;
       document.getElementById('upd').hidden = false;
-      this.show(liveState.meta && liveState.meta.updated ? 'Ultimo aggiornamento ' + esc(fmtTime(liveState.meta.updated)) : 'Scarica risultati, statistiche e infortuni e ricalcola tutto.');
+      this.show(liveState.meta && liveState.meta.updated ? 'Ultima copia ' + esc(fmtTime(liveState.meta.updated)) + ghTime(liveState.meta) : 'Copia nella pagina gli ultimi dati preparati da GitHub.');
     },
     async go() {
       if (!this.mcp || this.state === 'running' || this.state === 'starting') return;
@@ -1154,8 +1155,8 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
       this.state = 'running'; this.firedAt = Date.now();
       const step = () => {
         const s = Math.floor((Date.now() - this.firedAt) / 1000);
-        if (s > 25 * 60) { this.stop(); this.state = 'idle'; this.show('Nessun dato nuovo dopo 25 minuti. L\'aggiornamento potrebbe essere ancora in corso o non riuscito: riprova più tardi.', 'err', false, false); return; }
-        this.show('<b>In corso da ' + Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + '</b> · risultati, statistiche giocatori e infortuni. Di solito servono 5-10 minuti: la pagina si ricalcola da sola quando arrivano i dati.', '', true, true);
+        if (s > 10 * 60) { this.stop(); this.state = 'idle'; this.show('Nessun dato nuovo dopo 10 minuti. L\'aggiornamento potrebbe essere ancora in corso o non riuscito: riprova più tardi.', 'err', false, false); return; }
+        this.show('<b>In corso da ' + Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + '</b> · copia degli ultimi dati preparati da GitHub. Di solito servono 1-3 minuti: la pagina si ricalcola da sola quando arrivano i dati.', '', true, true);
       };
       step(); this.stop(); this.tick = setInterval(step, 1000);
     },
@@ -1164,7 +1165,7 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
       if (!this.mcp) return;
       this.stop(); const was = this.state; this.state = 'idle';
       const note = meta && meta.note ? ' ' + esc(meta.note) : '';
-      this.show((was === 'running' ? '<b>Fatto:</b> pronostici ricalcolati (' : 'Dati aggiornati (') + esc(fmtTime(meta.updated)) + ').' + note, 'ok', false, false);
+      this.show((was === 'running' ? '<b>Fatto:</b> pronostici ricalcolati (' : 'Dati aggiornati (') + esc(fmtTime(meta.updated)) + ghTime(meta) + ').' + note, 'ok', false, false);
     },
     fail(e) {
       this.stop(); this.state = 'idle';
@@ -1574,7 +1575,7 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
 
   function viewVerifica() {
     let html = '<section class="view" aria-labelledby="h-ver"><div class="vhead"><h2 id="h-ver">Verifica dei pronostici</h2></div>' +
-      '<p class="hint">Ogni giorno alle ' + FREEZE_TIMES + ' (ora italiana) il pronostico del modello e la linea dei bookmaker per le partite non ancora iniziate vengono salvati nel database. Dopo la palla a due non cambiano più: qui li confronto con i risultati veri.</p>';
+      '<p class="hint">Ogni giorno, verso le ' + FREEZE_TIMES + ' (ora italiana), GitHub salva il pronostico del modello e la linea dei bookmaker per le partite non ancora iniziate; arrivano qui quando premi «Aggiorna dati». Dopo la palla a due non cambiano più: qui li confronto con i risultati veri.</p>';
     if (predlogState === 'loading') return html + '<p class="hint">Caricamento del registro…</p></section>';
     if (predlogState !== 'ok') return html + '<p class="hint">Il registro dei pronostici è nel database, che ora non è raggiungibile. Riapri la pagina più tardi.</p></section>';
     const V = verifyData(), done = V.done, pending = V.pending, S = vStats(done);
@@ -1882,7 +1883,7 @@ details.nout summary { cursor: pointer; font-size: 13px; color: var(--muted); }
       '<h3>Proiezioni dei giocatori</h3><p>Minuti, punti, rimbalzi, assist e triple partono dalle medie stagionali. Se mancano compagni, i minuti si ridistribuiscono sui disponibili. I punti vengono riproporzionati sui punti attesi della squadra in quella partita, quindi tengono conto della difesa avversaria. Le percentuali (per esempio «20+») e la doppia doppia vengono da una distribuzione normale attorno alla proiezione.</p>' +
       '<h3>Simulazione della stagione</h3><p>Le partite rimaste vengono giocate 2.000 volte. In ogni simulazione la forza di ogni squadra viene estratta dalla sua incertezza attuale, più ±' + f1(P.drift) + ' punti di possibile evoluzione da qui ad aprile. Le 2 partite per squadra della NBA Cup ancora da fissare vengono simulate contro una squadra media finché non entrano in calendario.</p>' +
       '<h3>Backtest</h3><p>Le metriche sopra sono calcolate a posteriori ma senza barare: per ogni giornata dal 28 ottobre il modello usa solo le partite giocate prima, compresi pesi e correzioni imparati fino a quel giorno. Anche il rating di partenza è ricostruito per data: i minuti di quest\'anno contano solo per la parte di stagione già giocata, il resto viene dai minuti 2025/26 (la versione precedente usava sempre i minuti di oggi e il backtest risultava troppo ottimista). Le assenze storiche non sono disponibili, quindi il backtest misura solo il modello di squadra.</p>' +
-      '<h3>Aggiornamento</h3><p>A ogni apertura la pagina legge il database e ricalcola tutto. Il database viene aggiornato in automatico ogni giorno alle ' + UPDATE_TIMES + ' (ora italiana): un giro su GitHub scarica risultati, quote, statistiche (Basketball-Reference) e infortuni (ESPN), fa girare entrambi i modelli e un\'attività di Claude copia tutto qui in un colpo solo. Dati in uso: risultati fino al ' + esc(shortDate(a.results)) + ', statistiche giocatori al ' + esc(shortDate(a.pergame)) + ', infortuni al ' + esc(shortDate(a.injuries)) + '.</p>' +
+      '<h3>Aggiornamento</h3><p>A ogni apertura la pagina legge il database e ricalcola tutto. Ogni giorno, verso le ' + UPDATE_TIMES + ' (ora italiana; GitHub a volte ritarda), un giro su GitHub scarica risultati, quote, statistiche (Basketball-Reference) e infortuni (ESPN) e fa girare entrambi i modelli, senza consumare crediti Claude. I dati arrivano in questa pagina solo quando premi «Aggiorna dati»: un\'attività di Claude li copia tutti in un colpo solo. Pronostici e statistiche restano disponibili su GitHub per 14 giorni, quindi basta premere il tasto almeno una volta ogni due settimane per non perdere nulla. Dati in uso: risultati fino al ' + esc(shortDate(a.results)) + ', statistiche giocatori al ' + esc(shortDate(a.pergame)) + ', infortuni al ' + esc(shortDate(a.injuries)) + '.</p>' +
       '<h3>Registro dei pronostici</h3><p>Ogni giorno alle ' + FREEZE_TIMES + ' (ora italiana), nel giro su GitHub, questo stesso modello viene eseguito con gli infortuni e le quote DraftKings più recenti di ESPN e il pronostico di ogni partita che inizia entro 20 ore viene salvato nel database. Un giro successivo sovrascrive il precedente solo per le partite non ancora cominciate, così resta l\'ultimo pronostico prima della palla a due. Dopo l\'inizio il pronostico non cambia più. La scheda Verifica li confronta con i risultati e con le quote; per le partite giocate, la scheda Partite mostra il pronostico salvato invece della ricostruzione del backtest.</p>' +
       '<h3>Limiti</h3><ul><li>A metà novembre ogni squadra ha giocato 12-15 partite: i rating sono ancora instabili, e l\'incertezza mostrata ne tiene conto.</li><li>Il modello non conosce scambi, minutaggi decisi dagli allenatori o turni di riposo non annunciati.</li><li>Le date di rientro sono stime dei report infortuni e spesso cambiano.</li><li>I pronostici sono stime statistiche, non consigli di scommessa.</li></ul>' +
       '<h3>Fonti</h3><ul class="src"><li><a href="https://www.basketball-reference.com/leagues/NBA_2027.html">Basketball-Reference</a>: calendario, risultati, statistiche e BPM (2026/27 e 2025/26)</li><li>Loghi delle squadre: ESPN, per uso personale</li><li><a href="https://www.espn.com/nba/injuries">ESPN</a>: report infortuni</li></ul></div></section>';
