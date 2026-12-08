@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-08T07:56:17Z",
-  "modello": "56d6044-b424f5",
+  "aggiornato": "2026-12-08T12:04:53Z",
+  "modello": "04a3670-b424f5",
   "data": "2026-12-08",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,9 +11,9 @@
    "a": "BOS",
    "h": "ATL",
    "tip": "2026-12-09T00:00Z",
-   "t": "2026-12-08T07:56:17Z",
+   "t": "2026-12-08T12:04:53Z",
    "src": "dal vivo",
-   "mv": "56d6044-b424f5",
+   "mv": "04a3670-b424f5",
    "ap": 111.7,
    "hp": 107.6,
    "m": -4.1,
@@ -29,14 +29,14 @@
    ],
    "mk": {
     "sp": 5.5,
-    "tot": 216.5,
-    "ph": 0.363,
+    "tot": 215.5,
+    "ph": 0.354,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-08T07:56:17Z"
+    "at": "2026-12-08T12:04:53Z"
    },
    "dmk": 1.4,
    "motivo": null,
-   "injAsOf": "2026-12-08T02:45:00-05:00",
+   "injAsOf": "2026-12-08T07:00:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -6.06,
@@ -51,9 +51,9 @@
    "a": "SAS",
    "h": "MEM",
    "tip": "2026-12-09T02:30Z",
-   "t": "2026-12-08T07:56:17Z",
+   "t": "2026-12-08T12:04:53Z",
    "src": "dal vivo",
-   "mv": "56d6044-b424f5",
+   "mv": "04a3670-b424f5",
    "ap": 115.4,
    "hp": 108.7,
    "m": -6.8,
@@ -72,11 +72,11 @@
     "tot": 219.5,
     "ph": 0.251,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-08T07:56:17Z"
+    "at": "2026-12-08T12:04:53Z"
    },
    "dmk": 1.7,
    "motivo": null,
-   "injAsOf": "2026-12-08T02:45:00-05:00",
+   "injAsOf": "2026-12-08T07:00:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -5.61,
