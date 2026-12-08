@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-08T07:45:48Z",
+  "modello": "cfbd348-b424f5",
+  "data": "2026-12-08",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2026-12-08_BOS_ATL": {
+   "d": "2026-12-08",
+   "a": "BOS",
+   "h": "ATL",
+   "tip": "2026-12-09T00:00Z",
+   "t": "2026-12-08T07:45:48Z",
+   "src": "dal vivo",
+   "mv": "cfbd348-b424f5",
+   "ap": 111.7,
+   "hp": 107.6,
+   "m": -4.1,
+   "p": 0.376,
+   "sd": 13.6,
+   "tot": 219.4,
+   "outA": "",
+   "outH": "Luguentz Dort (out) +1,0; fuori da tempo, già nei minuti recenti: Asa Newell, CJ McCollum",
+   "why": [
+    "Qualità dei giocatori disponibili: +6,1 per BOS",
+    "Fattore campo: +1,7 per ATL",
+    "Assenze ATL (Luguentz Dort; il modello valuta meglio chi li sostituisce): +1,0 per ATL"
+   ],
+   "mk": {
+    "sp": 5.5,
+    "tot": 216.5,
+    "ph": 0.363,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-08T07:45:48Z"
+   },
+   "dmk": 1.4,
+   "motivo": null,
+   "injAsOf": "2026-12-08T02:45:00-05:00",
+   "fattori": {
+    "campo": 1.72,
+    "roster": -6.06,
+    "ass_h": 1.02,
+    "ass_a": -0.0,
+    "contesto": -0.46,
+    "altri": -0.32
+   }
+  },
+  "2026-12-08_SAS_MEM": {
+   "d": "2026-12-08",
+   "a": "SAS",
+   "h": "MEM",
+   "tip": "2026-12-09T02:30Z",
+   "t": "2026-12-08T07:45:48Z",
+   "src": "dal vivo",
+   "mv": "cfbd348-b424f5",
+   "ap": 115.4,
+   "hp": 108.7,
+   "m": -6.8,
+   "p": 0.301,
+   "sd": 13.5,
+   "tot": 224.1,
+   "outA": "",
+   "outH": "Cedric Coward (in dubbio) -0,7; Ty Jerome (in dubbio) -0,5; fuori da tempo, già nei minuti recenti: Scotty Pippen Jr., Jerami Grant, GG Jackson",
+   "why": [
+    "Qualità dei giocatori disponibili: +5,6 per SAS",
+    "Assenze MEM (Cedric Coward, Ty Jerome): +2,0 per SAS",
+    "Fattore campo: +1,7 per MEM"
+   ],
+   "mk": {
+    "sp": 8.5,
+    "tot": 219.5,
+    "ph": 0.251,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-08T07:45:48Z"
+   },
+   "dmk": 1.7,
+   "motivo": null,
+   "injAsOf": "2026-12-08T02:45:00-05:00",
+   "fattori": {
+    "campo": 1.72,
+    "roster": -5.61,
+    "ass_h": -2.0,
+    "ass_a": -0.0,
+    "contesto": -0.53,
+    "altri": -0.35
+   }
+  }
+ }
+}
