@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-08T12:04:53Z",
-  "modello": "04a3670-b424f5",
+  "aggiornato": "2026-12-09T00:54:59Z",
+  "modello": "9274c8c-b424f5",
   "data": "2026-12-08",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -51,39 +51,39 @@
    "a": "SAS",
    "h": "MEM",
    "tip": "2026-12-09T02:30Z",
-   "t": "2026-12-08T12:04:53Z",
+   "t": "2026-12-09T00:54:59Z",
    "src": "dal vivo",
-   "mv": "04a3670-b424f5",
-   "ap": 115.4,
-   "hp": 108.7,
-   "m": -6.8,
-   "p": 0.301,
-   "sd": 13.5,
+   "mv": "9274c8c-b424f5",
+   "ap": 116.2,
+   "hp": 108.0,
+   "m": -8.2,
+   "p": 0.263,
+   "sd": 13.4,
    "tot": 224.1,
-   "outA": "",
-   "outH": "Cedric Coward (in dubbio) -0,7; Ty Jerome (in dubbio) -0,5; fuori da tempo, già nei minuti recenti: Scotty Pippen Jr., Jerami Grant, GG Jackson",
+   "outA": "Luke Kornet (out) +1,0",
+   "outH": "Ty Jerome (out) -1,2; Cedric Coward (in dubbio) -0,7; fuori da tempo, già nei minuti recenti: Scotty Pippen Jr., Jerami Grant, GG Jackson",
    "why": [
     "Qualità dei giocatori disponibili: +5,6 per SAS",
-    "Assenze MEM (Cedric Coward, Ty Jerome): +2,0 per SAS",
+    "Assenze MEM (Ty Jerome, Cedric Coward): +2,8 per SAS",
     "Fattore campo: +1,7 per MEM"
    ],
    "mk": {
-    "sp": 8.5,
-    "tot": 219.5,
-    "ph": 0.251,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-08T12:04:53Z"
+    "sp": 9.5,
+    "tot": 217.5,
+    "ph": 0.233,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-09T00:54:59Z"
    },
-   "dmk": 1.7,
+   "dmk": 1.3,
    "motivo": null,
-   "injAsOf": "2026-12-08T07:00:00-05:00",
+   "injAsOf": "2026-12-08T19:45:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -5.61,
-    "ass_h": -2.0,
-    "ass_a": -0.0,
+    "ass_h": -2.78,
+    "ass_a": -0.98,
     "contesto": -0.53,
-    "altri": -0.35
+    "altri": 0.01
    }
   }
  }
