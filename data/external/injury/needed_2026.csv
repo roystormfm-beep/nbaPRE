@@ -354,3 +354,5 @@ game_id,date,home,away,tip,url,report_ts
 2401937117,2026-12-10,LAC,HOU,2026-12-10T22:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_45PM.pdf,2026-12-10T21:45:00-05:00
 2401938680,2026-12-10,PHI,DET,2026-12-10T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_15PM.pdf,2026-12-10T18:15:00-05:00
 2401938765,2026-12-10,DAL,POR,2026-12-10T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_15PM.pdf,2026-12-10T19:15:00-05:00
+2401910090,2026-12-12,MEM,MIL,2026-12-12T17:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_30AM.pdf,2026-12-11T06:30:00-05:00
+2401910091,2026-12-12,WAS,CHA,2026-12-12T19:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_06_30AM.pdf,2026-12-11T06:30:00-05:00
