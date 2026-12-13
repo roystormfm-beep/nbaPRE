@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-13T09:50:43Z",
-  "modello": "3ee2214-b424f5",
+  "aggiornato": "2026-12-13T14:45:46Z",
+  "modello": "f6e56c3-b424f5",
   "data": "2026-12-13",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,39 +11,39 @@
    "a": "BOS",
    "h": "BKN",
    "tip": "2026-12-13T20:00Z",
-   "t": "2026-12-13T09:50:43Z",
+   "t": "2026-12-13T14:45:46Z",
    "src": "dal vivo",
-   "mv": "3ee2214-b424f5",
-   "ap": 115.6,
-   "hp": 106.2,
-   "m": -9.4,
-   "p": 0.232,
-   "sd": 13.3,
-   "tot": 221.8,
-   "outA": "Neemias Queta (in dubbio) -0,5; Paul George (in dubbio) -0,2",
+   "mv": "f6e56c3-b424f5",
+   "ap": 114.9,
+   "hp": 105.2,
+   "m": -9.7,
+   "p": 0.223,
+   "sd": 13.2,
+   "tot": 220.1,
+   "outA": "Neemias Queta (in dubbio) -0,5; Paul George (in dubbio) -0,2; Payton Pritchard (out) +1,2",
    "outH": "Grant Nelson (out) +0,6; fuori da tempo, già nei minuti recenti: Nolan Traore, Moritz Wagner",
    "why": [
     "Qualità dei giocatori disponibili: +11,0 per BOS",
     "Fattore campo: +1,7 per BKN",
-    "Risultati recenti (altri modelli dell'ensemble): +0,9 per BOS"
+    "Assenze BKN (Grant Nelson; il modello valuta meglio chi li sostituisce): +0,6 per BKN"
    ],
    "mk": {
-    "sp": 8.5,
-    "tot": 212.5,
-    "ph": 0.274,
+    "sp": 9.5,
+    "tot": 213.5,
+    "ph": 0.26,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T09:50:43Z"
+    "at": "2026-12-13T14:45:46Z"
    },
-   "dmk": -0.9,
+   "dmk": -0.2,
    "motivo": null,
-   "injAsOf": "2026-12-13T04:45:00-05:00",
+   "injAsOf": "2026-12-13T09:45:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -11.03,
     "ass_h": 0.64,
-    "ass_a": 0.71,
+    "ass_a": -0.45,
     "contesto": -0.53,
-    "altri": -0.89
+    "altri": -0.06
    }
   },
   "2026-12-13_TOR_OKC": {
@@ -51,9 +51,9 @@
    "a": "TOR",
    "h": "OKC",
    "tip": "2026-12-13T20:30Z",
-   "t": "2026-12-13T09:50:43Z",
+   "t": "2026-12-13T14:45:46Z",
    "src": "dal vivo",
-   "mv": "3ee2214-b424f5",
+   "mv": "f6e56c3-b424f5",
    "ap": 110.0,
    "hp": 115.1,
    "m": 5.1,
@@ -68,15 +68,15 @@
     "Assenze OKC (Josh Dix, Micah Peavy; il modello valuta meglio chi li sostituisce): +1,4 per OKC"
    ],
    "mk": {
-    "sp": -4.5,
+    "sp": -5.5,
     "tot": 222.5,
-    "ph": 0.631,
+    "ph": 0.637,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T09:50:43Z"
+    "at": "2026-12-13T14:45:46Z"
    },
-   "dmk": 0.6,
+   "dmk": -0.4,
    "motivo": null,
-   "injAsOf": "2026-12-13T04:45:00-05:00",
+   "injAsOf": "2026-12-13T09:45:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": 3.07,
@@ -91,9 +91,9 @@
    "a": "DET",
    "h": "IND",
    "tip": "2026-12-13T22:00Z",
-   "t": "2026-12-13T09:50:43Z",
+   "t": "2026-12-13T14:45:46Z",
    "src": "dal vivo",
-   "mv": "3ee2214-b424f5",
+   "mv": "f6e56c3-b424f5",
    "ap": 112.0,
    "hp": 108.9,
    "m": -3.1,
@@ -110,13 +110,13 @@
    "mk": {
     "sp": -1.5,
     "tot": 218.5,
-    "ph": 0.511,
+    "ph": 0.526,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T09:50:43Z"
+    "at": "2026-12-13T14:45:46Z"
    },
    "dmk": -4.6,
    "motivo": "Modello -4,6 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
-   "injAsOf": "2026-12-13T04:45:00-05:00",
+   "injAsOf": "2026-12-13T09:45:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -5.9,
@@ -131,9 +131,9 @@
    "a": "HOU",
    "h": "CHI",
    "tip": "2026-12-13T23:00Z",
-   "t": "2026-12-13T09:50:43Z",
+   "t": "2026-12-13T14:45:46Z",
    "src": "dal vivo",
-   "mv": "3ee2214-b424f5",
+   "mv": "f6e56c3-b424f5",
    "ap": 121.7,
    "hp": 109.8,
    "m": -11.9,
@@ -150,13 +150,13 @@
    "mk": {
     "sp": 10.5,
     "tot": 226.5,
-    "ph": 0.214,
+    "ph": 0.217,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T09:50:43Z"
+    "at": "2026-12-13T14:45:46Z"
    },
    "dmk": -1.4,
    "motivo": null,
-   "injAsOf": "2026-12-13T04:45:00-05:00",
+   "injAsOf": "2026-12-13T09:45:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -12.21,
@@ -171,9 +171,9 @@
    "a": "LAC",
    "h": "SAS",
    "tip": "2026-12-14T00:00Z",
-   "t": "2026-12-13T09:50:43Z",
+   "t": "2026-12-13T14:45:46Z",
    "src": "dal vivo",
-   "mv": "3ee2214-b424f5",
+   "mv": "f6e56c3-b424f5",
    "ap": 105.8,
    "hp": 117.1,
    "m": 11.3,
@@ -188,15 +188,15 @@
     "Fattore campo: +1,7 per SAS"
    ],
    "mk": {
-    "sp": -6.5,
-    "tot": 221.5,
-    "ph": 0.675,
+    "sp": -7.5,
+    "tot": 220.5,
+    "ph": 0.707,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T09:50:43Z"
+    "at": "2026-12-13T14:45:46Z"
    },
-   "dmk": 4.8,
-   "motivo": "Modello +4,8 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
-   "injAsOf": "2026-12-13T04:45:00-05:00",
+   "dmk": 3.8,
+   "motivo": "Modello +3,8 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
+   "injAsOf": "2026-12-13T09:45:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": 11.94,
@@ -211,9 +211,9 @@
    "a": "NOP",
    "h": "SAC",
    "tip": "2026-12-14T02:00Z",
-   "t": "2026-12-13T09:50:43Z",
+   "t": "2026-12-13T14:45:46Z",
    "src": "dal vivo",
-   "mv": "3ee2214-b424f5",
+   "mv": "f6e56c3-b424f5",
    "ap": 117.3,
    "hp": 113.9,
    "m": -3.4,
@@ -230,13 +230,13 @@
    "mk": {
     "sp": 4.5,
     "tot": 231.5,
-    "ph": 0.4,
+    "ph": 0.384,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T09:50:43Z"
+    "at": "2026-12-13T14:45:46Z"
    },
    "dmk": 1.1,
    "motivo": null,
-   "injAsOf": "2026-12-13T04:45:00-05:00",
+   "injAsOf": "2026-12-13T09:45:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -4.26,
