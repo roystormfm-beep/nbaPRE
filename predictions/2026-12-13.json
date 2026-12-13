@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-13T05:42:37Z",
-  "modello": "6e979aa-b424f5",
+  "aggiornato": "2026-12-13T09:42:05Z",
+  "modello": "593ecaa-b424f5",
   "data": "2026-12-13",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,9 +11,9 @@
    "a": "BOS",
    "h": "BKN",
    "tip": "2026-12-13T20:00Z",
-   "t": "2026-12-13T05:42:37Z",
+   "t": "2026-12-13T09:42:05Z",
    "src": "dal vivo",
-   "mv": "6e979aa-b424f5",
+   "mv": "593ecaa-b424f5",
    "ap": 115.6,
    "hp": 106.2,
    "m": -9.4,
@@ -30,13 +30,13 @@
    "mk": {
     "sp": 8.5,
     "tot": 212.5,
-    "ph": 0.266,
+    "ph": 0.274,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T05:42:37Z"
+    "at": "2026-12-13T09:42:05Z"
    },
    "dmk": -0.9,
    "motivo": null,
-   "injAsOf": "2026-12-13T00:30:00-05:00",
+   "injAsOf": "2026-12-13T04:30:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -11.03,
@@ -51,9 +51,9 @@
    "a": "TOR",
    "h": "OKC",
    "tip": "2026-12-13T20:30Z",
-   "t": "2026-12-13T05:42:37Z",
+   "t": "2026-12-13T09:42:05Z",
    "src": "dal vivo",
-   "mv": "6e979aa-b424f5",
+   "mv": "593ecaa-b424f5",
    "ap": 110.0,
    "hp": 115.1,
    "m": 5.1,
@@ -70,13 +70,13 @@
    "mk": {
     "sp": -4.5,
     "tot": 223.5,
-    "ph": 0.622,
+    "ph": 0.631,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T05:42:37Z"
+    "at": "2026-12-13T09:42:05Z"
    },
    "dmk": 0.6,
    "motivo": null,
-   "injAsOf": "2026-12-13T00:30:00-05:00",
+   "injAsOf": "2026-12-13T04:30:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": 3.07,
@@ -91,9 +91,9 @@
    "a": "DET",
    "h": "IND",
    "tip": "2026-12-13T22:00Z",
-   "t": "2026-12-13T05:42:37Z",
+   "t": "2026-12-13T09:42:05Z",
    "src": "dal vivo",
-   "mv": "6e979aa-b424f5",
+   "mv": "593ecaa-b424f5",
    "ap": 112.0,
    "hp": 108.9,
    "m": -3.1,
@@ -112,11 +112,11 @@
     "tot": 218.5,
     "ph": 0.511,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T05:42:37Z"
+    "at": "2026-12-13T09:42:05Z"
    },
    "dmk": -4.6,
    "motivo": "Modello -4,6 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
-   "injAsOf": "2026-12-13T00:30:00-05:00",
+   "injAsOf": "2026-12-13T04:30:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -5.9,
@@ -131,9 +131,9 @@
    "a": "HOU",
    "h": "CHI",
    "tip": "2026-12-13T23:00Z",
-   "t": "2026-12-13T05:42:37Z",
+   "t": "2026-12-13T09:42:05Z",
    "src": "dal vivo",
-   "mv": "6e979aa-b424f5",
+   "mv": "593ecaa-b424f5",
    "ap": 121.7,
    "hp": 109.8,
    "m": -11.9,
@@ -152,11 +152,11 @@
     "tot": 226.5,
     "ph": 0.214,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T05:42:37Z"
+    "at": "2026-12-13T09:42:05Z"
    },
    "dmk": -1.4,
    "motivo": null,
-   "injAsOf": "2026-12-13T00:30:00-05:00",
+   "injAsOf": "2026-12-13T04:30:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -12.21,
@@ -171,9 +171,9 @@
    "a": "LAC",
    "h": "SAS",
    "tip": "2026-12-14T00:00Z",
-   "t": "2026-12-13T05:42:37Z",
+   "t": "2026-12-13T09:42:05Z",
    "src": "dal vivo",
-   "mv": "6e979aa-b424f5",
+   "mv": "593ecaa-b424f5",
    "ap": 105.8,
    "hp": 117.1,
    "m": 11.3,
@@ -192,11 +192,11 @@
     "tot": 221.5,
     "ph": 0.675,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T05:42:37Z"
+    "at": "2026-12-13T09:42:05Z"
    },
    "dmk": 4.8,
    "motivo": "Modello +4,8 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
-   "injAsOf": "2026-12-13T00:30:00-05:00",
+   "injAsOf": "2026-12-13T04:30:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": 11.94,
@@ -211,9 +211,9 @@
    "a": "NOP",
    "h": "SAC",
    "tip": "2026-12-14T02:00Z",
-   "t": "2026-12-13T05:42:37Z",
+   "t": "2026-12-13T09:42:05Z",
    "src": "dal vivo",
-   "mv": "6e979aa-b424f5",
+   "mv": "593ecaa-b424f5",
    "ap": 117.3,
    "hp": 113.9,
    "m": -3.4,
@@ -229,14 +229,14 @@
    ],
    "mk": {
     "sp": 4.5,
-    "tot": 230.5,
+    "tot": 231.5,
     "ph": 0.4,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-13T05:42:37Z"
+    "at": "2026-12-13T09:42:05Z"
    },
    "dmk": 1.1,
    "motivo": null,
-   "injAsOf": "2026-12-13T00:30:00-05:00",
+   "injAsOf": "2026-12-13T04:30:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": -4.26,
