@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-15T11:36:51Z",
+  "modello": "3c4d9f3-b424f5",
+  "data": "2026-12-15",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2026-12-15_SAS_CLE": {
+   "d": "2026-12-15",
+   "a": "SAS",
+   "h": "CLE",
+   "tip": "2026-12-16T01:00Z",
+   "t": "2026-12-15T11:36:51Z",
+   "src": "dal vivo",
+   "mv": "3c4d9f3-b424f5",
+   "ap": 118.9,
+   "hp": 112.2,
+   "m": -6.7,
+   "p": 0.305,
+   "sd": 13.7,
+   "tot": 231.1,
+   "outA": "De'Aaron Fox (out) -0,7; Dylan Harper (in dubbio) -0,1; Luke Kornet (out) +0,7; Keldon Johnson (out) +0,8",
+   "outH": "",
+   "why": [
+    "Qualità dei giocatori disponibili: +7,6 per SAS",
+    "Fattore campo: +1,8 per CLE",
+    "Assenze SAS (De'Aaron Fox, Dylan Harper, Luke Kornet; il modello valuta meglio chi li sostituisce): +1,0 per SAS"
+   ],
+   "mk": {
+    "sp": 4.5,
+    "tot": 225.5,
+    "ph": 0.366,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-15T11:36:51Z"
+   },
+   "dmk": -2.2,
+   "motivo": null,
+   "injAsOf": "2026-12-15T06:30:00-05:00",
+   "fattori": {
+    "campo": 1.82,
+    "roster": -7.6,
+    "ass_h": 0.04,
+    "ass_a": -1.02,
+    "contesto": -0.37,
+    "altri": 0.41
+   }
+  },
+  "2026-12-15_DEN_POR": {
+   "d": "2026-12-15",
+   "a": "DEN",
+   "h": "POR",
+   "tip": "2026-12-16T04:00Z",
+   "t": "2026-12-15T11:36:51Z",
+   "src": "dal vivo",
+   "mv": "3c4d9f3-b424f5",
+   "ap": 118.4,
+   "hp": 115.6,
+   "m": -2.8,
+   "p": 0.419,
+   "sd": 14.0,
+   "tot": 234.0,
+   "outA": "Bryce Hopkins (out) +0,2; fuori da tempo, già nei minuti recenti: Spencer Jones",
+   "outH": "Jrue Holiday (out) -0,7; Toumani Camara (in dubbio) -0,2; fuori da tempo, già nei minuti recenti: Vit Krejci, Damian Lillard",
+   "why": [
+    "Qualità dei giocatori disponibili: +3,6 per DEN",
+    "Fattore campo: +1,8 per POR",
+    "Assenze POR (Jrue Holiday, Toumani Camara): +0,9 per DEN"
+   ],
+   "mk": {
+    "sp": 1.5,
+    "tot": 231.5,
+    "ph": 0.475,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-15T11:36:51Z"
+   },
+   "dmk": -1.3,
+   "motivo": null,
+   "injAsOf": "2026-12-15T06:30:00-05:00",
+   "fattori": {
+    "campo": 1.82,
+    "roster": -3.63,
+    "ass_h": -0.93,
+    "ass_a": -0.3,
+    "contesto": -0.16,
+    "altri": 0.45
+   }
+  }
+ }
+}
