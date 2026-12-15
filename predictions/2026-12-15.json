@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-15T16:18:10Z",
-  "modello": "50fa593-b424f5",
+  "aggiornato": "2026-12-15T20:40:26Z",
+  "modello": "696d4c5-b424f5",
   "data": "2026-12-15",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,39 +11,39 @@
    "a": "SAS",
    "h": "CLE",
    "tip": "2026-12-16T01:00Z",
-   "t": "2026-12-15T16:18:10Z",
+   "t": "2026-12-15T20:40:26Z",
    "src": "dal vivo",
-   "mv": "50fa593-b424f5",
+   "mv": "696d4c5-b424f5",
    "ap": 118.9,
-   "hp": 112.2,
-   "m": -6.7,
-   "p": 0.305,
+   "hp": 112.0,
+   "m": -6.9,
+   "p": 0.299,
    "sd": 13.7,
-   "tot": 231.1,
+   "tot": 230.9,
    "outA": "De'Aaron Fox (out) -0,7; Dylan Harper (in dubbio) -0,1; Luke Kornet (out) +0,7; Keldon Johnson (out) +0,8",
-   "outH": "",
+   "outH": "Evan Mobley (in dubbio) +0,1",
    "why": [
     "Qualità dei giocatori disponibili: +7,6 per SAS",
     "Fattore campo: +1,8 per CLE",
     "Assenze SAS (De'Aaron Fox, Dylan Harper, Luke Kornet; il modello valuta meglio chi li sostituisce): +1,0 per SAS"
    ],
    "mk": {
-    "sp": 4.5,
-    "tot": 224.5,
-    "ph": 0.366,
+    "sp": 5.5,
+    "tot": 223.5,
+    "ph": 0.339,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-15T16:18:10Z"
+    "at": "2026-12-15T20:40:26Z"
    },
-   "dmk": -2.2,
+   "dmk": -1.4,
    "motivo": null,
-   "injAsOf": "2026-12-15T11:15:00-05:00",
+   "injAsOf": "2026-12-15T15:30:00-05:00",
    "fattori": {
     "campo": 1.82,
     "roster": -7.6,
-    "ass_h": 0.04,
+    "ass_h": 0.18,
     "ass_a": -1.02,
     "contesto": -0.37,
-    "altri": 0.41
+    "altri": 0.09
    }
   },
   "2026-12-15_DEN_POR": {
@@ -51,9 +51,9 @@
    "a": "DEN",
    "h": "POR",
    "tip": "2026-12-16T04:00Z",
-   "t": "2026-12-15T16:18:10Z",
+   "t": "2026-12-15T20:40:26Z",
    "src": "dal vivo",
-   "mv": "50fa593-b424f5",
+   "mv": "696d4c5-b424f5",
    "ap": 118.4,
    "hp": 115.6,
    "m": -2.8,
@@ -68,15 +68,15 @@
     "Assenze POR (Jrue Holiday, Toumani Camara): +0,9 per DEN"
    ],
    "mk": {
-    "sp": 2.5,
+    "sp": 1.5,
     "tot": 234.5,
     "ph": 0.459,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-15T16:18:10Z"
+    "at": "2026-12-15T20:40:26Z"
    },
-   "dmk": -0.3,
+   "dmk": -1.3,
    "motivo": null,
-   "injAsOf": "2026-12-15T11:15:00-05:00",
+   "injAsOf": "2026-12-15T15:30:00-05:00",
    "fattori": {
     "campo": 1.82,
     "roster": -3.63,
