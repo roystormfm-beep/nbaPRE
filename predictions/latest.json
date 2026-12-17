@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-16T22:16:58Z",
-  "modello": "b98243d-b424f5",
+  "aggiornato": "2026-12-17T02:29:40Z",
+  "modello": "2c8c2d9-b424f5",
   "data": "2026-12-16",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -491,39 +491,39 @@
    "a": "LAL",
    "h": "MIN",
    "tip": "2026-12-17T02:30Z",
-   "t": "2026-12-16T22:16:58Z",
+   "t": "2026-12-17T02:29:40Z",
    "src": "dal vivo",
-   "mv": "b98243d-b424f5",
-   "ap": 111.7,
-   "hp": 112.8,
-   "m": 1.1,
-   "p": 0.532,
-   "sd": 13.9,
-   "tot": 224.5,
-   "outA": "Luka Doncic (in dubbio) -0,3",
-   "outH": "Bones Hyland (in dubbio) -0,2; Joan Beringer (out) -0,1; Terrence Shannon Jr. (out) +1,2; fuori da tempo, già nei minuti recenti: Jaylen Clark, Anthony Edwards",
+   "mv": "2c8c2d9-b424f5",
+   "ap": 111.9,
+   "hp": 111.7,
+   "m": -0.3,
+   "p": 0.492,
+   "sd": 14.0,
+   "tot": 223.6,
+   "outA": "",
+   "outH": "Bones Hyland (out) -0,5; Joan Beringer (out) -0,1; Terrence Shannon Jr. (out) +1,2; fuori da tempo, già nei minuti recenti: Anthony Edwards",
    "why": [
     "Fattore campo: +1,8 per MIN",
     "Qualità dei giocatori disponibili: +1,2 per LAL",
-    "Assenze MIN (Bones Hyland, Joan Beringer, Terrence Shannon Jr.; il modello valuta meglio chi li sostituisce): +0,6 per MIN"
+    "Risultati recenti (altri modelli dell'ensemble): +0,9 per LAL"
    ],
    "mk": {
-    "sp": -3.5,
-    "tot": 223.5,
-    "ph": 0.582,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-16T22:16:58Z"
+    "sp": 1.5,
+    "tot": 222.5,
+    "ph": 0.478,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-17T02:29:40Z"
    },
-   "dmk": -2.4,
+   "dmk": 1.2,
    "motivo": null,
-   "injAsOf": "2026-12-16T17:15:00-05:00",
+   "injAsOf": "2026-12-16T20:45:00-05:00",
    "fattori": {
     "campo": 1.82,
     "roster": -1.22,
-    "ass_h": 0.61,
-    "ass_a": 0.3,
+    "ass_h": 0.51,
+    "ass_a": 0.0,
     "contesto": -0.5,
-    "altri": 0.04
+    "altri": -0.87
    }
   }
  }
