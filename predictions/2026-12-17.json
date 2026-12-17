@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-17T07:32:54Z",
+  "modello": "769398f-b424f5",
+  "data": "2026-12-17",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2026-12-17_POR_IND": {
+   "d": "2026-12-17",
+   "a": "POR",
+   "h": "IND",
+   "tip": "2026-12-18T00:00Z",
+   "t": "2026-12-17T07:32:54Z",
+   "src": "dal vivo",
+   "mv": "769398f-b424f5",
+   "ap": 114.2,
+   "hp": 115.8,
+   "m": 1.6,
+   "p": 0.548,
+   "sd": 14.0,
+   "tot": 230.0,
+   "outA": "Jrue Holiday (molto in dubbio) -0,3; fuori da tempo, già nei minuti recenti: Vit Krejci, Damian Lillard",
+   "outH": "",
+   "why": [
+    "Fattore campo: +1,8 per IND",
+    "Riposo e calendario (IND in back-to-back): +1,6 per POR",
+    "Qualità dei giocatori disponibili: +0,9 per IND"
+   ],
+   "mk": {
+    "sp": 1.5,
+    "tot": 226.5,
+    "ph": 0.459,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-17T07:32:54Z"
+   },
+   "dmk": 3.1,
+   "motivo": "Modello +3,1 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | RIPOSO: forte effetto di riposo o calendario",
+   "injAsOf": "2026-12-17T02:30:00-05:00",
+   "fattori": {
+    "campo": 1.83,
+    "roster": 0.94,
+    "ass_h": 0.0,
+    "ass_a": 0.34,
+    "contesto": -1.58,
+    "altri": 0.1
+   }
+  },
+  "2026-12-17_DAL_PHI": {
+   "d": "2026-12-17",
+   "a": "DAL",
+   "h": "PHI",
+   "tip": "2026-12-18T00:00Z",
+   "t": "2026-12-17T07:32:54Z",
+   "src": "dal vivo",
+   "mv": "769398f-b424f5",
+   "ap": 111.6,
+   "hp": 114.3,
+   "m": 2.7,
+   "p": 0.581,
+   "sd": 13.8,
+   "tot": 226.0,
+   "outA": "",
+   "outH": "Labaron Philon Jr. (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Dean Wade, Jaylen Brown",
+   "why": [
+    "Fattore campo: +1,8 per PHI",
+    "Qualità dei giocatori disponibili: +1,7 per DAL",
+    "Riposo e calendario (DAL in back-to-back): +1,6 per PHI"
+   ],
+   "mk": {
+    "sp": -7.5,
+    "tot": 224.5,
+    "ph": 0.72,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-17T07:32:54Z"
+   },
+   "dmk": -4.8,
+   "motivo": "Modello -4,8 rispetto alla linea. RIPOSO: forte effetto di riposo o calendario",
+   "injAsOf": "2026-12-17T02:30:00-05:00",
+   "fattori": {
+    "campo": 1.83,
+    "roster": -1.68,
+    "ass_h": 0.7,
+    "ass_a": -0.0,
+    "contesto": 1.63,
+    "altri": 0.24
+   }
+  },
+  "2026-12-17_ATL_DEN": {
+   "d": "2026-12-17",
+   "a": "ATL",
+   "h": "DEN",
+   "tip": "2026-12-18T02:00Z",
+   "t": "2026-12-17T07:32:54Z",
+   "src": "dal vivo",
+   "mv": "769398f-b424f5",
+   "ap": 114.8,
+   "hp": 119.2,
+   "m": 4.3,
+   "p": 0.627,
+   "sd": 13.9,
+   "tot": 234.0,
+   "outA": "Jalen Johnson (out) -0,1; fuori da tempo, già nei minuti recenti: Asa Newell, CJ McCollum",
+   "outH": "fuori da tempo, già nei minuti recenti: Spencer Jones, Bryce Hopkins",
+   "why": [
+    "Qualità dei giocatori disponibili: +2,2 per DEN",
+    "Fattore campo: +1,8 per DEN",
+    "Risultati recenti (altri modelli dell'ensemble): +0,5 per DEN"
+   ],
+   "mk": {
+    "sp": -4.5,
+    "tot": 233.5,
+    "ph": 0.63,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-17T07:32:54Z"
+   },
+   "dmk": -0.2,
+   "motivo": null,
+   "injAsOf": "2026-12-17T02:30:00-05:00",
+   "fattori": {
+    "campo": 1.83,
+    "roster": 2.19,
+    "ass_h": -0.0,
+    "ass_a": 0.08,
+    "contesto": -0.29,
+    "altri": 0.53
+   }
+  }
+ }
+}
