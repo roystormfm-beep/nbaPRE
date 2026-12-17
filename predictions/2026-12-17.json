@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-17T07:32:54Z",
-  "modello": "769398f-b424f5",
+  "aggiornato": "2026-12-17T19:14:25Z",
+  "modello": "f8e8609-b424f5",
   "data": "2026-12-17",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,39 +11,39 @@
    "a": "POR",
    "h": "IND",
    "tip": "2026-12-18T00:00Z",
-   "t": "2026-12-17T07:32:54Z",
+   "t": "2026-12-17T19:14:25Z",
    "src": "dal vivo",
-   "mv": "769398f-b424f5",
-   "ap": 114.2,
-   "hp": 115.8,
-   "m": 1.6,
-   "p": 0.548,
-   "sd": 14.0,
-   "tot": 230.0,
+   "mv": "f8e8609-b424f5",
+   "ap": 115.0,
+   "hp": 115.2,
+   "m": 0.2,
+   "p": 0.506,
+   "sd": 14.1,
+   "tot": 230.2,
    "outA": "Jrue Holiday (molto in dubbio) -0,3; fuori da tempo, già nei minuti recenti: Vit Krejci, Damian Lillard",
-   "outH": "",
+   "outH": "Tyrese Haliburton (out) -0,4; Quenton Jackson (out) +0,0; T.J. McConnell (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Ben Sheppard",
    "why": [
     "Fattore campo: +1,8 per IND",
     "Riposo e calendario (IND in back-to-back): +1,6 per POR",
-    "Qualità dei giocatori disponibili: +0,9 per IND"
+    "Risultati recenti (altri modelli dell'ensemble): +0,9 per POR"
    ],
    "mk": {
-    "sp": 1.5,
-    "tot": 226.5,
-    "ph": 0.459,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-17T07:32:54Z"
+    "sp": 2.5,
+    "tot": 227.5,
+    "ph": 0.442,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-17T19:14:25Z"
    },
-   "dmk": 3.1,
-   "motivo": "Modello +3,1 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | RIPOSO: forte effetto di riposo o calendario",
-   "injAsOf": "2026-12-17T02:30:00-05:00",
+   "dmk": 2.7,
+   "motivo": null,
+   "injAsOf": "2026-12-17T14:00:00-05:00",
    "fattori": {
     "campo": 1.83,
     "roster": 0.94,
-    "ass_h": 0.0,
+    "ass_h": -0.37,
     "ass_a": 0.34,
     "contesto": -1.58,
-    "altri": 0.1
+    "altri": -0.94
    }
   },
   "2026-12-17_DAL_PHI": {
@@ -51,39 +51,39 @@
    "a": "DAL",
    "h": "PHI",
    "tip": "2026-12-18T00:00Z",
-   "t": "2026-12-17T07:32:54Z",
+   "t": "2026-12-17T19:14:25Z",
    "src": "dal vivo",
-   "mv": "769398f-b424f5",
-   "ap": 111.6,
-   "hp": 114.3,
-   "m": 2.7,
-   "p": 0.581,
-   "sd": 13.8,
-   "tot": 226.0,
-   "outA": "",
-   "outH": "Labaron Philon Jr. (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Dean Wade, Jaylen Brown",
+   "mv": "f8e8609-b424f5",
+   "ap": 110.7,
+   "hp": 115.0,
+   "m": 4.3,
+   "p": 0.628,
+   "sd": 13.7,
+   "tot": 225.8,
+   "outA": "Kyrie Irving (out) -0,8; P.J. Washington (out) +0,4; fuori da tempo, già nei minuti recenti: Sergio de Larrea",
+   "outH": "Jabari Walker (in dubbio) +0,1; fuori da tempo, già nei minuti recenti: Dean Wade, Jaylen Brown",
    "why": [
     "Fattore campo: +1,8 per PHI",
     "Qualità dei giocatori disponibili: +1,7 per DAL",
     "Riposo e calendario (DAL in back-to-back): +1,6 per PHI"
    ],
    "mk": {
-    "sp": -7.5,
+    "sp": -9.5,
     "tot": 224.5,
-    "ph": 0.72,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-17T07:32:54Z"
+    "ph": 0.749,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-17T19:14:25Z"
    },
-   "dmk": -4.8,
-   "motivo": "Modello -4,8 rispetto alla linea. RIPOSO: forte effetto di riposo o calendario",
-   "injAsOf": "2026-12-17T02:30:00-05:00",
+   "dmk": -5.2,
+   "motivo": "Modello -5,2 rispetto alla linea. RIPOSO: forte effetto di riposo o calendario",
+   "injAsOf": "2026-12-17T14:00:00-05:00",
    "fattori": {
     "campo": 1.83,
     "roster": -1.68,
-    "ass_h": 0.7,
-    "ass_a": -0.0,
+    "ass_h": 0.65,
+    "ass_a": 1.02,
     "contesto": 1.63,
-    "altri": 0.24
+    "altri": 0.87
    }
   },
   "2026-12-17_ATL_DEN": {
@@ -91,9 +91,9 @@
    "a": "ATL",
    "h": "DEN",
    "tip": "2026-12-18T02:00Z",
-   "t": "2026-12-17T07:32:54Z",
+   "t": "2026-12-17T19:14:25Z",
    "src": "dal vivo",
-   "mv": "769398f-b424f5",
+   "mv": "f8e8609-b424f5",
    "ap": 114.8,
    "hp": 119.2,
    "m": 4.3,
@@ -109,14 +109,14 @@
    ],
    "mk": {
     "sp": -4.5,
-    "tot": 233.5,
-    "ph": 0.63,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-17T07:32:54Z"
+    "tot": 234.5,
+    "ph": 0.615,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-17T19:14:25Z"
    },
    "dmk": -0.2,
    "motivo": null,
-   "injAsOf": "2026-12-17T02:30:00-05:00",
+   "injAsOf": "2026-12-17T14:00:00-05:00",
    "fattori": {
     "campo": 1.83,
     "roster": 2.19,
