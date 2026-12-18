@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-17T19:14:25Z",
-  "modello": "f8e8609-b424f5",
+  "aggiornato": "2026-12-18T01:30:46Z",
+  "modello": "703e2d4-b424f5",
   "data": "2026-12-17",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -91,39 +91,39 @@
    "a": "ATL",
    "h": "DEN",
    "tip": "2026-12-18T02:00Z",
-   "t": "2026-12-17T19:14:25Z",
+   "t": "2026-12-18T01:30:46Z",
    "src": "dal vivo",
-   "mv": "f8e8609-b424f5",
+   "mv": "703e2d4-b424f5",
    "ap": 114.8,
    "hp": 119.2,
-   "m": 4.3,
-   "p": 0.627,
+   "m": 4.4,
+   "p": 0.629,
    "sd": 13.9,
    "tot": 234.0,
    "outA": "Jalen Johnson (out) -0,1; fuori da tempo, già nei minuti recenti: Asa Newell, CJ McCollum",
-   "outH": "fuori da tempo, già nei minuti recenti: Spencer Jones, Bryce Hopkins",
+   "outH": "fuori da tempo, già nei minuti recenti: Spencer Jones",
    "why": [
     "Qualità dei giocatori disponibili: +2,2 per DEN",
     "Fattore campo: +1,8 per DEN",
-    "Risultati recenti (altri modelli dell'ensemble): +0,5 per DEN"
+    "Risultati recenti (altri modelli dell'ensemble): +0,6 per DEN"
    ],
    "mk": {
     "sp": -4.5,
-    "tot": 234.5,
+    "tot": 233.5,
     "ph": 0.615,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-17T19:14:25Z"
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-18T01:30:46Z"
    },
-   "dmk": -0.2,
+   "dmk": -0.1,
    "motivo": null,
-   "injAsOf": "2026-12-17T14:00:00-05:00",
+   "injAsOf": "2026-12-17T20:15:00-05:00",
    "fattori": {
     "campo": 1.83,
     "roster": 2.19,
     "ass_h": -0.0,
     "ass_a": 0.08,
     "contesto": -0.29,
-    "altri": 0.53
+    "altri": 0.58
    }
   }
  }
