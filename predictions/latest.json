@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-18T01:30:46Z",
-  "modello": "703e2d4-b424f5",
+  "aggiornato": "2026-12-18T01:50:42Z",
+  "modello": "3e74cb2-b424f5",
   "data": "2026-12-17",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -91,9 +91,9 @@
    "a": "ATL",
    "h": "DEN",
    "tip": "2026-12-18T02:00Z",
-   "t": "2026-12-18T01:30:46Z",
+   "t": "2026-12-18T01:50:42Z",
    "src": "dal vivo",
-   "mv": "703e2d4-b424f5",
+   "mv": "3e74cb2-b424f5",
    "ap": 114.8,
    "hp": 119.2,
    "m": 4.4,
@@ -110,9 +110,9 @@
    "mk": {
     "sp": -4.5,
     "tot": 233.5,
-    "ph": 0.615,
+    "ph": 0.608,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-18T01:30:46Z"
+    "at": "2026-12-18T01:50:42Z"
    },
    "dmk": -0.1,
    "motivo": null,
