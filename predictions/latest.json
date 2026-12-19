@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-19T06:43:41Z",
-  "modello": "2e61b01-b424f5",
+  "aggiornato": "2026-12-19T18:40:34Z",
+  "modello": "0f7b59d-b424f5",
   "data": "2026-12-19",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -11,36 +11,36 @@
    "a": "POR",
    "h": "CHA",
    "tip": "2026-12-19T23:00Z",
-   "t": "2026-12-19T06:43:41Z",
+   "t": "2026-12-19T18:40:34Z",
    "src": "dal vivo",
-   "mv": "2e61b01-b424f5",
+   "mv": "0f7b59d-b424f5",
    "ap": 110.3,
    "hp": 108.2,
-   "m": -2.0,
-   "p": 0.439,
+   "m": -2.1,
+   "p": 0.436,
    "sd": 13.7,
    "tot": 218.5,
    "outA": "Chris Youngblood (out) +0,3; fuori da tempo, già nei minuti recenti: Vit Krejci, Damian Lillard, Jrue Holiday",
-   "outH": "",
+   "outH": "fuori da tempo, già nei minuti recenti: Hannes Steinbach",
    "why": [
     "Riposo e calendario (CHA in back-to-back): +2,3 per POR",
     "Fattore campo: +1,8 per CHA",
     "Assenze POR (Chris Youngblood; il modello valuta meglio chi li sostituisce): +1,3 per POR"
    ],
    "mk": {
-    "sp": 4.5,
-    "tot": 212.5,
-    "ph": 0.384,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-19T06:43:41Z"
+    "sp": 3.5,
+    "tot": 213.5,
+    "ph": 0.407,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-19T18:40:34Z"
    },
-   "dmk": 2.5,
+   "dmk": 1.4,
    "motivo": null,
-   "injAsOf": "2026-12-19T01:30:00-05:00",
+   "injAsOf": "2026-12-19T13:30:00-05:00",
    "fattori": {
     "campo": 1.75,
     "roster": 0.03,
-    "ass_h": 0.0,
+    "ass_h": -0.09,
     "ass_a": -1.28,
     "contesto": -2.33,
     "altri": -0.2
@@ -51,39 +51,39 @@
    "a": "ORL",
    "h": "ATL",
    "tip": "2026-12-20T00:00Z",
-   "t": "2026-12-19T06:43:41Z",
+   "t": "2026-12-19T18:40:34Z",
    "src": "dal vivo",
-   "mv": "2e61b01-b424f5",
-   "ap": 110.0,
-   "hp": 112.7,
-   "m": 2.7,
-   "p": 0.581,
-   "sd": 13.8,
-   "tot": 222.8,
-   "outA": "",
+   "mv": "0f7b59d-b424f5",
+   "ap": 109.1,
+   "hp": 113.6,
+   "m": 4.5,
+   "p": 0.635,
+   "sd": 13.6,
+   "tot": 222.7,
+   "outA": "Franz Wagner (out) -0,7; Wendell Carter Jr. (in dubbio) -0,0; fuori da tempo, già nei minuti recenti: Paolo Banchero",
    "outH": "Aaron Wiggins (out) -0,1; Jalen Johnson (out) +0,0; fuori da tempo, già nei minuti recenti: Asa Newell, CJ McCollum",
    "why": [
     "Riposo e calendario (ORL in back-to-back): +2,2 per ATL",
-    "Risultati recenti (altri modelli dell'ensemble): +2,0 per ORL",
-    "Fattore campo: +1,8 per ATL"
+    "Fattore campo: +1,8 per ATL",
+    "Risultati recenti (altri modelli dell'ensemble): +0,9 per ORL"
    ],
    "mk": {
     "sp": -4.5,
-    "tot": 218.5,
-    "ph": 0.616,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-19T06:43:41Z"
+    "tot": 215.5,
+    "ph": 0.615,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-19T18:40:34Z"
    },
-   "dmk": -1.8,
+   "dmk": -0.0,
    "motivo": null,
-   "injAsOf": "2026-12-19T01:30:00-05:00",
+   "injAsOf": "2026-12-19T13:30:00-05:00",
    "fattori": {
     "campo": 1.75,
     "roster": 0.8,
     "ass_h": -0.05,
-    "ass_a": -0.0,
+    "ass_a": 0.72,
     "contesto": 2.17,
-    "altri": -2.0
+    "altri": -0.91
    }
   },
   "2026-12-19_CHI_DAL": {
@@ -91,9 +91,9 @@
    "a": "CHI",
    "h": "DAL",
    "tip": "2026-12-20T01:00Z",
-   "t": "2026-12-19T06:43:41Z",
+   "t": "2026-12-19T18:40:34Z",
    "src": "dal vivo",
-   "mv": "2e61b01-b424f5",
+   "mv": "0f7b59d-b424f5",
    "ap": 113.7,
    "hp": 116.9,
    "m": 3.2,
@@ -109,14 +109,14 @@
    ],
    "mk": {
     "sp": -6.5,
-    "tot": 228.5,
-    "ph": 0.673,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-19T06:43:41Z"
+    "tot": 227.5,
+    "ph": 0.669,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-19T18:40:34Z"
    },
    "dmk": -3.3,
    "motivo": "Modello -3,3 rispetto alla linea. RIPOSO: forte effetto di riposo o calendario",
-   "injAsOf": "2026-12-19T01:30:00-05:00",
+   "injAsOf": "2026-12-19T13:30:00-05:00",
    "fattori": {
     "campo": 1.75,
     "roster": 1.47,
@@ -131,9 +131,9 @@
    "a": "LAL",
    "h": "DEN",
    "tip": "2026-12-20T02:00Z",
-   "t": "2026-12-19T06:43:41Z",
+   "t": "2026-12-19T18:40:34Z",
    "src": "dal vivo",
-   "mv": "2e61b01-b424f5",
+   "mv": "0f7b59d-b424f5",
    "ap": 118.6,
    "hp": 120.4,
    "m": 1.8,
@@ -148,15 +148,15 @@
     "Fattore campo: +1,8 per DEN"
    ],
    "mk": {
-    "sp": -4.5,
-    "tot": 231.5,
-    "ph": 0.615,
-    "src": "DraftKings via ESPN",
-    "at": "2026-12-19T06:43:41Z"
+    "sp": -5.5,
+    "tot": 232.5,
+    "ph": 0.656,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-19T18:40:34Z"
    },
-   "dmk": -2.7,
-   "motivo": null,
-   "injAsOf": "2026-12-19T01:30:00-05:00",
+   "dmk": -3.7,
+   "motivo": "Modello -3,7 rispetto alla linea. RIPOSO: forte effetto di riposo o calendario",
+   "injAsOf": "2026-12-19T13:30:00-05:00",
    "fattori": {
     "campo": 1.75,
     "roster": -1.91,
