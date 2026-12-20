@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-19T18:40:34Z",
-  "modello": "0f7b59d-b424f5",
+  "aggiornato": "2026-12-20T01:01:04Z",
+  "modello": "68f8af7-b424f5",
   "data": "2026-12-19",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -131,39 +131,39 @@
    "a": "LAL",
    "h": "DEN",
    "tip": "2026-12-20T02:00Z",
-   "t": "2026-12-19T18:40:34Z",
+   "t": "2026-12-20T01:01:04Z",
    "src": "dal vivo",
-   "mv": "0f7b59d-b424f5",
-   "ap": 118.6,
-   "hp": 120.4,
-   "m": 1.8,
-   "p": 0.552,
-   "sd": 14.2,
-   "tot": 239.0,
-   "outA": "",
-   "outH": "Trevon Brazile (out) +1,4",
+   "mv": "68f8af7-b424f5",
+   "ap": 116.5,
+   "hp": 122.2,
+   "m": 5.7,
+   "p": 0.665,
+   "sd": 13.9,
+   "tot": 238.7,
+   "outA": "Luka Doncic (out) -2,8; Matisse Thybulle (out) +0,4; Adou Thiero (out) +0,7",
+   "outH": "Trevon Brazile (out) +1,4; fuori da tempo, già nei minuti recenti: Bryce Hopkins",
    "why": [
+    "Assenze LAL (Luka Doncic, Matisse Thybulle, Adou Thiero): +2,3 per DEN",
     "Qualità dei giocatori disponibili: +1,9 per LAL",
-    "Riposo e calendario (LAL in back-to-back): +1,8 per DEN",
-    "Fattore campo: +1,8 per DEN"
+    "Riposo e calendario (LAL in back-to-back): +1,8 per DEN"
    ],
    "mk": {
-    "sp": -5.5,
+    "sp": -7.5,
     "tot": 232.5,
-    "ph": 0.656,
+    "ph": 0.697,
     "src": "Draft Kings via ESPN",
-    "at": "2026-12-19T18:40:34Z"
+    "at": "2026-12-20T01:01:04Z"
    },
-   "dmk": -3.7,
-   "motivo": "Modello -3,7 rispetto alla linea. RIPOSO: forte effetto di riposo o calendario",
-   "injAsOf": "2026-12-19T13:30:00-05:00",
+   "dmk": -1.8,
+   "motivo": null,
+   "injAsOf": "2026-12-19T20:00:00-05:00",
    "fattori": {
     "campo": 1.75,
     "roster": -1.91,
     "ass_h": 1.37,
-    "ass_a": -0.0,
+    "ass_a": 2.29,
     "contesto": 1.83,
-    "altri": -1.25
+    "altri": 0.37
    }
   }
  }
