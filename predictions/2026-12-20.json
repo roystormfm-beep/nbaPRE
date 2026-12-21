@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-21T01:19:08Z",
-  "modello": "342b9f2-b424f5",
+  "aggiornato": "2026-12-21T01:38:38Z",
+  "modello": "5a42e3f-b424f5",
   "data": "2026-12-20",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -371,9 +371,9 @@
    "a": "IND",
    "h": "LAC",
    "tip": "2026-12-21T03:00Z",
-   "t": "2026-12-21T01:19:08Z",
+   "t": "2026-12-21T01:38:38Z",
    "src": "dal vivo",
-   "mv": "342b9f2-b424f5",
+   "mv": "5a42e3f-b424f5",
    "ap": 115.6,
    "hp": 113.7,
    "m": -2.0,
@@ -388,15 +388,15 @@
     "Assenze IND (Tyrese Haliburton, Braden Smith): +0,4 per LAC"
    ],
    "mk": {
-    "sp": 4.5,
-    "tot": 224.5,
-    "ph": 0.377,
+    "sp": 5.5,
+    "tot": 225.5,
+    "ph": 0.371,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-21T01:19:08Z"
+    "at": "2026-12-21T01:38:38Z"
    },
-   "dmk": 2.5,
-   "motivo": null,
-   "injAsOf": "2026-12-20T20:15:00-05:00",
+   "dmk": 3.5,
+   "motivo": "Modello +3,5 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-20T20:30:00-05:00",
    "fattori": {
     "campo": 1.75,
     "roster": -4.18,
