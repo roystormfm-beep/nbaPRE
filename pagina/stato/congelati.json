@@ -2554,31 +2554,31 @@
   },
   "2026-12-20_IND_LAC": {
    "a": "IND",
-   "ap": 112.4,
+   "ap": 112.5,
    "b2b": "",
    "d": "2026-12-20",
    "h": "LAC",
-   "hp": 111,
-   "ik": 1.245,
-   "injAsOf": "file (117 righe, 29 squadre)",
-   "ix": 0.89,
-   "m": -1.4,
+   "hp": 110.9,
+   "ik": 1.223,
+   "injAsOf": "file (113 righe, 30 squadre)",
+   "ix": 0.83,
+   "m": -1.5,
    "mk": {
-    "at": "2026-12-20T18:43:41Z",
-    "mla": -202,
-    "mlh": 168,
-    "ph": 0.358,
-    "sp": 5.5,
-    "src": "Draft Kings via ESPN",
-    "tot": 223.5
+    "at": "2026-12-21T01:19:09Z",
+    "mla": -185,
+    "mlh": 155,
+    "ph": 0.377,
+    "sp": 4.5,
+    "src": "DraftKings via ESPN",
+    "tot": 224.5
    },
    "mv": "d624f95c",
    "outA": "Tyrese Haliburton -2.9; Quenton Jackson -0.8",
-   "outH": "Brandon Ingram (in dubbio) -0.7; Isaiah Jackson (in dubbio) -0.4",
-   "p": 0.457,
+   "outH": "Brandon Ingram (in dubbio) -0.6; Isaiah Jackson (in dubbio) -0.3",
+   "p": 0.454,
    "sd": 13.4,
    "src": "auto",
-   "t": "2026-12-20T18:43:41Z",
+   "t": "2026-12-21T01:19:09Z",
    "tip": "2026-12-21T03:00:00Z"
   },
   "2026-12-20_OKC_ATL": {
@@ -17070,7 +17070,7 @@
      "tp": 1.7
     }
    ],
-   "t": "2026-12-20T18:43:41Z",
+   "t": "2026-12-21T01:19:09Z",
    "tip": "2026-12-21T03:00:00Z"
   },
   "2026-12-20_OKC_ATL": {

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-20T18:43:40Z",
-  "modello": "56da87d-b424f5",
+  "aggiornato": "2026-12-21T01:19:08Z",
+  "modello": "342b9f2-b424f5",
   "data": "2026-12-20",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -371,39 +371,39 @@
    "a": "IND",
    "h": "LAC",
    "tip": "2026-12-21T03:00Z",
-   "t": "2026-12-20T18:43:40Z",
+   "t": "2026-12-21T01:19:08Z",
    "src": "dal vivo",
-   "mv": "56da87d-b424f5",
-   "ap": 115.8,
-   "hp": 113.2,
-   "m": -2.6,
-   "p": 0.422,
-   "sd": 13.9,
-   "tot": 229.0,
+   "mv": "342b9f2-b424f5",
+   "ap": 115.6,
+   "hp": 113.7,
+   "m": -2.0,
+   "p": 0.442,
+   "sd": 14.0,
+   "tot": 229.3,
    "outA": "Tyrese Haliburton (out) -0,4; Braden Smith (in dubbio) +0,0; fuori da tempo, già nei minuti recenti: Ben Sheppard, Quenton Jackson",
-   "outH": "Isaiah Jackson (in dubbio) -0,2; Brandon Ingram (in dubbio) -0,2; Yanic Konan Niederhauser (in dubbio) -0,1",
+   "outH": "Yanic Konan Niederhauser (out) +0,1",
    "why": [
     "Qualità dei giocatori disponibili: +4,2 per IND",
     "Fattore campo: +1,8 per LAC",
-    "Assenze LAC (Isaiah Jackson, Brandon Ingram, Yanic Konan Niederhauser): +0,6 per IND"
+    "Assenze IND (Tyrese Haliburton, Braden Smith): +0,4 per LAC"
    ],
    "mk": {
-    "sp": 5.5,
-    "tot": 223.5,
-    "ph": 0.358,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-20T18:43:40Z"
+    "sp": 4.5,
+    "tot": 224.5,
+    "ph": 0.377,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-21T01:19:08Z"
    },
-   "dmk": 2.9,
+   "dmk": 2.5,
    "motivo": null,
-   "injAsOf": "2026-12-20T13:30:00-05:00",
+   "injAsOf": "2026-12-20T20:15:00-05:00",
    "fattori": {
     "campo": 1.75,
     "roster": -4.18,
-    "ass_h": -0.58,
+    "ass_h": -0.02,
     "ass_a": 0.42,
     "contesto": 0.05,
-    "altri": -0.08
+    "altri": 0.02
    }
   }
  }
