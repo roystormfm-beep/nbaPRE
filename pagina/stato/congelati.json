@@ -2728,60 +2728,60 @@
   },
   "2026-12-22_DAL_GSW": {
    "a": "DAL",
-   "ap": 111.9,
+   "ap": 113.6,
    "b2b": "",
    "d": "2026-12-22",
    "h": "GSW",
-   "hp": 114.4,
+   "hp": 112.6,
    "ik": 1.146,
-   "injAsOf": "file (112 righe, 29 squadre)",
-   "ix": 2.17,
-   "m": 2.5,
+   "injAsOf": "file (114 righe, 29 squadre)",
+   "ix": -0.89,
+   "m": -1,
    "mk": {
-    "at": "2026-12-22T07:45:43Z",
-    "mla": 130,
-    "mlh": -155,
-    "ph": 0.583,
-    "sp": -3.5,
+    "at": "2026-12-22T20:29:57Z",
+    "mla": 124,
+    "mlh": -148,
+    "ph": 0.572,
+    "sp": -2.5,
     "src": "Draft Kings via ESPN",
-    "tot": 226.5
+    "tot": 227.5
    },
    "mv": "d624f95c",
    "outA": "Kyrie Irving -2; P.J. Washington -0.8; Naji Marshall (in dubbio) -0.4",
-   "outH": "De'Anthony Melton (in dubbio) -0.4; Al Horford (in dubbio) -0.4; Draymond Green (in dubbio) -0.3; Gary Payton II (in dubbio) -0.3",
-   "p": 0.574,
+   "outH": "Stephen Curry -4.2; De'Anthony Melton (in dubbio) -0.4; Al Horford (in dubbio) -0.4; Draymond Green (in dubbio) -0.3",
+   "p": 0.469,
    "sd": 13.3,
    "src": "auto",
-   "t": "2026-12-22T07:45:43Z",
+   "t": "2026-12-22T20:29:57Z",
    "tip": "2026-12-23T03:30:00Z"
   },
   "2026-12-22_DET_OKC": {
    "a": "DET",
-   "ap": 111,
+   "ap": 110.8,
    "b2b": "",
    "d": "2026-12-22",
    "h": "OKC",
-   "hp": 110.3,
+   "hp": 110.5,
    "ik": 1.146,
-   "injAsOf": "file (112 righe, 29 squadre)",
-   "ix": -1.41,
-   "m": -0.6,
+   "injAsOf": "file (114 righe, 29 squadre)",
+   "ix": -1.11,
+   "m": -0.3,
    "mk": {
-    "at": "2026-12-22T07:45:43Z",
-    "mla": 111,
-    "mlh": -131,
-    "ph": 0.545,
-    "sp": -2.5,
+    "at": "2026-12-22T20:29:57Z",
+    "mla": 100,
+    "mlh": -118,
+    "ph": 0.52,
+    "sp": -1.5,
     "src": "Draft Kings via ESPN",
-    "tot": 218.5
+    "tot": 219.5
    },
    "mv": "d624f95c",
-   "outA": "Cade Cunningham -4; Jalen Duren -1.9",
+   "outA": "Cade Cunningham -4; Jalen Duren -1.9; John Collins (in dubbio) -0.3",
    "outH": "Chet Holmgren -2.5; Alex Caruso -1.7; Ajay Mitchell -1.5; Jalen Williams -1.5",
-   "p": 0.481,
+   "p": 0.491,
    "sd": 13.3,
    "src": "auto",
-   "t": "2026-12-22T07:45:43Z",
+   "t": "2026-12-22T20:29:57Z",
    "tip": "2026-12-23T01:00:00Z"
   },
   "2026-12-22_TOR_WAS": {
@@ -2792,17 +2792,17 @@
    "h": "WAS",
    "hp": 112.2,
    "ik": 1.146,
-   "injAsOf": "file (112 righe, 29 squadre)",
+   "injAsOf": "file (114 righe, 29 squadre)",
    "ix": 2.82,
    "m": 0.6,
    "mk": {
-    "at": "2026-12-22T07:45:43Z",
-    "mla": -105,
-    "mlh": -112,
-    "ph": 0.508,
+    "at": "2026-12-22T20:29:57Z",
+    "mla": -101,
+    "mlh": -117,
+    "ph": 0.518,
     "sp": -1.5,
     "src": "Draft Kings via ESPN",
-    "tot": 220.5
+    "tot": 221.5
    },
    "mv": "d624f95c",
    "outA": "Scottie Barnes -3.8; Kawhi Leonard -3.3; Jakob Poeltl (in dubbio) -0.6; Trayce Jackson-Davis -0.5",
@@ -2810,7 +2810,7 @@
    "p": 0.518,
    "sd": 13.3,
    "src": "auto",
-   "t": "2026-12-22T07:45:43Z",
+   "t": "2026-12-22T20:29:57Z",
    "tip": "2026-12-23T00:00:00Z"
   }
  },
@@ -17911,7 +17911,7 @@
      "ast": 9.2,
      "mp": 38.8,
      "n": "Cooper Flagg",
-     "pts": 33.4,
+     "pts": 33.9,
      "reb": 8,
      "s": [
       26.6,
@@ -17926,7 +17926,7 @@
      "ast": 1.3,
      "mp": 26.9,
      "n": "Zaccharie Risacher",
-     "pts": 11.7,
+     "pts": 11.8,
      "reb": 5.2,
      "s": [
       9.3,
@@ -17941,7 +17941,7 @@
      "ast": 2.3,
      "mp": 26.5,
      "n": "Daniel Gafford",
-     "pts": 13,
+     "pts": 13.2,
      "reb": 7.2,
      "s": [
       10.4,
@@ -17956,7 +17956,7 @@
      "ast": 3.4,
      "mp": 25.6,
      "n": "Caleb Martin",
-     "pts": 8.2,
+     "pts": 8.3,
      "reb": 4,
      "s": [
       6.5,
@@ -17972,7 +17972,7 @@
      "av": 0.5,
      "mp": 25.5,
      "n": "Naji Marshall",
-     "pts": 13.2,
+     "pts": 13.4,
      "reb": 3,
      "s": [
       10.5,
@@ -17984,11 +17984,11 @@
      "tp": 1.3
     },
     {
-     "ast": 3.9,
-     "mp": 32.9,
+     "ast": 4.6,
+     "mp": 35.3,
      "n": "Brandin Podziemski",
-     "pts": 15,
-     "reb": 5,
+     "pts": 19.7,
+     "reb": 5.5,
      "s": [
       16.6,
       4.9,
@@ -17996,14 +17996,14 @@
       2.7
      ],
      "t": "GSW",
-     "tp": 2.5
+     "tp": 3.7
     },
     {
-     "ast": 4.1,
-     "mp": 31.7,
+     "ast": 4.9,
+     "mp": 34.1,
      "n": "Yaxel Lendeborg",
-     "pts": 16.9,
-     "reb": 7.3,
+     "pts": 22.3,
+     "reb": 8,
      "s": [
       18.8,
       7.2,
@@ -18011,30 +18011,15 @@
       1.8
      ],
      "t": "GSW",
-     "tp": 1.6
+     "tp": 2.4
     },
     {
-     "ast": 4.2,
-     "mp": 27.8,
-     "n": "Stephen Curry",
-     "pts": 26.1,
-     "reb": 3.6,
-     "s": [
-      28.9,
-      3.6,
-      4.1,
-      4.8
-     ],
-     "t": "GSW",
-     "tp": 4.4
-    },
-    {
-     "ast": 6.1,
+     "ast": 7.3,
      "av": 0.5,
-     "mp": 25.8,
+     "mp": 27.7,
      "n": "Draymond Green",
-     "pts": 3.7,
-     "reb": 4.7,
+     "pts": 4.9,
+     "reb": 5.1,
      "s": [
       4.1,
       4.6,
@@ -18042,15 +18027,15 @@
       0.6
      ],
      "t": "GSW",
-     "tp": 0.5
+     "tp": 0.8
     },
     {
-     "ast": 3.3,
+     "ast": 3.9,
      "av": 0.5,
-     "mp": 23.2,
+     "mp": 24.9,
      "n": "De'Anthony Melton",
-     "pts": 9,
-     "reb": 3.8,
+     "pts": 11.9,
+     "reb": 4.2,
      "s": [
       10,
       3.8,
@@ -18058,10 +18043,25 @@
       2.3
      ],
      "t": "GSW",
-     "tp": 2.1
+     "tp": 3.1
+    },
+    {
+     "ast": 2.5,
+     "mp": 21.8,
+     "n": "Gui Santos",
+     "pts": 9.7,
+     "reb": 4.1,
+     "s": [
+      8.2,
+      3.7,
+      2.1,
+      0.8
+     ],
+     "t": "GSW",
+     "tp": 1.1
     }
    ],
-   "t": "2026-12-22T07:45:43Z",
+   "t": "2026-12-22T20:29:57Z",
    "tip": "2026-12-23T03:30:00Z"
   },
   "2026-12-22_DET_OKC": {
@@ -18071,11 +18071,11 @@
    "mv": "d624f95c",
    "p": [
     {
-     "ast": 4.8,
-     "mp": 30.9,
+     "ast": 4.9,
+     "mp": 31.9,
      "n": "Daniss Jenkins",
-     "pts": 15.3,
-     "reb": 3.2,
+     "pts": 16.3,
+     "reb": 3.5,
      "s": [
       15.3,
       3.3,
@@ -18083,14 +18083,14 @@
       2.4
      ],
      "t": "DET",
-     "tp": 2.2
+     "tp": 2.3
     },
     {
      "ast": 2.5,
-     "mp": 29.5,
+     "mp": 30.3,
      "n": "Duncan Robinson",
-     "pts": 15.4,
-     "reb": 2,
+     "pts": 16.4,
+     "reb": 2.1,
      "s": [
       15.4,
       2,
@@ -18098,14 +18098,14 @@
       3.3
      ],
      "t": "DET",
-     "tp": 3
+     "tp": 3.2
     },
     {
-     "ast": 6.1,
-     "mp": 29.4,
+     "ast": 6.2,
+     "mp": 30.2,
      "n": "Ausar Thompson",
-     "pts": 11.4,
-     "reb": 8.4,
+     "pts": 12.1,
+     "reb": 9.1,
      "s": [
       11.4,
       8.6,
@@ -18117,10 +18117,10 @@
     },
     {
      "ast": 3.5,
-     "mp": 26.4,
+     "mp": 27.2,
      "n": "Kevin Huerter",
-     "pts": 10.2,
-     "reb": 2.9,
+     "pts": 10.8,
+     "reb": 3.2,
      "s": [
       10.2,
       3,
@@ -18128,14 +18128,14 @@
       1.4
      ],
      "t": "DET",
-     "tp": 1.3
+     "tp": 1.4
     },
     {
-     "ast": 3.1,
-     "mp": 25.7,
+     "ast": 3.2,
+     "mp": 26.4,
      "n": "Isaiah Joe",
-     "pts": 13.6,
-     "reb": 2.5,
+     "pts": 14.5,
+     "reb": 2.6,
      "s": [
       13.6,
       2.5,
@@ -18143,13 +18143,13 @@
       2.7
      ],
      "t": "DET",
-     "tp": 2.5
+     "tp": 2.6
     },
     {
      "ast": 6.8,
      "mp": 37.6,
      "n": "Shai Gilgeous-Alexander",
-     "pts": 37,
+     "pts": 37.1,
      "reb": 4.6,
      "s": [
       30.9,
@@ -18164,7 +18164,7 @@
      "ast": 2.2,
      "mp": 31.3,
      "n": "Jared McCain",
-     "pts": 18.3,
+     "pts": 18.4,
      "reb": 3.2,
      "s": [
       15.3,
@@ -18221,7 +18221,7 @@
      "tp": 2
     }
    ],
-   "t": "2026-12-22T07:45:43Z",
+   "t": "2026-12-22T20:29:57Z",
    "tip": "2026-12-23T01:00:00Z"
   },
   "2026-12-22_TOR_WAS": {
@@ -18382,7 +18382,7 @@
      "tp": 1.2
     }
    ],
-   "t": "2026-12-22T07:45:43Z",
+   "t": "2026-12-22T20:29:57Z",
    "tip": "2026-12-23T00:00:00Z"
   }
  }
