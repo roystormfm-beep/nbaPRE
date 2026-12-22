@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-22T07:45:33Z",
+  "modello": "354edec-b424f5",
+  "data": "2026-12-22",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2026-12-22_TOR_WAS": {
+   "d": "2026-12-22",
+   "a": "TOR",
+   "h": "WAS",
+   "tip": "2026-12-23T00:00Z",
+   "t": "2026-12-22T07:45:33Z",
+   "src": "dal vivo",
+   "mv": "354edec-b424f5",
+   "ap": 113.8,
+   "hp": 111.8,
+   "m": -2.0,
+   "p": 0.44,
+   "sd": 13.9,
+   "tot": 225.6,
+   "outA": "Scottie Barnes (out) -1,5; Jakob Poeltl (in dubbio) -0,1; fuori da tempo, già nei minuti recenti: Trayce Jackson-Davis, Kawhi Leonard",
+   "outH": "Tre Johnson (in dubbio) +0,1; Will Riley (in dubbio) +0,5; fuori da tempo, già nei minuti recenti: Justin Champagnie",
+   "why": [
+    "Qualità dei giocatori disponibili: +6,2 per TOR",
+    "Fattore campo: +1,7 per WAS",
+    "Assenze TOR (Scottie Barnes, Jakob Poeltl): +1,6 per WAS"
+   ],
+   "mk": {
+    "sp": -1.5,
+    "tot": 220.5,
+    "ph": 0.508,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-22T07:45:33Z"
+   },
+   "dmk": -3.5,
+   "motivo": "Modello -3,5 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più",
+   "injAsOf": "2026-12-22T02:30:00-05:00",
+   "fattori": {
+    "campo": 1.72,
+    "roster": -6.16,
+    "ass_h": 0.56,
+    "ass_a": 1.56,
+    "contesto": -0.16,
+    "altri": 0.47
+   }
+  },
+  "2026-12-22_DET_OKC": {
+   "d": "2026-12-22",
+   "a": "DET",
+   "h": "OKC",
+   "tip": "2026-12-23T01:00Z",
+   "t": "2026-12-22T07:45:33Z",
+   "src": "dal vivo",
+   "mv": "354edec-b424f5",
+   "ap": 111.1,
+   "hp": 110.2,
+   "m": -0.9,
+   "p": 0.473,
+   "sd": 13.9,
+   "tot": 221.2,
+   "outA": "Jalen Duren (out) -0,2; fuori da tempo, già nei minuti recenti: Cade Cunningham",
+   "outH": "Alex Caruso (out) -1,0; Ajay Mitchell (out) -0,7; Jaylin Williams (in dubbio) +0,0; fuori da tempo, già nei minuti recenti: Jalen Williams, Cason Wallace, Chet Holmgren",
+   "why": [
+    "Assenze OKC (Alex Caruso, Ajay Mitchell, Jaylin Williams): +1,9 per DET",
+    "Fattore campo: +1,7 per OKC",
+    "Risultati recenti (altri modelli dell'ensemble): +0,6 per DET"
+   ],
+   "mk": {
+    "sp": -2.5,
+    "tot": 218.5,
+    "ph": 0.545,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-22T07:45:33Z"
+   },
+   "dmk": -3.4,
+   "motivo": "Modello -3,4 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-22T02:30:00-05:00",
+   "fattori": {
+    "campo": 1.72,
+    "roster": -0.16,
+    "ass_h": -1.88,
+    "ass_a": 0.14,
+    "contesto": -0.16,
+    "altri": -0.56
+   }
+  },
+  "2026-12-22_DAL_GSW": {
+   "d": "2026-12-22",
+   "a": "DAL",
+   "h": "GSW",
+   "tip": "2026-12-23T03:30Z",
+   "t": "2026-12-22T07:45:33Z",
+   "src": "dal vivo",
+   "mv": "354edec-b424f5",
+   "ap": 111.8,
+   "hp": 112.9,
+   "m": 1.1,
+   "p": 0.534,
+   "sd": 13.9,
+   "tot": 224.6,
+   "outA": "Kyrie Irving (out) -0,4; P.J. Washington (out) +0,2; Naji Marshall (in dubbio) +0,4",
+   "outH": "Stephen Curry (in dubbio) -1,2; Draymond Green (in dubbio) -0,2; Al Horford (in dubbio) -0,0; De'Anthony Melton (in dubbio) -0,0",
+   "why": [
+    "Fattore campo: +1,7 per GSW",
+    "Assenze GSW (Stephen Curry, Draymond Green, Al Horford): +1,5 per DAL",
+    "Assenze DAL (Kyrie Irving, P.J. Washington, Naji Marshall): +0,4 per GSW"
+   ],
+   "mk": {
+    "sp": -3.5,
+    "tot": 226.5,
+    "ph": 0.583,
+    "src": "Draft Kings via ESPN",
+    "at": "2026-12-22T07:45:33Z"
+   },
+   "dmk": -2.4,
+   "motivo": null,
+   "injAsOf": "2026-12-22T02:30:00-05:00",
+   "fattori": {
+    "campo": 1.72,
+    "roster": 0.33,
+    "ass_h": -1.47,
+    "ass_a": 0.43,
+    "contesto": 0.05,
+    "altri": 0.08
+   }
+  }
+ }
+}
