@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-21T22:12:46Z",
-  "modello": "296ee5b-b424f5",
+  "aggiornato": "2026-12-22T03:21:50Z",
+  "modello": "5658016-b424f5",
   "data": "2026-12-21",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -371,9 +371,9 @@
    "a": "DEN",
    "h": "LAC",
    "tip": "2026-12-22T03:30Z",
-   "t": "2026-12-21T22:12:46Z",
+   "t": "2026-12-22T03:21:50Z",
    "src": "dal vivo",
-   "mv": "296ee5b-b424f5",
+   "mv": "5658016-b424f5",
    "ap": 121.6,
    "hp": 110.4,
    "m": -11.2,
@@ -388,15 +388,15 @@
     "Fattore campo: +1,7 per LAC"
    ],
    "mk": {
-    "sp": 11.5,
-    "tot": 232.5,
-    "ph": 0.204,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-21T22:12:46Z"
+    "sp": 10.5,
+    "tot": 229.5,
+    "ph": 0.214,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-22T03:21:50Z"
    },
-   "dmk": 0.3,
+   "dmk": -0.7,
    "motivo": null,
-   "injAsOf": "2026-12-21T17:00:00-05:00",
+   "injAsOf": "2026-12-21T21:45:00-05:00",
    "fattori": {
     "campo": 1.71,
     "roster": -8.74,

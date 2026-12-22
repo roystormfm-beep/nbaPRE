@@ -2588,26 +2588,26 @@
    "d": "2026-12-21",
    "h": "LAC",
    "hp": 110.3,
-   "ik": 1.191,
-   "injAsOf": "file (118 righe, 30 squadre)",
+   "ik": 1.138,
+   "injAsOf": "file (112 righe, 29 squadre)",
    "ix": -1.4,
-   "m": -7.9,
+   "m": -7.8,
    "mk": {
-    "at": "2026-12-21T22:12:47Z",
-    "mla": -484,
-    "mlh": 372,
-    "ph": 0.204,
-    "sp": 11.5,
-    "src": "Draft Kings via ESPN",
-    "tot": 232.5
+    "at": "2026-12-22T03:21:51Z",
+    "mla": -449,
+    "mlh": 349,
+    "ph": 0.214,
+    "sp": 10.5,
+    "src": "DraftKings via ESPN",
+    "tot": 229.5
    },
    "mv": "d624f95c",
    "outA": "Trevon Brazile -0.3",
-   "outH": "Darius Garland -1; Isaiah Jackson -0.7",
-   "p": 0.275,
+   "outH": "Darius Garland -0.9; Isaiah Jackson -0.7",
+   "p": 0.277,
    "sd": 13.3,
    "src": "auto",
-   "t": "2026-12-21T22:12:47Z",
+   "t": "2026-12-22T03:21:51Z",
    "tip": "2026-12-22T03:30:00Z"
   },
   "2026-12-21_IND_LAL": {
@@ -17316,7 +17316,7 @@
      "tp": 1.6
     }
    ],
-   "t": "2026-12-21T22:12:47Z",
+   "t": "2026-12-22T03:21:51Z",
    "tip": "2026-12-22T03:30:00Z"
   },
   "2026-12-21_IND_LAL": {
