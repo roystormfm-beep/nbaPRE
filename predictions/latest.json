@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-22T20:29:56Z",
-  "modello": "8b1b94d-b424f5",
+  "aggiornato": "2026-12-23T02:26:00Z",
+  "modello": "2946358-b424f5",
   "data": "2026-12-22",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -91,36 +91,36 @@
    "a": "DAL",
    "h": "GSW",
    "tip": "2026-12-23T03:30Z",
-   "t": "2026-12-22T20:29:56Z",
+   "t": "2026-12-23T02:26:00Z",
    "src": "dal vivo",
-   "mv": "8b1b94d-b424f5",
-   "ap": 113.0,
+   "mv": "2946358-b424f5",
+   "ap": 112.9,
    "hp": 111.5,
-   "m": -1.5,
-   "p": 0.456,
+   "m": -1.3,
+   "p": 0.46,
    "sd": 13.9,
-   "tot": 224.5,
+   "tot": 224.4,
    "outA": "Kyrie Irving (out) -0,4; P.J. Washington (out) +0,2; Naji Marshall (in dubbio) +0,4",
-   "outH": "Stephen Curry (out) -3,7; Al Horford (out) -0,1; De'Anthony Melton (in dubbio) -0,0; Gary Payton II (in dubbio) +0,0",
+   "outH": "Stephen Curry (out) -3,7; Al Horford (out) -0,1; De'Anthony Melton (in dubbio) -0,0; Draymond Green (out) +0,7",
    "why": [
-    "Assenze GSW (Stephen Curry, Al Horford, De'Anthony Melton): +3,6 per DAL",
+    "Assenze GSW (Stephen Curry, Al Horford, De'Anthony Melton): +3,5 per DAL",
     "Fattore campo: +1,7 per GSW",
     "Assenze DAL (Kyrie Irving, P.J. Washington, Naji Marshall): +0,4 per GSW"
    ],
    "mk": {
-    "sp": -2.5,
-    "tot": 227.5,
-    "ph": 0.572,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-22T20:29:56Z"
+    "sp": 3.5,
+    "tot": 222.5,
+    "ph": 0.419,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-23T02:26:00Z"
    },
-   "dmk": -4.0,
-   "motivo": "Modello -4,0 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | ASSENZE: il modello pesa molto le assenze dell'injury report",
-   "injAsOf": "2026-12-22T15:15:00-05:00",
+   "dmk": 2.2,
+   "motivo": null,
+   "injAsOf": "2026-12-22T21:15:00-05:00",
    "fattori": {
     "campo": 1.72,
     "roster": 0.33,
-    "ass_h": -3.61,
+    "ass_h": -3.51,
     "ass_a": 0.43,
     "contesto": 0.05,
     "altri": -0.37
