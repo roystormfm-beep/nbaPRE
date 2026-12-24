@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-24T02:41:39Z",
-  "modello": "96c351d-b424f5",
+  "aggiornato": "2026-12-24T02:57:41Z",
+  "modello": "3162e93-b424f5",
   "data": "2026-12-23",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -491,9 +491,9 @@
    "a": "DEN",
    "h": "LAL",
    "tip": "2026-12-24T03:00Z",
-   "t": "2026-12-24T02:41:39Z",
+   "t": "2026-12-24T02:57:41Z",
    "src": "dal vivo",
-   "mv": "96c351d-b424f5",
+   "mv": "3162e93-b424f5",
    "ap": 117.4,
    "hp": 119.4,
    "m": 2.1,
@@ -512,7 +512,7 @@
     "tot": 232.5,
     "ph": 0.573,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-24T02:41:39Z"
+    "at": "2026-12-24T02:57:41Z"
    },
    "dmk": -1.4,
    "motivo": null,
@@ -531,9 +531,9 @@
    "a": "DAL",
    "h": "SAC",
    "tip": "2026-12-24T03:00Z",
-   "t": "2026-12-24T02:41:39Z",
+   "t": "2026-12-24T02:57:41Z",
    "src": "dal vivo",
-   "mv": "96c351d-b424f5",
+   "mv": "3162e93-b424f5",
    "ap": 118.3,
    "hp": 111.2,
    "m": -7.1,
@@ -550,9 +550,9 @@
    "mk": {
     "sp": 7.5,
     "tot": 227.5,
-    "ph": 0.299,
+    "ph": 0.293,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-24T02:41:39Z"
+    "at": "2026-12-24T02:57:41Z"
    },
    "dmk": 0.4,
    "motivo": null,
@@ -571,16 +571,16 @@
    "a": "GSW",
    "h": "LAC",
    "tip": "2026-12-24T03:30Z",
-   "t": "2026-12-24T02:41:39Z",
+   "t": "2026-12-24T02:57:41Z",
    "src": "dal vivo",
-   "mv": "96c351d-b424f5",
-   "ap": 114.1,
-   "hp": 112.0,
-   "m": -2.1,
-   "p": 0.439,
-   "sd": 13.9,
-   "tot": 226.1,
-   "outA": "Stephen Curry (in dubbio) -0,3; Draymond Green (in dubbio) -0,2; De'Anthony Melton (out) -0,0",
+   "mv": "3162e93-b424f5",
+   "ap": 114.7,
+   "hp": 111.8,
+   "m": -3.0,
+   "p": 0.411,
+   "sd": 13.8,
+   "tot": 226.5,
+   "outA": "De'Anthony Melton (out) -0,0",
    "outH": "Isaiah Jackson (out) -0,4; Keaton Wagler (out) +0,8",
    "why": [
     "Qualità dei giocatori disponibili: +5,8 per GSW",
@@ -592,18 +592,18 @@
     "tot": 228.5,
     "ph": 0.395,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-24T02:41:39Z"
+    "at": "2026-12-24T02:57:41Z"
    },
-   "dmk": 2.4,
+   "dmk": 1.5,
    "motivo": null,
-   "injAsOf": "2026-12-23T21:30:00-05:00",
+   "injAsOf": "2026-12-23T21:45:00-05:00",
    "fattori": {
     "campo": 1.71,
     "roster": -5.81,
     "ass_h": 0.4,
-    "ass_a": 0.45,
+    "ass_a": 0.0,
     "contesto": 1.42,
-    "altri": -0.22
+    "altri": -0.69
    }
   }
  }
