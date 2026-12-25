@@ -2820,26 +2820,26 @@
    "d": "2026-12-25",
    "h": "GSW",
    "hp": 112.4,
-   "ik": 1.185,
-   "injAsOf": "file (115 righe, 29 squadre)",
+   "ik": 1.183,
+   "injAsOf": "file (114 righe, 29 squadre)",
    "ix": -1.37,
    "m": -5.8,
    "mk": {
-    "at": "2026-12-25T07:53:29Z",
-    "mla": -191,
-    "mlh": 160,
-    "ph": 0.369,
+    "at": "2026-12-25T19:59:50Z",
+    "mla": -185,
+    "mlh": 155,
+    "ph": 0.377,
     "sp": 4.5,
     "src": "Draft Kings via ESPN",
-    "tot": 233.5
+    "tot": 235.5
    },
    "mv": "d624f95c",
    "outA": "Trevon Brazile -0.3",
-   "outH": "Stephen Curry (in dubbio) -2.3; De'Anthony Melton -0.8; Draymond Green (in dubbio) -0.3",
+   "outH": "Stephen Curry (in dubbio) -2.2; De'Anthony Melton -0.8; Draymond Green (in dubbio) -0.3",
    "p": 0.334,
    "sd": 13.5,
    "src": "auto",
-   "t": "2026-12-25T07:53:29Z",
+   "t": "2026-12-25T19:59:50Z",
    "tip": "2026-12-26T03:30:00Z"
   },
   "2026-12-25_MIA_BOS": {
@@ -2873,31 +2873,31 @@
   },
   "2026-12-25_OKC_MIN": {
    "a": "OKC",
-   "ap": 112.7,
+   "ap": 113,
    "b2b": "",
    "d": "2026-12-25",
    "h": "MIN",
-   "hp": 112.3,
-   "ik": 1.185,
-   "injAsOf": "file (115 righe, 29 squadre)",
-   "ix": -1.15,
-   "m": -0.4,
+   "hp": 112.1,
+   "ik": 1.183,
+   "injAsOf": "file (114 righe, 29 squadre)",
+   "ix": -1.53,
+   "m": -0.8,
    "mk": {
-    "at": "2026-12-25T07:53:29Z",
-    "mla": 177,
-    "mlh": -213,
-    "ph": 0.653,
-    "sp": -5.5,
+    "at": "2026-12-25T19:59:50Z",
+    "mla": 155,
+    "mlh": -185,
+    "ph": 0.623,
+    "sp": -4.5,
     "src": "Draft Kings via ESPN",
     "tot": 223.5
    },
    "mv": "d624f95c",
    "outA": "Chet Holmgren -2.6; Ajay Mitchell -1.6; Jalen Williams -1.5; Cason Wallace -0.9",
-   "outH": "Anthony Edwards -3.6; Bones Hyland -1.9; Joan Beringer -1.1; Terrence Shannon Jr. -1",
-   "p": 0.488,
+   "outH": "Anthony Edwards -3.5; Bones Hyland -1.9; Joan Beringer -1.1; Terrence Shannon Jr. -1",
+   "p": 0.475,
    "sd": 13.5,
    "src": "auto",
-   "t": "2026-12-25T07:53:29Z",
+   "t": "2026-12-25T19:59:50Z",
    "tip": "2026-12-26T01:00:00Z"
   },
   "2026-12-25_PHI_LAL": {
@@ -2907,16 +2907,16 @@
    "d": "2026-12-25",
    "h": "LAL",
    "hp": 113.5,
-   "ik": 1.185,
-   "injAsOf": "file (115 righe, 29 squadre)",
+   "ik": 1.183,
+   "injAsOf": "file (114 righe, 29 squadre)",
    "ix": -2.68,
    "m": 2.2,
    "mk": {
-    "at": "2026-12-25T07:53:29Z",
-    "mla": -114,
-    "mlh": -104,
-    "ph": 0.489,
-    "sp": 1.5,
+    "at": "2026-12-25T19:59:50Z",
+    "mla": -101,
+    "mlh": -117,
+    "ph": 0.518,
+    "sp": -1.5,
     "src": "Draft Kings via ESPN",
     "tot": 219.5
    },
@@ -2926,7 +2926,7 @@
    "p": 0.563,
    "sd": 13.6,
    "src": "auto",
-   "t": "2026-12-25T07:53:29Z",
+   "t": "2026-12-25T19:59:50Z",
    "tip": "2026-12-25T22:00:00Z"
   },
   "2026-12-25_SAS_NYK": {
@@ -18690,7 +18690,7 @@
      "tp": 1
     }
    ],
-   "t": "2026-12-25T07:53:29Z",
+   "t": "2026-12-25T19:59:50Z",
    "tip": "2026-12-26T03:30:00Z"
   },
   "2026-12-25_MIA_BOS": {
@@ -18935,11 +18935,11 @@
      "tp": 1.7
     },
     {
-     "ast": 5,
+     "ast": 5.4,
      "mp": 39.3,
      "n": "Jaden McDaniels",
-     "pts": 23.3,
-     "reb": 8.6,
+     "pts": 25.6,
+     "reb": 9.4,
      "s": [
       17,
       6.5,
@@ -18950,11 +18950,11 @@
      "tp": 2.2
     },
     {
-     "ast": 4.7,
+     "ast": 5.1,
      "mp": 38.1,
      "n": "Ayo Dosunmu",
-     "pts": 24.7,
-     "reb": 5.4,
+     "pts": 27.1,
+     "reb": 5.9,
      "s": [
       18,
       4.1,
@@ -18962,30 +18962,14 @@
       2.1
      ],
      "t": "MIN",
-     "tp": 3
+     "tp": 3.1
     },
     {
-     "ast": 3.4,
-     "av": 0.5,
-     "mp": 37,
-     "n": "Jonathan Kuminga",
-     "pts": 19.7,
-     "reb": 7.4,
-     "s": [
-      14.4,
-      5.6,
-      2.6,
-      1.7
-     ],
-     "t": "MIN",
-     "tp": 2.5
-    },
-    {
-     "ast": 2.9,
+     "ast": 3.1,
      "mp": 35.4,
      "n": "Rudy Gobert",
-     "pts": 12.9,
-     "reb": 13.8,
+     "pts": 14.2,
+     "reb": 15.1,
      "s": [
       9.4,
       10.4,
@@ -18996,11 +18980,11 @@
      "tp": 0
     },
     {
-     "ast": 8.5,
+     "ast": 9.2,
      "mp": 33.9,
      "n": "LaMelo Ball",
-     "pts": 26.2,
-     "reb": 5.7,
+     "pts": 28.8,
+     "reb": 6.2,
      "s": [
       19.1,
       4.3,
@@ -19008,10 +18992,25 @@
       3.5
      ],
      "t": "MIN",
-     "tp": 5.1
+     "tp": 5.2
+    },
+    {
+     "ast": 1.7,
+     "mp": 23.8,
+     "n": "Trey Lyles",
+     "pts": 11.3,
+     "reb": 6.8,
+     "s": [
+      7.5,
+      4.7,
+      1.2,
+      1.3
+     ],
+     "t": "MIN",
+     "tp": 1.9
     }
    ],
-   "t": "2026-12-25T07:53:29Z",
+   "t": "2026-12-25T19:59:50Z",
    "tip": "2026-12-26T01:00:00Z"
   },
   "2026-12-25_PHI_LAL": {
@@ -19172,7 +19171,7 @@
      "tp": 1.7
     }
    ],
-   "t": "2026-12-25T07:53:29Z",
+   "t": "2026-12-25T19:59:50Z",
    "tip": "2026-12-25T22:00:00Z"
   },
   "2026-12-25_SAS_NYK": {
