@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-26T02:22:34Z",
-  "modello": "40a25d0-b424f5",
+  "aggiornato": "2026-12-26T02:40:54Z",
+  "modello": "dce91d3-b424f5",
   "data": "2026-12-25",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -171,9 +171,9 @@
    "a": "DEN",
    "h": "GSW",
    "tip": "2026-12-26T03:30Z",
-   "t": "2026-12-26T02:22:34Z",
+   "t": "2026-12-26T02:40:54Z",
    "src": "dal vivo",
-   "mv": "40a25d0-b424f5",
+   "mv": "dce91d3-b424f5",
    "ap": 121.0,
    "hp": 113.3,
    "m": -7.7,
@@ -190,13 +190,13 @@
    "mk": {
     "sp": 3.5,
     "tot": 236.5,
-    "ph": 0.406,
+    "ph": 0.408,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-26T02:22:34Z"
+    "at": "2026-12-26T02:40:54Z"
    },
    "dmk": -4.2,
    "motivo": "Modello -4,2 rispetto alla linea. ASSENZE: il modello pesa molto le assenze dell'injury report | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
-   "injAsOf": "2026-12-25T21:15:00-05:00",
+   "injAsOf": "2026-12-25T21:30:00-05:00",
    "fattori": {
     "campo": 1.64,
     "roster": -6.19,
