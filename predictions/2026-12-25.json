@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-25T19:59:50Z",
-  "modello": "d5d565a-b424f5",
+  "aggiornato": "2026-12-26T02:22:34Z",
+  "modello": "40a25d0-b424f5",
   "data": "2026-12-25",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -171,39 +171,39 @@
    "a": "DEN",
    "h": "GSW",
    "tip": "2026-12-26T03:30Z",
-   "t": "2026-12-25T19:59:50Z",
+   "t": "2026-12-26T02:22:34Z",
    "src": "dal vivo",
-   "mv": "d5d565a-b424f5",
-   "ap": 120.6,
-   "hp": 112.2,
-   "m": -8.4,
-   "p": 0.261,
-   "sd": 13.6,
-   "tot": 232.8,
-   "outA": "Spencer Jones (out) +0,5; Trevon Brazile (out) +0,6; DeMar DeRozan (out) +1,2",
-   "outH": "Stephen Curry (in dubbio) -0,3; fuori da tempo, già nei minuti recenti: De'Anthony Melton",
+   "mv": "40a25d0-b424f5",
+   "ap": 121.0,
+   "hp": 113.3,
+   "m": -7.7,
+   "p": 0.279,
+   "sd": 13.7,
+   "tot": 234.2,
+   "outA": "Spencer Jones (out) +0,5; Trevon Brazile (out) +0,6; Rui Hachimura (out) +0,8; DeMar DeRozan (out) +1,2",
+   "outH": "fuori da tempo, già nei minuti recenti: De'Anthony Melton",
    "why": [
     "Qualità dei giocatori disponibili: +6,2 per DEN",
-    "Assenze DEN (Spencer Jones, Trevon Brazile, DeMar DeRozan; il modello valuta meglio chi li sostituisce): +2,4 per DEN",
+    "Assenze DEN (Spencer Jones, Trevon Brazile, Rui Hachimura; il modello valuta meglio chi li sostituisce): +3,4 per DEN",
     "Fattore campo: +1,6 per GSW"
    ],
    "mk": {
-    "sp": 4.5,
-    "tot": 235.5,
-    "ph": 0.377,
-    "src": "Draft Kings via ESPN",
-    "at": "2026-12-25T19:59:50Z"
+    "sp": 3.5,
+    "tot": 236.5,
+    "ph": 0.406,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-26T02:22:34Z"
    },
-   "dmk": -3.9,
-   "motivo": "Modello -3,9 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
-   "injAsOf": "2026-12-25T14:45:00-05:00",
+   "dmk": -4.2,
+   "motivo": "Modello -4,2 rispetto alla linea. ASSENZE: il modello pesa molto le assenze dell'injury report | MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
+   "injAsOf": "2026-12-25T21:15:00-05:00",
    "fattori": {
     "campo": 1.64,
     "roster": -6.19,
-    "ass_h": -1.05,
-    "ass_a": -2.44,
+    "ass_h": 0.0,
+    "ass_a": -3.43,
     "contesto": -0.91,
-    "altri": 0.57
+    "altri": 1.19
    }
   }
  }
