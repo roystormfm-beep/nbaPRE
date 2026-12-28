@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "aggiornato": "2026-12-28T08:33:41Z",
+  "modello": "e0451af-b424f5",
+  "data": "2026-12-28",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2026-12-28_NOP_TOR": {
+   "d": "2026-12-28",
+   "a": "NOP",
+   "h": "TOR",
+   "tip": "2026-12-29T00:30Z",
+   "t": "2026-12-28T08:33:41Z",
+   "src": "dal vivo",
+   "mv": "e0451af-b424f5",
+   "ap": 112.8,
+   "hp": 115.5,
+   "m": 2.7,
+   "p": 0.579,
+   "sd": 13.9,
+   "tot": 228.3,
+   "outA": "fuori da tempo, già nei minuti recenti: Jaron Pierre Jr.",
+   "outH": "Jamison Battle (in dubbio) +0,0; Tyreke Key (out) +0,1; fuori da tempo, già nei minuti recenti: Trayce Jackson-Davis, Scottie Barnes, Kawhi Leonard",
+   "why": [
+    "Qualità dei giocatori disponibili: +2,5 per TOR",
+    "Fattore campo: +1,7 per TOR",
+    "Risultati recenti (altri modelli dell'ensemble): +1,5 per NOP"
+   ],
+   "mk": {
+    "sp": -4.5,
+    "tot": 223.5,
+    "ph": 0.623,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-28T08:33:41Z"
+   },
+   "dmk": -1.8,
+   "motivo": null,
+   "injAsOf": "2026-12-28T03:30:00-05:00",
+   "fattori": {
+    "campo": 1.7,
+    "roster": 2.46,
+    "ass_h": 0.15,
+    "ass_a": 0.0,
+    "contesto": -0.16,
+    "altri": -1.48
+   }
+  },
+  "2026-12-28_CLE_BOS": {
+   "d": "2026-12-28",
+   "a": "CLE",
+   "h": "BOS",
+   "tip": "2026-12-29T01:00Z",
+   "t": "2026-12-28T08:33:41Z",
+   "src": "dal vivo",
+   "mv": "e0451af-b424f5",
+   "ap": 110.6,
+   "hp": 118.8,
+   "m": 8.3,
+   "p": 0.737,
+   "sd": 13.5,
+   "tot": 229.4,
+   "outA": "",
+   "outH": "",
+   "why": [
+    "Qualità dei giocatori disponibili: +4,2 per BOS",
+    "Fattore campo: +1,7 per BOS",
+    "Riposo e calendario (CLE in back-to-back): +1,6 per BOS"
+   ],
+   "mk": {
+    "sp": -10.5,
+    "tot": 222.5,
+    "ph": 0.766,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-28T08:33:41Z"
+   },
+   "dmk": -2.2,
+   "motivo": null,
+   "injAsOf": "2026-12-28T03:30:00-05:00",
+   "fattori": {
+    "campo": 1.7,
+    "roster": 4.23,
+    "ass_h": -0.24,
+    "ass_a": -0.0,
+    "contesto": 1.56,
+    "altri": 1.02
+   }
+  },
+  "2026-12-28_GSW_PHX": {
+   "d": "2026-12-28",
+   "a": "GSW",
+   "h": "PHX",
+   "tip": "2026-12-29T02:00Z",
+   "t": "2026-12-28T08:33:41Z",
+   "src": "dal vivo",
+   "mv": "e0451af-b424f5",
+   "ap": 111.1,
+   "hp": 113.8,
+   "m": 2.8,
+   "p": 0.583,
+   "sd": 13.8,
+   "tot": 224.9,
+   "outA": "",
+   "outH": "Dillon Brooks (out) +0,1",
+   "why": [
+    "Riposo e calendario (GSW in back-to-back): +2,2 per PHX",
+    "Fattore campo: +1,7 per PHX",
+    "Risultati recenti (altri modelli dell'ensemble): +0,7 per GSW"
+   ],
+   "mk": {
+    "sp": -9.5,
+    "tot": 218.5,
+    "ph": 0.768,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-28T08:33:41Z"
+   },
+   "dmk": -6.7,
+   "motivo": "Modello -6,7 rispetto alla linea. RIPOSO: forte effetto di riposo o calendario",
+   "injAsOf": "2026-12-28T03:30:00-05:00",
+   "fattori": {
+    "campo": 1.7,
+    "roster": -0.53,
+    "ass_h": 0.11,
+    "ass_a": -0.0,
+    "contesto": 2.17,
+    "altri": -0.68
+   }
+  },
+  "2026-12-28_MIN_DEN": {
+   "d": "2026-12-28",
+   "a": "MIN",
+   "h": "DEN",
+   "tip": "2026-12-29T03:30Z",
+   "t": "2026-12-28T08:33:41Z",
+   "src": "dal vivo",
+   "mv": "e0451af-b424f5",
+   "ap": 113.2,
+   "hp": 115.9,
+   "m": 2.7,
+   "p": 0.579,
+   "sd": 13.9,
+   "tot": 229.1,
+   "outA": "",
+   "outH": "",
+   "why": [
+    "Fattore campo: +1,7 per DEN",
+    "Qualità dei giocatori disponibili: +1,6 per DEN",
+    "Risultati recenti (altri modelli dell'ensemble): +0,6 per MIN"
+   ],
+   "mk": {
+    "sp": -4.5,
+    "tot": 229.5,
+    "ph": 0.635,
+    "src": "DraftKings via ESPN",
+    "at": "2026-12-28T08:33:41Z"
+   },
+   "dmk": -1.8,
+   "motivo": null,
+   "injAsOf": "2026-12-28T03:30:00-05:00",
+   "fattori": {
+    "campo": 1.7,
+    "roster": 1.59,
+    "ass_h": 0.0,
+    "ass_a": -0.0,
+    "contesto": 0.0,
+    "altri": -0.62
+   }
+  }
+ }
+}
