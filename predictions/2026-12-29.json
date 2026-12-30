@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-29T21:27:01Z",
-  "modello": "846cec0-b424f5",
+  "aggiornato": "2026-12-30T02:44:05Z",
+  "modello": "237a8d7-b424f5",
   "data": "2026-12-29",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -251,39 +251,39 @@
    "a": "BKN",
    "h": "POR",
    "tip": "2026-12-30T03:00Z",
-   "t": "2026-12-29T21:27:01Z",
+   "t": "2026-12-30T02:44:05Z",
    "src": "dal vivo",
-   "mv": "846cec0-b424f5",
-   "ap": 110.8,
-   "hp": 114.9,
-   "m": 4.0,
-   "p": 0.62,
+   "mv": "237a8d7-b424f5",
+   "ap": 110.5,
+   "hp": 115.4,
+   "m": 4.9,
+   "p": 0.647,
    "sd": 13.7,
-   "tot": 225.7,
+   "tot": 225.9,
    "outA": "fuori da tempo, già nei minuti recenti: Nolan Traore",
-   "outH": "Donovan Clingan (in dubbio) -0,6; Jayson Kent (in dubbio) +0,5; fuori da tempo, già nei minuti recenti: Chris Youngblood, Vit Krejci",
+   "outH": "Jayson Kent (in dubbio) +0,5; fuori da tempo, già nei minuti recenti: Chris Youngblood, Vit Krejci",
    "why": [
     "Qualità dei giocatori disponibili: +3,2 per POR",
     "Fattore campo: +1,7 per POR",
-    "Assenze POR (Donovan Clingan, Jayson Kent): +0,3 per BKN"
+    "Assenze POR (Jayson Kent; il modello valuta meglio chi li sostituisce): +0,3 per POR"
    ],
    "mk": {
     "sp": -9.5,
     "tot": 223.5,
     "ph": 0.757,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-29T21:27:01Z"
+    "at": "2026-12-30T02:44:05Z"
    },
-   "dmk": -5.5,
-   "motivo": "Modello -5,5 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più",
-   "injAsOf": "2026-12-29T16:15:00-05:00",
+   "dmk": -4.6,
+   "motivo": "Modello -4,6 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2026-12-29T21:15:00-05:00",
    "fattori": {
     "campo": 1.68,
     "roster": 3.15,
-    "ass_h": -0.34,
+    "ass_h": 0.28,
     "ass_a": -0.05,
     "contesto": -0.16,
-    "altri": -0.26
+    "altri": 0.04
    }
   },
   "2026-12-29_PHI_SAC": {
@@ -291,9 +291,9 @@
    "a": "PHI",
    "h": "SAC",
    "tip": "2026-12-30T03:00Z",
-   "t": "2026-12-29T21:27:01Z",
+   "t": "2026-12-30T02:44:05Z",
    "src": "dal vivo",
-   "mv": "846cec0-b424f5",
+   "mv": "237a8d7-b424f5",
    "ap": 117.7,
    "hp": 110.6,
    "m": -7.2,
@@ -308,15 +308,15 @@
     "Risultati recenti (altri modelli dell'ensemble): +0,4 per PHI"
    ],
    "mk": {
-    "sp": 8.5,
-    "tot": 227.5,
-    "ph": 0.249,
+    "sp": 10.5,
+    "tot": 228.5,
+    "ph": 0.218,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-29T21:27:01Z"
+    "at": "2026-12-30T02:44:05Z"
    },
-   "dmk": 1.3,
-   "motivo": null,
-   "injAsOf": "2026-12-29T16:15:00-05:00",
+   "dmk": 3.3,
+   "motivo": "Modello +3,3 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più",
+   "injAsOf": "2026-12-29T21:15:00-05:00",
    "fattori": {
     "campo": 1.68,
     "roster": -8.73,
@@ -331,9 +331,9 @@
    "a": "HOU",
    "h": "LAL",
    "tip": "2026-12-30T03:30Z",
-   "t": "2026-12-29T21:27:01Z",
+   "t": "2026-12-30T02:44:05Z",
    "src": "dal vivo",
-   "mv": "846cec0-b424f5",
+   "mv": "237a8d7-b424f5",
    "ap": 116.6,
    "hp": 113.8,
    "m": -2.8,
@@ -349,14 +349,14 @@
    ],
    "mk": {
     "sp": 1.5,
-    "tot": 224.5,
-    "ph": 0.485,
+    "tot": 225.5,
+    "ph": 0.49,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-29T21:27:01Z"
+    "at": "2026-12-30T02:44:05Z"
    },
    "dmk": -1.3,
    "motivo": null,
-   "injAsOf": "2026-12-29T16:15:00-05:00",
+   "injAsOf": "2026-12-29T21:30:00-05:00",
    "fattori": {
     "campo": 1.68,
     "roster": -3.93,
