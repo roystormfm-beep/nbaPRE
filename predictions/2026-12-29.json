@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-30T02:44:05Z",
-  "modello": "237a8d7-b424f5",
+  "aggiornato": "2026-12-30T03:05:48Z",
+  "modello": "c4d7a82-b424f5",
   "data": "2026-12-29",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -331,39 +331,39 @@
    "a": "HOU",
    "h": "LAL",
    "tip": "2026-12-30T03:30Z",
-   "t": "2026-12-30T02:44:05Z",
+   "t": "2026-12-30T03:05:48Z",
    "src": "dal vivo",
-   "mv": "237a8d7-b424f5",
-   "ap": 116.6,
-   "hp": 113.8,
-   "m": -2.8,
-   "p": 0.416,
-   "sd": 13.9,
-   "tot": 230.4,
-   "outA": "Tari Eason (in dubbio) +0,3",
-   "outH": "Luka Doncic (in dubbio) +0,6",
+   "mv": "c4d7a82-b424f5",
+   "ap": 116.4,
+   "hp": 113.9,
+   "m": -2.5,
+   "p": 0.427,
+   "sd": 14.0,
+   "tot": 230.2,
+   "outA": "Tari Eason (out) +0,6",
+   "outH": "",
    "why": [
     "Qualità dei giocatori disponibili: +3,9 per HOU",
     "Fattore campo: +1,7 per LAL",
-    "Assenze LAL (Luka Doncic; il modello valuta meglio chi li sostituisce): +0,8 per LAL"
+    "Risultati recenti (altri modelli dell'ensemble): +0,9 per LAL"
    ],
    "mk": {
     "sp": 1.5,
     "tot": 225.5,
-    "ph": 0.49,
+    "ph": 0.48,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-30T02:44:05Z"
+    "at": "2026-12-30T03:05:48Z"
    },
-   "dmk": -1.3,
+   "dmk": -1.0,
    "motivo": null,
-   "injAsOf": "2026-12-29T21:30:00-05:00",
+   "injAsOf": "2026-12-29T21:45:00-05:00",
    "fattori": {
     "campo": 1.68,
     "roster": -3.93,
-    "ass_h": 0.83,
-    "ass_a": -0.52,
+    "ass_h": 0.26,
+    "ass_a": -0.88,
     "contesto": -0.5,
-    "altri": -0.38
+    "altri": 0.89
    }
   }
  }
