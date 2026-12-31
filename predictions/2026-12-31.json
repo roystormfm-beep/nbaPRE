@@ -1,7 +1,7 @@
 {
  "meta": {
-  "aggiornato": "2026-12-31T08:16:07Z",
-  "modello": "5e8d988-b424f5",
+  "aggiornato": "2026-12-31T20:59:51Z",
+  "modello": "f7df5c6-b424f5",
   "data": "2026-12-31",
   "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
  },
@@ -171,9 +171,9 @@
    "a": "DEN",
    "h": "MIN",
    "tip": "2026-12-31T21:00Z",
-   "t": "2026-12-31T08:16:07Z",
+   "t": "2026-12-31T20:59:51Z",
    "src": "dal vivo",
-   "mv": "5e8d988-b424f5",
+   "mv": "f7df5c6-b424f5",
    "ap": 115.2,
    "hp": 115.4,
    "m": 0.2,
@@ -189,14 +189,14 @@
    ],
    "mk": {
     "sp": 2.5,
-    "tot": 231.5,
-    "ph": 0.449,
+    "tot": 229.5,
+    "ph": 0.459,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-31T08:16:07Z"
+    "at": "2026-12-31T20:59:51Z"
    },
    "dmk": 2.7,
    "motivo": null,
-   "injAsOf": "2026-12-31T03:15:00-05:00",
+   "injAsOf": "2026-12-31T15:15:00-05:00",
    "fattori": {
     "campo": 1.69,
     "roster": -0.56,
@@ -211,39 +211,39 @@
    "a": "BKN",
    "h": "SAC",
    "tip": "2026-12-31T23:00Z",
-   "t": "2026-12-31T08:16:07Z",
+   "t": "2026-12-31T20:59:51Z",
    "src": "dal vivo",
-   "mv": "5e8d988-b424f5",
-   "ap": 117.6,
-   "hp": 111.6,
-   "m": -6.0,
-   "p": 0.324,
+   "mv": "f7df5c6-b424f5",
+   "ap": 118.0,
+   "hp": 112.5,
+   "m": -5.5,
+   "p": 0.339,
    "sd": 13.7,
-   "tot": 229.2,
+   "tot": 230.5,
    "outA": "fuori da tempo, già nei minuti recenti: Nolan Traore",
-   "outH": "Leaky Black (out) +0,1; Gabe Vincent (out) +0,1; De'Andre Hunter (in dubbio) +0,5; fuori da tempo, già nei minuti recenti: Jonathan Mogbo, Keegan Murray",
+   "outH": "Leaky Black (out) +0,1; Gabe Vincent (out) +0,1; De'Andre Hunter (out) +1,1",
    "why": [
     "Qualità dei giocatori disponibili: +7,3 per BKN",
     "Fattore campo: +1,7 per SAC",
-    "Risultati recenti (altri modelli dell'ensemble): +1,3 per BKN"
+    "Risultati recenti (altri modelli dell'ensemble): +1,5 per BKN"
    ],
    "mk": {
     "sp": 4.5,
-    "tot": 225.5,
+    "tot": 224.5,
     "ph": 0.363,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-31T08:16:07Z"
+    "at": "2026-12-31T20:59:51Z"
    },
-   "dmk": -1.5,
+   "dmk": -1.0,
    "motivo": null,
-   "injAsOf": "2026-12-31T03:15:00-05:00",
+   "injAsOf": "2026-12-31T15:45:00-05:00",
    "fattori": {
     "campo": 1.69,
     "roster": -7.26,
-    "ass_h": 0.76,
+    "ass_h": 1.45,
     "ass_a": -0.05,
     "contesto": 0.18,
-    "altri": -1.33
+    "altri": -1.5
    }
   },
   "2026-12-31_LAL_NOP": {
@@ -251,39 +251,39 @@
    "a": "LAL",
    "h": "NOP",
    "tip": "2027-01-01T01:00Z",
-   "t": "2026-12-31T08:16:07Z",
+   "t": "2026-12-31T20:59:51Z",
    "src": "dal vivo",
-   "mv": "5e8d988-b424f5",
-   "ap": 120.5,
-   "hp": 110.3,
-   "m": -10.2,
-   "p": 0.215,
-   "sd": 13.4,
-   "tot": 230.8,
-   "outA": "",
-   "outH": "",
+   "mv": "f7df5c6-b424f5",
+   "ap": 121.1,
+   "hp": 108.3,
+   "m": -12.8,
+   "p": 0.159,
+   "sd": 13.2,
+   "tot": 229.4,
+   "outA": "Walker Kessler (in dubbio) -0,5",
+   "outH": "Zion Williamson (out) -1,7; Michael Porter Jr. (in dubbio) -0,3; Saddiq Bey (in dubbio) -0,2; Herbert Jones (in dubbio) -0,2",
    "why": [
     "Qualità dei giocatori disponibili: +10,2 per LAL",
-    "Riposo e calendario (NOP in back-to-back): +2,0 per LAL",
-    "Fattore campo: +1,7 per NOP"
+    "Assenze NOP (Zion Williamson, Michael Porter Jr., Saddiq Bey): +3,0 per LAL",
+    "Riposo e calendario (NOP in back-to-back): +2,0 per LAL"
    ],
    "mk": {
-    "sp": 12.5,
-    "tot": 226.5,
-    "ph": 0.166,
+    "sp": 10.5,
+    "tot": 225.5,
+    "ph": 0.183,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-31T08:16:07Z"
+    "at": "2026-12-31T20:59:51Z"
    },
-   "dmk": 2.3,
+   "dmk": -2.3,
    "motivo": null,
-   "injAsOf": "2026-12-31T03:15:00-05:00",
+   "injAsOf": "2026-12-31T15:45:00-05:00",
    "fattori": {
     "campo": 1.69,
     "roster": -10.24,
-    "ass_h": 0.0,
-    "ass_a": 0.22,
+    "ass_h": -2.97,
+    "ass_a": 0.52,
     "contesto": -1.99,
-    "altri": 0.11
+    "altri": 0.17
    }
   },
   "2026-12-31_MIA_OKC": {
@@ -291,16 +291,16 @@
    "a": "MIA",
    "h": "OKC",
    "tip": "2027-01-01T01:00Z",
-   "t": "2026-12-31T08:16:07Z",
+   "t": "2026-12-31T20:59:51Z",
    "src": "dal vivo",
-   "mv": "5e8d988-b424f5",
+   "mv": "f7df5c6-b424f5",
    "ap": 115.5,
    "hp": 117.2,
    "m": 1.7,
    "p": 0.55,
    "sd": 14.1,
-   "tot": 232.8,
-   "outA": "",
+   "tot": 232.7,
+   "outA": "Tim Hardaway Jr. (in dubbio) +0,0",
    "outH": "fuori da tempo, già nei minuti recenti: Jalen Williams, Cason Wallace, Ajay Mitchell",
    "why": [
     "Fattore campo: +1,7 per OKC",
@@ -309,19 +309,19 @@
    ],
    "mk": {
     "sp": -2.5,
-    "tot": 229.5,
-    "ph": 0.549,
+    "tot": 226.5,
+    "ph": 0.543,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-31T08:16:07Z"
+    "at": "2026-12-31T20:59:51Z"
    },
    "dmk": -0.8,
    "motivo": null,
-   "injAsOf": "2026-12-31T03:15:00-05:00",
+   "injAsOf": "2026-12-31T15:45:00-05:00",
    "fattori": {
     "campo": 1.69,
     "roster": -0.15,
     "ass_h": 0.0,
-    "ass_a": 0.0,
+    "ass_a": -0.03,
     "contesto": -0.16,
     "altri": 0.32
    }
@@ -331,39 +331,39 @@
    "a": "NYK",
    "h": "PHX",
    "tip": "2027-01-01T02:00Z",
-   "t": "2026-12-31T08:16:07Z",
+   "t": "2026-12-31T20:59:51Z",
    "src": "dal vivo",
-   "mv": "5e8d988-b424f5",
-   "ap": 110.8,
-   "hp": 109.0,
-   "m": -1.9,
-   "p": 0.443,
-   "sd": 13.7,
-   "tot": 219.8,
-   "outA": "",
-   "outH": "",
+   "mv": "f7df5c6-b424f5",
+   "ap": 109.1,
+   "hp": 109.7,
+   "m": 0.6,
+   "p": 0.52,
+   "sd": 13.8,
+   "tot": 218.8,
+   "outA": "OG Anunoby (out) -0,5; Landry Shamet (out) -0,3; Jalen Brunson (in dubbio) -0,1; fuori da tempo, già nei minuti recenti: Mohamed Diawara, Miles McBride",
+   "outH": "fuori da tempo, già nei minuti recenti: Dillon Brooks",
    "why": [
     "Qualità dei giocatori disponibili: +3,1 per NYK",
-    "Fattore campo: +1,7 per PHX",
-    "Riposo e calendario (PHX in back-to-back; NYK in back-to-back): +0,4 per NYK"
+    "Assenze NYK (OG Anunoby, Landry Shamet, Jalen Brunson): +1,8 per PHX",
+    "Fattore campo: +1,7 per PHX"
    ],
    "mk": {
-    "sp": 2.5,
-    "tot": 213.5,
-    "ph": 0.465,
+    "sp": -1.5,
+    "tot": 212.5,
+    "ph": 0.527,
     "src": "DraftKings via ESPN",
-    "at": "2026-12-31T08:16:07Z"
+    "at": "2026-12-31T20:59:51Z"
    },
-   "dmk": 0.6,
+   "dmk": -0.9,
    "motivo": null,
-   "injAsOf": "2026-12-31T03:15:00-05:00",
+   "injAsOf": "2026-12-31T15:45:00-05:00",
    "fattori": {
     "campo": 1.69,
     "roster": -3.13,
-    "ass_h": 0.0,
-    "ass_a": -0.0,
+    "ass_h": -0.0,
+    "ass_a": 1.75,
     "contesto": -0.41,
-    "altri": -0.04
+    "altri": 0.74
    }
   }
  }
