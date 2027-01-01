@@ -504,9 +504,10 @@ game_id,date,home,away,tip,url,report_ts
 2401910232,2026-12-31,NOP,LAL,2026-12-31T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_15PM.pdf,2026-12-31T19:15:00-05:00
 2401910233,2026-12-31,OKC,MIA,2026-12-31T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_15PM.pdf,2026-12-31T19:15:00-05:00
 2401910234,2026-12-31,PHX,NYK,2026-12-31T21:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_08_15PM.pdf,2026-12-31T20:15:00-05:00
-2401910235,2027-01-01,WAS,SAS,2027-01-01T17:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_15PM.pdf,2026-12-31T22:15:00-05:00
-2401910236,2027-01-01,DET,ORL,2027-01-01T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_15PM.pdf,2026-12-31T22:15:00-05:00
-2401910237,2027-01-01,TOR,LAC,2027-01-01T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_15PM.pdf,2026-12-31T22:15:00-05:00
-2401910238,2027-01-01,MIL,PHI,2027-01-01T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_15PM.pdf,2026-12-31T22:15:00-05:00
-2401910239,2027-01-01,HOU,DAL,2027-01-01T20:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_15PM.pdf,2026-12-31T22:15:00-05:00
-2401910240,2027-01-01,UTA,BOS,2027-01-01T21:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_15PM.pdf,2026-12-31T22:15:00-05:00
+2401910235,2027-01-01,WAS,SAS,2027-01-01T17:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30AM.pdf,2027-01-01T03:30:00-05:00
+2401910236,2027-01-01,DET,ORL,2027-01-01T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30AM.pdf,2027-01-01T03:30:00-05:00
+2401910237,2027-01-01,TOR,LAC,2027-01-01T19:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30AM.pdf,2027-01-01T03:30:00-05:00
+2401910238,2027-01-01,MIL,PHI,2027-01-01T20:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30AM.pdf,2027-01-01T03:30:00-05:00
+2401910239,2027-01-01,HOU,DAL,2027-01-01T20:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30AM.pdf,2027-01-01T03:30:00-05:00
+2401910240,2027-01-01,UTA,BOS,2027-01-01T21:30:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30AM.pdf,2027-01-01T03:30:00-05:00
+2401910241,2027-01-02,CHA,CLE,2027-01-02T13:00:00-05:00,https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_30AM.pdf,2027-01-01T03:30:00-05:00
