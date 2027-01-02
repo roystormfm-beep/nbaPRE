@@ -110,11 +110,10 @@
   "SAC|Leaky Black|Out|2027-01-08|Piede (sx), dolore",
   "SAS|De'Aaron Fox|Out|2027-01-06|Bicipite femorale (dx), stiramento",
   "SAS|Jayden Quaintance|Out|2027-01-07|Ginocchio (dx), operazione",
-  "SAS|Julian Champagnie|Out|2027-01-03|Riposo",
+  "SAS|Julian Champagnie|Day-To-Day|2027-01-03|Riposo",
   "SAS|Keldon Johnson|Out|2027-01-06|Bicipite femorale (dx), stiramento",
   "SAS|Maliq Brown|Day-To-Day|2027-01-03|Gamba (sx)",
-  "SAS|Stephon Castle|Out|2027-01-03|Riposo",
-  "TOR|Collin Murray-Boyles|Day-To-Day|2027-01-01|Mano (dx)",
+  "SAS|Stephon Castle|Day-To-Day|2027-01-03|Riposo",
   "TOR|Jakob Poeltl|Out|2027-01-03|Ribs (dx), contusione",
   "TOR|Kawhi Leonard|Out|2027-02-26|Ginocchio (sx), operazione",
   "TOR|Scottie Barnes|Out|2027-01-05|Ginocchio (dx)",
@@ -133,6 +132,6 @@
   "WAS|Kyshawn George|Out|2027-01-03|Inguine (dx), dolore",
   "WAS|Moses Moody|Out|2027-01-15|Ginocchio (sx), operazione",
   "WAS|Tristan Vukcevic|Out|2027-01-05|Anca (sx), pinched nerve",
-  "WAS|Will Riley|Out|2027-01-03|Testa"
+  "WAS|Will Riley|Day-To-Day|2027-01-03|Testa"
  ]
 }
