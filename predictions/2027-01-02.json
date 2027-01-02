@@ -1,0 +1,410 @@
+{
+ "meta": {
+  "aggiornato": "2027-01-02T08:04:10Z",
+  "modello": "28004e2-b424f5",
+  "data": "2027-01-02",
+  "nota": "Pronostici informativi, non consigli di scommessa. Quando il modello si stacca di 3 punti o più dalla linea, nei test ha avuto ragione più spesso il mercato."
+ },
+ "g": {
+  "2027-01-02_CLE_CHA": {
+   "d": "2027-01-02",
+   "a": "CLE",
+   "h": "CHA",
+   "tip": "2027-01-02T18:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 114.2,
+   "hp": 111.7,
+   "m": -2.5,
+   "p": 0.426,
+   "sd": 13.9,
+   "tot": 226.0,
+   "outA": "Jarrett Allen (in dubbio) -0,4; Norchad Omier (out) +0,1; fuori da tempo, già nei minuti recenti: Jaylon Tyson",
+   "outH": "Coby White (out) -0,0",
+   "why": [
+    "Qualità dei giocatori disponibili: +5,3 per CLE",
+    "Fattore campo: +1,7 per CHA",
+    "Risultati recenti (altri modelli dell'ensemble): +0,9 per CHA"
+   ],
+   "mk": {
+    "sp": 3.5,
+    "tot": 217.5,
+    "ph": 0.429,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": 1.0,
+   "motivo": null,
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": -5.27,
+    "ass_h": -0.0,
+    "ass_a": 0.78,
+    "contesto": -0.5,
+    "altri": 0.87
+   }
+  },
+  "2027-01-02_NYK_DEN": {
+   "d": "2027-01-02",
+   "a": "NYK",
+   "h": "DEN",
+   "tip": "2027-01-02T22:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 111.5,
+   "hp": 118.0,
+   "m": 6.5,
+   "p": 0.69,
+   "sd": 13.6,
+   "tot": 229.5,
+   "outA": "Landry Shamet (molto in dubbio) -0,3; OG Anunoby (in dubbio) -0,2; Jordan Clarkson (out) +0,2; fuori da tempo, già nei minuti recenti: Mohamed Diawara, Miles McBride",
+   "outH": "Derrick Jones Jr. (out) -0,2; Spencer Jones (out) +0,2; Rui Hachimura (out) +0,3; Kris Dunn (out) +0,4",
+   "why": [
+    "Qualità dei giocatori disponibili: +3,3 per DEN",
+    "Fattore campo: +1,7 per DEN",
+    "Assenze DEN (Derrick Jones Jr., Spencer Jones, Rui Hachimura; il modello valuta meglio chi li sostituisce): +0,7 per DEN"
+   ],
+   "mk": {
+    "sp": -4.5,
+    "tot": 225.5,
+    "ph": 0.631,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": 2.0,
+   "motivo": null,
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": 3.29,
+    "ass_h": 0.73,
+    "ass_a": 0.3,
+    "contesto": 0.25,
+    "altri": 0.27
+   }
+  },
+  "2027-01-02_MIN_IND": {
+   "d": "2027-01-02",
+   "a": "MIN",
+   "h": "IND",
+   "tip": "2027-01-03T00:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 115.9,
+   "hp": 111.9,
+   "m": -4.0,
+   "p": 0.382,
+   "sd": 13.8,
+   "tot": 227.8,
+   "outA": "Bones Hyland (out) -0,1; Jaylen Clark (out) +0,3; Jonathan Kuminga (out) +0,3; fuori da tempo, già nei minuti recenti: Terrence Shannon Jr., Joan Beringer, Anthony Edwards",
+   "outH": "fuori da tempo, già nei minuti recenti: Ben Sheppard, Quenton Jackson, Tyrese Haliburton",
+   "why": [
+    "Qualità dei giocatori disponibili: +6,6 per MIN",
+    "Fattore campo: +1,7 per IND",
+    "Risultati recenti (altri modelli dell'ensemble): +1,0 per IND"
+   ],
+   "mk": {
+    "sp": 2.5,
+    "tot": 227.5,
+    "ph": 0.429,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": -1.5,
+   "motivo": null,
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": -6.6,
+    "ass_h": 0.0,
+    "ass_a": 0.4,
+    "contesto": -0.5,
+    "altri": 1.05
+   }
+  },
+  "2027-01-02_MIA_NOP": {
+   "d": "2027-01-02",
+   "a": "MIA",
+   "h": "NOP",
+   "tip": "2027-01-03T00:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 121.1,
+   "hp": 114.9,
+   "m": -6.2,
+   "p": 0.321,
+   "sd": 13.8,
+   "tot": 236.0,
+   "outA": "Tim Hardaway Jr. (in dubbio) +0,0",
+   "outH": "Herbert Jones (in dubbio) -0,1; Michael Porter Jr. (in dubbio) -0,1; fuori da tempo, già nei minuti recenti: Jaron Pierre Jr.",
+   "why": [
+    "Qualità dei giocatori disponibili: +8,3 per MIA",
+    "Fattore campo: +1,7 per NOP",
+    "Risultati recenti (altri modelli dell'ensemble): +1,1 per NOP"
+   ],
+   "mk": {
+    "sp": 6.5,
+    "tot": 231.5,
+    "ph": 0.315,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": 0.3,
+   "motivo": null,
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": -8.26,
+    "ass_h": 0.32,
+    "ass_a": -0.09,
+    "contesto": -0.91,
+    "altri": 1.11
+   }
+  },
+  "2027-01-02_DAL_ATL": {
+   "d": "2027-01-02",
+   "a": "DAL",
+   "h": "ATL",
+   "tip": "2027-01-03T00:30Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 113.0,
+   "hp": 114.6,
+   "m": 1.6,
+   "p": 0.547,
+   "sd": 14.0,
+   "tot": 227.5,
+   "outA": "",
+   "outH": "RayJ Dennis (in dubbio) +0,1; Jalen Wilson (in dubbio) +0,1; Jock Landale (out) +0,6; fuori da tempo, già nei minuti recenti: Asa Newell, Jalen Johnson, Aaron Wiggins",
+   "why": [
+    "Fattore campo: +1,7 per ATL",
+    "Risultati recenti (altri modelli dell'ensemble): +1,6 per DAL",
+    "Riposo e calendario (DAL in back-to-back): +1,1 per ATL"
+   ],
+   "mk": {
+    "sp": -6.5,
+    "tot": 224.5,
+    "ph": 0.675,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": -4.9,
+   "motivo": "Modello -4,9 rispetto alla linea. MODELLI_DIVERSI: modello giocatori e baseline in disaccordo",
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": -0.21,
+    "ass_h": 0.62,
+    "ass_a": -0.0,
+    "contesto": 1.08,
+    "altri": -1.6
+   }
+  },
+  "2027-01-02_LAL_CHI": {
+   "d": "2027-01-02",
+   "a": "LAL",
+   "h": "CHI",
+   "tip": "2027-01-03T01:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 119.5,
+   "hp": 114.6,
+   "m": -4.9,
+   "p": 0.356,
+   "sd": 13.9,
+   "tot": 234.2,
+   "outA": "Walker Kessler (in dubbio) -0,3",
+   "outH": "Josh Giddey (in dubbio) -0,3; Jaylin Sellers (out) -0,0; Tobe Awaka (out) +0,0; Dailyn Swain (out) +0,1; fuori da tempo, già nei minuti recenti: Jalen Smith",
+   "why": [
+    "Qualità dei giocatori disponibili: +5,6 per LAL",
+    "Fattore campo: +1,7 per CHI",
+    "Risultati recenti (altri modelli dell'ensemble): +0,7 per LAL"
+   ],
+   "mk": {
+    "sp": 7.5,
+    "tot": 233.5,
+    "ph": 0.29,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": 2.6,
+   "motivo": null,
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": -5.64,
+    "ass_h": -0.25,
+    "ass_a": 0.32,
+    "contesto": -0.37,
+    "altri": -0.66
+   }
+  },
+  "2027-01-02_UTA_OKC": {
+   "d": "2027-01-02",
+   "a": "UTA",
+   "h": "OKC",
+   "tip": "2027-01-03T01:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 111.3,
+   "hp": 121.3,
+   "m": 10.0,
+   "p": 0.779,
+   "sd": 13.5,
+   "tot": 232.6,
+   "outA": "",
+   "outH": "fuori da tempo, già nei minuti recenti: Jalen Williams, Cason Wallace, Ajay Mitchell",
+   "why": [
+    "Qualità dei giocatori disponibili: +7,1 per OKC",
+    "Riposo e calendario (UTA in back-to-back): +2,2 per OKC",
+    "Fattore campo: +1,7 per OKC"
+   ],
+   "mk": {
+    "sp": -11.5,
+    "tot": 230.5,
+    "ph": 0.826,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": -1.5,
+   "motivo": null,
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": 7.05,
+    "ass_h": 0.0,
+    "ass_a": -0.0,
+    "contesto": 2.17,
+    "altri": -0.93
+   }
+  },
+  "2027-01-02_BKN_GSW": {
+   "d": "2027-01-02",
+   "a": "BKN",
+   "h": "GSW",
+   "tip": "2027-01-03T01:30Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 112.6,
+   "hp": 113.8,
+   "m": 1.3,
+   "p": 0.538,
+   "sd": 14.0,
+   "tot": 226.4,
+   "outA": "fuori da tempo, già nei minuti recenti: Nolan Traore",
+   "outH": "Brandin Podziemski (out) -1,7; Gary Payton II (out) -0,0; fuori da tempo, già nei minuti recenti: De'Anthony Melton",
+   "why": [
+    "Fattore campo: +1,7 per GSW",
+    "Risultati recenti (altri modelli dell'ensemble): +0,7 per BKN",
+    "Qualità dei giocatori disponibili: +0,5 per GSW"
+   ],
+   "mk": {
+    "sp": -8.5,
+    "tot": 226.5,
+    "ph": 0.739,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": -7.2,
+   "motivo": "Modello -7,2 rispetto alla linea. SCONOSCIUTO: probabilmente al modello manca un'informazione (notizie, riposi non annunciati)",
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": 0.52,
+    "ass_h": -0.21,
+    "ass_a": 0.0,
+    "contesto": -0.02,
+    "altri": -0.67
+   }
+  },
+  "2027-01-02_SAC_PHX": {
+   "d": "2027-01-02",
+   "a": "SAC",
+   "h": "PHX",
+   "tip": "2027-01-03T02:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 109.1,
+   "hp": 121.6,
+   "m": 12.5,
+   "p": 0.836,
+   "sd": 13.2,
+   "tot": 230.7,
+   "outA": "Leaky Black (out) +0,0; Gabe Vincent (out) +0,1; De'Andre Hunter (in dubbio) +0,2",
+   "outH": "fuori da tempo, già nei minuti recenti: Dillon Brooks",
+   "why": [
+    "Qualità dei giocatori disponibili: +11,6 per PHX",
+    "Fattore campo: +1,7 per PHX",
+    "Riposo e calendario (PHX alla terza partita in 4 notti): +0,9 per SAC"
+   ],
+   "mk": {
+    "sp": -13.5,
+    "tot": 225.5,
+    "ph": 0.835,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": -1.0,
+   "motivo": null,
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": 11.63,
+    "ass_h": -0.0,
+    "ass_a": -0.39,
+    "contesto": -0.91,
+    "altri": 0.54
+   }
+  },
+  "2027-01-02_BOS_POR": {
+   "d": "2027-01-02",
+   "a": "BOS",
+   "h": "POR",
+   "tip": "2027-01-03T03:00Z",
+   "t": "2027-01-02T08:04:10Z",
+   "src": "dal vivo",
+   "mv": "28004e2-b424f5",
+   "ap": 114.5,
+   "hp": 109.1,
+   "m": -5.5,
+   "p": 0.337,
+   "sd": 13.6,
+   "tot": 223.6,
+   "outA": "",
+   "outH": "Ja Morant (in dubbio) +0,1; Jayson Kent (in dubbio) +0,3; fuori da tempo, già nei minuti recenti: Chris Youngblood, Vit Krejci",
+   "why": [
+    "Qualità dei giocatori disponibili: +8,9 per BOS",
+    "Fattore campo: +1,7 per POR",
+    "Riposo e calendario (BOS in back-to-back): +1,7 per POR"
+   ],
+   "mk": {
+    "sp": 1.5,
+    "tot": 221.5,
+    "ph": 0.47,
+    "src": "Draft Kings via ESPN",
+    "at": "2027-01-02T08:04:10Z"
+   },
+   "dmk": -4.0,
+   "motivo": "Modello -4,0 rispetto alla linea. DUBBI: giocatori importanti in dubbio, il mercato può sapere di più | RIPOSO: forte effetto di riposo o calendario",
+   "injAsOf": "2027-01-02T03:00:00-05:00",
+   "fattori": {
+    "campo": 1.67,
+    "roster": -8.87,
+    "ass_h": 0.22,
+    "ass_a": -0.0,
+    "contesto": 1.66,
+    "altri": -0.15
+   }
+  }
+ }
+}
